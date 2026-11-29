@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-11-29</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+    --comm: #B8A07E; --energy: #C4A77D; --stock: #D4A64A; --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 4px solid var(--macro); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74,70,64,0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 20px; padding: 4px 0 4px 12px; border-left: 4px solid var(--accent); border-bottom: none; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; font-size: 13px; font-style: normal; }
+  .card .why::before { content: "💡 "; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.comm { background: #B8A07E18; color: var(--comm); }
+  .tag.energy { background: #C4A77D18; color: var(--energy); }
+  .source { font-size: 12px; color: var(--text-dim); margin-top: 8px; }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 11 月 29 日</h1>
+    <div class="subtitle">周日 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>感恩节反弹：</b>S&amp;P 500 创 2008 年以来最佳感恩节周表现（+5.6%），Nasdaq +6.7%，半导体+AI 芯片领涨——但 10 年期美债收益率升至 4.938%，信用市场仍在报警。</li>
+      <li><b>中国国务院救市：</b>李强召开国务会议定调「资本市场至关重要」，A 股沪指 +3.73% 重返 3,600，科创 50 单日暴涨 15%——「国家队」扩容+上市公司回购分红双管齐下。</li>
+      <li><b>OPEC+ 今日定 2027 产量：</b>部长级会议维也纳召开，预计 Q1 2027 维持配额不变；但伊拉克争取更高配额、哈萨克斯坦也要求上调，Rystad 称「多年来最复杂的一次会议」。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>感恩节反弹 · 中国 AI 受阻</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">Jensen Huang 回归</span>
+        <h4>Nvidia 感恩节反弹：Jensen Huang 重掌 CEO 后 NVDA +0.8%，半导体全线 short cover 反弹</h4>
+        <p>感恩节缩短交易周，Nvidia 创始人 Jensen Huang 回归 CEO 消息引爆空头回补。NVDA 前期 30 个交易日蒸发 <strong>$2.7 万亿</strong>市值后，周五收盘 NVDA <strong>+0.8%</strong>。反弹沿 AI 产业链全面传导：存储 SNDK <strong>+16%</strong>、光学互联 COHR <strong>+14.1%</strong>、内存 MU <strong>+7.6%</strong>、定制硅 MRVL <strong>+7.34%</strong>、硬盘 WDC <strong>+7.22%</strong>。费城半导体指数 SOX 周涨 <strong>+4.69%</strong>。但 NVDA CDS（信用违约互换）仍创纪录高位，S&amp;P 暗示评级可能下调。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是一场典型的流动性稀薄下的空头挤压，不是基本面全面好转。Huang 回归提供了情绪催化剂，但 AI capex ROI 的长期压力仍在。信用市场 vs 股市的分化值得关注——当股价反弹但 CDS 继续走高时，不同市场在定价不同的风险。12 月 Fed 加息预期仍是悬在头上的剑。</div>
+        <div class="ticker">📌 关联标的：NVDA / SOX（费城半导体）/ MU（美光）/ COHR（Lumentum）/ MRVL — 短期反弹受益，但信用风险未消</div>
+        <div class="source">🔗 Source: <a href="https://shorty-news.com/business/sp-500-thanksgiving-rally-market-recovery/" target="_blank">Shorty News</a> · <a href="https://vfrr.substack.com/p/daily-pulse-by-orestes-capital-tactical-1be" target="_blank">Orestes Capital</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">BIS 新规持续发酵</span>
+        <h4>中国 AI 算力被「抹去 45%」：智谱 GLM-5.5 继续延期、月之暗面 Kimi K4 或推迟至明年中</h4>
+        <p>美国商务部 BIS 新规 11/19 生效后，中国 AI 公司的海外算力通道被大幅切断。据 Reuters 报道，美国同时执行两项封锁：① 禁止中国公司通过第三国数据中心远程租用 Nvidia 先进芯片；② 打击 distillation（蒸馏）技术——Anthropic 检测到近 <strong>2 亿次</strong>来自中国开发者的 Claude 模型蒸馏尝试。Moonshot AI 取消了 <strong>$1.5 亿</strong>的 Blackwell 芯片合同，Z.AI（智谱）GLM-5.5（3 万亿参数）原定 11 月发布，已确认延期至 2027 Q1 或更晚。中国 AI 公司模型发布周期预计从 6 个月延长至 <strong>12 个月+</strong>。</p>
+        <div class="why">🦞 <b>商业含义：</b>BIS 新规的实际杀伤力正在显现。中国 AI 公司的「低成本追赶」优势正在被瓦解。如果发布周期翻倍，中美 AI 差距将从「几个月」拉长到「一年以上」。国产算力替代（华为昇腾）需求更紧迫，但短期产能瓶颈意味着中国 AI 公司收入/估值承压。Anthropic/OpenAI 的防蒸馏措施本身也在加宽护城河。</div>
+        <div class="ticker">📌 关联标的：688256 寒武纪（国产 AI 芯片受益）/ 华为昇腾概念 — 海外算力受限 → 国产替代紧迫性上升</div>
+        <div class="source">🔗 Source: <a href="https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457" target="_blank">Taipei Times / Reuters</a> · <a href="https://en.sedaily.com/economy/2026/11/29/chinas-next-gen-ai-models-hit-delays-as-us-curbs-bite" target="_blank">Seoul Economic Daily</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">Broadcom 定制芯片</span>
+        <h4>Broadcom 定制 AI 芯片成 Nvidia 最强挑战者：AI 半导体收入 $16.7B，2027-28 预计翻倍</h4>
+        <p>（续报 11/28）Broadcom (AVGO) 的 AI 定制芯片（XPU）业务持续加速。FY2026 AI 半导体收入达 <strong>$16.7B</strong>，主要来自 Google TPU（占 ~70%）+ Meta + 其他超大规模云客户。Broadcom 预计 2027-28 财年 AI 芯片收入将再翻倍。同时三星-Broadcom <strong>$2000 亿</strong>五年合作中的 2nm 代工部分将直接服务这一需求。Broadcom 正在争取第三个超大规模客户（传闻为字节跳动）。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>定制 AI 芯片 vs 通用 GPU 是 AI 硬件产业链的核心分歧。Broadcom 的增长意味着「去 Nvidia 化」不是口号。Nvidia 的护城河在训练侧（CUDA 生态），但推理侧正在被定制芯片侵蚀。Broadcom + 三星 = 设计+代工+HBM 一条龙，直接对标 Nvidia + TSMC + SK Hynix。</div>
+        <div class="ticker">📌 关联标的：AVGO（Broadcom）/ NVDA（Nvidia，推理侧份额受侵蚀风险）/ 005930.KS（三星）— Broadcom 受益，Nvidia 训练侧仍稳但推理侧承压</div>
+        <div class="source">🔗 Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品] → 中游 [代工 — TSMC/三星] → 下游 [AI 芯片设计 — NVDA/AVGO/华为] → 终端 [云厂 — MSFT/GOOG/Meta] — 当前受益环节：中游代工（三星份额提升）+ 定制芯片（AVGO）；受损环节：中国 AI 公司（算力受限）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>朝中外交 · 俄乌 · 霍尔木兹</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">朝中关系</span>
+        <h4>韩国情报院监测金正恩可能访华迹象：习近平向李在明暗示「金可能来」</h4>
+        <p>据 AFP/KBS 报道，韩国国家情报院 11/28 表示正在「密切关注各种动向」。KBS 引外交消息源称，习近平在与韩国总统李在明本月初峰会中暗示金正恩可能访华。丹东市已下达「紧急令」，与上月金正恩访问丹东时的安排类似。金正恩此前无视特朗普多次对话邀请，专家分析称平壤实质上要求美国承认其核武国地位作为谈判前提。访华可能让金与习讨论近期美中会谈成果及中俄朝三方关系。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>如果金正恩访华成行，意味着中朝俄三方协调在加强。对 lainy 的市场视角：朝鲜半岛地缘风险升温 → 韩股 KOSPI 可能承压（上周已因 AI 抛售暴跌后反弹+4.34%，现在地缘因素可能再添变数）。</div>
+        <div class="ticker">📌 关联标的：KOSPI / 005930.KS（三星电子，地缘风险敏感）/ 韩元 KRW — 朝鲜地缘风险升温利空韩股</div>
+        <div class="source">🔗 Source: <a href="https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592" target="_blank">Taipei Times / AFP</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">俄乌局势</span>
+        <h4>Trump 与 NATO 秘书长 Rutte 会面：敦促俄罗斯「不要扩大战争」</h4>
+        <p>11/26 Trump 在 Mar-a-Lago 与 NATO 秘书长 Mark Rutte 闭门会谈后发表声明：「我们讨论了俄罗斯避免有意或无意扩大战争的重要性，以及尽快实现和平解决方案的重要性。」Rutte 在 Fox & Friends 采访中表示 Trump 正在「测试」普京——「他有多认真？他是否愿意坐到谈判桌前？」会谈还涉及增加欧洲国防开支以及美国驻军欧洲的审查。欧洲国家已表达了加入仅包括乌克兰、美国和俄罗斯的初步谈判的意愿。</p>
+        <div class="why">🦞 <b>市场含义：</b>Trump-普京-习近期在深圳 APEC 三方会后，俄乌谈判进程在推进但缓慢。Rutte 强调需要乌克兰安全保障。对 lainy：地缘风险溢价在油价中已充分体现（Brent ~$95），如果谈判出现实质突破，油价有 $10-15 回落空间。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（和平进展则回落）/ XLE（能源股）/ SPY（风险偏好回暖）— 谈判进展利空油价、利多风险资产</div>
+        <div class="source">🔗 Source: <a href="https://www.taipeitimes.com/News/world/archives/2026/11/27/2003868502" target="_blank">Taipei Times / AFP</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">霍尔木兹</span>
+        <h4>美伊封锁持续：沙特能源设施遭袭报告，霍尔木兹海峡 tanker 运输仍受阻</h4>
+        <p>Reuters/WSJ/ING 本周持续报道霍尔木兹海峡 tanker 遭袭击、沙特 Ras Tanura 和 Jazan 能源设施遭攻击的报告。美国对伊朗港口的封锁已进入第四周，伊朗原油出口预计 12 月中旬归零。尽管如此，Brent 本周反而下跌 1.9% 至 <strong>$90.84</strong>（月内跌幅已超 $27），因市场已充分定价封锁风险，且阿曼-伊朗霍尔木兹通行协议谈判在进行中。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>「地缘溢价已充分计入」是当前油价的核心叙事。Brent 从 10 月底的 $117 跌至 $90s，一个月跌了 $27——封锁已不影响油价，反而是需求端走弱在主导。但如果 OPEC+ 今日会议决定减产，或霍尔木兹谈判破裂，$100 可能重来。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / 600028 中国石化 / 601857 中国石油 / XOM 埃克森美孚 — 油价跌对炼厂利好，上游开采承压</div>
+        <div class="source">🔗 Source: <a href="https://sharetrader.com.au/news/2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities" target="_blank">ShareTrader</a> · <a href="https://www.iranintl.com/en/202611280097" target="_blank">Iran International</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油开采 — 沙特阿美/伊朗NIOC] → 中游 [航运 — 霍尔木兹/红海航线] → 下游 [炼化 — 中石化/ExxonMobil] — 当前受损环节：中游航运（霍尔木兹封锁第四周），但溢价已充分计入</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>感恩节反弹 · 美债收益率上升</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">美股反弹</span>
+        <h4>S&P 500 创 2008 年以来最佳感恩节周：+5.6% · Nasdaq +6.7% · 道指 +5.5%</h4>
+        <p>感恩节缩短交易周，华尔街三大指数全线反弹：S&P 500 收 <strong>7,297.49</strong>（周涨 <strong>+5.6%</strong>），Nasdaq Composite 收 <strong>24,129.50</strong>（周涨 <strong>+6.7%</strong>），道指收 <strong>50,774.90</strong>（周涨 <strong>+5.5%</strong>，2022 年 10 月以来最佳）。VIX 从 35.89 降至 <strong>25.13</strong>。但这是对前一周暴跌 8.6% 的反弹，11 月至今 Nasdaq 仍跌 <strong>7.28%</strong>，S&P 仍跌 <strong>5.24%</strong>。10 年期美债收益率升至 <strong>4.938%</strong>，信用市场 CCC 利差创纪录 <strong>1,188bp</strong>。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>反弹强劲但基本面未变。PCE 通胀 3.8%（三年高点）+ Q3 GDP 上修至 4.3% → 12 月 Fed 加息概率 98.6%（CME FedWatch）。信用市场仍在报警——NVDA CDS 创纪录、CCC 利差创纪录。对 lainy：这是「技术性反弹 vs 基本面压力」的经典拉锯，不要被单周反弹迷惑。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ / IWM / VIX — 反弹受益但注意 12/18 FOMC 会议风险</div>
+        <div class="source">🔗 Source: <a href="https://marketintellabs.com/research/week-in-review-2026-11-28" target="_blank">MarketIntelLabs</a> · <a href="https://szinas.com/en/ekonomika/us-stocks-post-best-thanksgiving-week-since-2008/" target="_blank">S Zinas</a> · <a href="https://finance.biggo.com/news/9734619a-1d11-4592-8cd3-f8faebdcbb04" target="_blank">BigGo Finance</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">中国救市</span>
+        <h4>李强国务会议定调「资本市场至关重要」：沪指 +3.73% 重返 3,600 · 科创 50 暴涨 15%</h4>
+        <p>11/27 中国国务院召开常务会议，总理李强明确表示「资本市场对整体经济发展至关重要，需要加大力度保持稳定」。具体措施包括：① 扩大「国家队」ETF 买入；② 引导长期资金入市；③ 推动上市公司加大分红和回购；④ 优化中央汇金「准平准基金」功能。市场反应：沪指收 <strong>3,606</strong>（<strong>+3.73%</strong>），深成指 <strong>+7.24%</strong>，创业板 <strong>+11.61%</strong>，科创 50 <strong>+15.07%</strong>（两年来最大单日涨幅），全天成交额破 2 万亿元。半导体股领涨：长鑫存储 +13%、中际旭创 +20%、寒武纪 +19%、海光 +18%、摩尔线程 +18%。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是中国 2026 年最强救市信号。科创 50 单日 +15% 说明「国家队」资金精准注入半导体/AI 板块。对 lainy 的金融视角：① 政策底已现，但经济底还要看 12 月中央经济工作会议；② 半导体/AI 是政策最确定的方向；③ 港股联动：恒指 +2.1% 收 22,694，恒生科技 +3.3%。</div>
+        <div class="ticker">📌 关联标的：000001 上证指数 / 399006 创业板 / 000688 科创50 / 510050 上证50ETF — 政策底明确，AI/半导体方向确定</div>
+        <div class="source">🔗 Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a> · <a href="https://bkobog.substack.com/p/investing-preview-salesforce-30nov2026" target="_blank">Substack</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">美债 & 信用</span>
+        <h4>10 年期美债收益率升至 4.938% · NVDA CDS 创纪录 · CCC 利差 1,188bp</h4>
+        <p>尽管美股反弹，固定收益和信用市场仍在拉响警报：10 年期美债收益率 bear-steepening 至 <strong>4.938%</strong>，逼近 5% 心理关口。Nvidia 信用违约互换（CDS）创历史新高，S&amp;P 暗示可能下调评级。高收益债 CCC 及以下评级利差扩至 <strong>1,188bp</strong> 的纪录水平。Q3 GDP 上修至 <strong>4.3%</strong>（年化），Q4 追踪值降至 +2.2%（因商品贸易逆差扩至 $1495 亿）。Dallas Fed Trimmed Mean PCE 加速，ECB 鹰派沟通强化「higher-for-longer」预期。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>当股票在涨但信用在跌时，不同市场在讲不同的故事。股市在定价「Fed 可能暂停」，信用市场在定价「AI capex ROI 不够，违约风险上升」。对 lainy：关注 NVDA CDS——如果全世界最重要的 AI 公司的违约成本在创新高，说明市场对 AI capex 的可持续性有深层怀疑。</div>
+        <div class="ticker">📌 关联标的：TLT（长期国债 ETF）/ HYG（高收益债 ETF）/ NVDA CDS — 信用市场在给 AI capex 拉响警报</div>
+        <div class="source">🔗 Source: <a href="https://vfrr.substack.com/p/daily-pulse-by-orestes-capital-tactical-1be" target="_blank">Orestes Capital</a> · <a href="https://shorty-news.com/business/sp-500-thanksgiving-rally-market-recovery/" target="_blank">Shorty News</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 宏观链条：GDP +4.3% → PCE 3.8% → 10Y 收益率 4.938% → 12 月 Fed 加息概率 98.6% → AI capex 信用利差扩大 → NVDA CDS 创纪录 — 当前定价：经济过热 + AI capex 不可持续 = 信用市场在抗议</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>金属反弹 · OPEC+ 今日定调</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag comm">贵金属</span>
+        <h4>黄金 $3,668.50（周涨 +4.4%）· 白银 $43.70（周涨 +6.5%）——美股反弹带动贵金属齐涨</h4>
+        <p>COMEX 12 月黄金周五收 <strong>$3,668.50</strong>/oz（日涨 <strong>+2.94%</strong>，周涨 <strong>+4.4%</strong>），从近期低点反弹。白银收 <strong>$43.70</strong>/oz（日涨 <strong>+7.76%</strong>，周涨 <strong>+5.11%</strong>）。Bloomberg/Reuters 归因：科技股反弹带动 risk appetite 回暖 + AI 驱动抛售后的空头回补。本周前三天黄金一度跌至 $3,515 低点（PCE 超预期+美元走强双杀），周五反弹收复部分失地。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金在 $3,500-3,700 区间剧烈震荡，反映宏观矛盾——经济过热推高实际利率（利空黄金），但地缘风险+AI capex 不确定性维持避险需求（利多黄金）。对 lainy：12 月 Fed 加息预期已 98.6% 定价，如果真加息，黄金可能再测 $3,500；如果意外不加息，$3,800 可期。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / GLD（黄金 ETF）/ SLV（白银 ETF）/ 600547 山东黄金 / 600916 中国黄金 — 贵金属反弹受益</div>
+        <div class="source">🔗 Source: <a href="https://sharetrader.com.au/news/2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities" target="_blank">ShareTrader</a> · <a href="https://thelibraryestate.com/global-commodities-market-opening-weekend-pause-after-metals-rebound-with-opec-2027-decision-due-sunday-nov-28-2026/" target="_blank">The Library Estate</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag comm">工业金属</span>
+        <h4>铜价大反弹：LME 铜日内涨 6.5% 至 $12,600/t，COMEX 铜 +6.3% 至 $5.76/lb——1 月以来最大单日涨幅</h4>
+        <p>LME 三月铜周五盘中涨 <strong>+6.5%</strong> 至 $12,600+/t（1 月以来最大日内涨幅），COMEX 3 月铜涨 <strong>+6.3%</strong> 至 $5.76/lb。锡涨 <strong>+8.1%</strong>，锌/铝/铅同步上涨。铜此前因 AI 数据中心需求预期下调+美元走强跌至年内低点 $11,872/t（周四收盘），周五大幅反弹。LME 铜库存升至 337,925 吨。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>铜的反弹跟随美股科技股——risk appetite 回暖 + 空头回补。但 AI 数据中心需求增速放缓的基本面没变。对 lainy：短期反弹是技术性的，中期仍看 AI capex 增速。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / COMEX 铜 / 600362 江西铜业 / 600259 广晟有色 / FCX Freeport / COPX 铜矿 ETF — 铜价反弹受益</div>
+        <div class="source">🔗 Source: <a href="https://thelibraryestate.com/global-commodities-market-opening-weekend-pause-after-metals-rebound-with-opec-2027-decision-due-sunday-nov-28-2026/" target="_blank">The Library Estate</a> · <a href="https://www.brecorder.com/news/40451220/copper-sweeps-higher-as-china-offers-stock-market-support" target="_blank">Business Recorder</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag comm">原油</span>
+        <h4>Brent $90.84（周跌 -1.9%）· WTI $83.08（周跌 -1.1%）——11 月四连跌，封锁溢价已充分计入</h4>
+        <p>ICE 1 月 Brent 周五收 <strong>$90.84</strong>/bbl（日跌 -1.2%，周跌 <strong>-1.9%</strong>）。NYMEX 1 月 WTI 收 <strong>$83.08</strong>/bbl（日跌 -0.7%，周跌 <strong>-1.1%</strong>）。Brent 10 月底收 $117.64 → 11 月四周连跌，累计跌幅超 <strong>$27</strong>。Brent-WTI 价差收窄至 $7.76（10 月底 $13.52）。EIA 数据：原油库存 +110 万桶至 4.18 亿桶（连续三周累库），炼厂开工率 97.5%。天然气方面：NYMEX 1 月天然气收 $3.491/MMBtu（日跌 -4.5%，天气偏暖预期），但欧洲 TTF 存储率仅 69%（5 年均值 86%）。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>油价已经从「地缘溢价」叙事转向「需求走弱」叙事。封锁已四周，油价不涨反跌 $27——说明市场已经消化了供给冲击，现在的驱动因素是需求端（全球增长放缓+AI capex ROI 质疑→能源需求预期下调）。OPEC+ 今日会议如果维持产量不变，油价可能继续在 $85-95 区间磨。</div>
+        <div class="ticker">📌 关联标的：Brent / WTI / 600028 中国石化 / 601857 中国石油 / XOM 埃克森美孚 / CVX 雪佛龙 — 油价偏弱，炼厂利润空间扩大</div>
+        <div class="source">🔗 Source: <a href="https://sharetrader.com.au/news/2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities" target="_blank">ShareTrader</a> · <a href="https://thelibraryestate.com/global-commodities-market-opening-weekend-pause-after-metals-rebound-with-opec-2027-decision-due-sunday-nov-28-2026/" target="_blank">The Library Estate</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 大宗链：贵金属（$3,668 黄金） → 工业金属（铜反弹 6.5%） → 能源（Brent $90.84，11 月四连跌） — 当前定价逻辑：risk appetite 回暖 → 空头回补；但需求端走弱仍是中期主线</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>OPEC+ 今日定 2027 产量 · 天然气</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag energy">OPEC+</span>
+        <h4>OPEC+ 今日维也纳部长级会议：预计 Q1 2027 维持产量不变，伊拉克争取更高配额</h4>
+        <p>OPEC+ 部长级会议 11/29 在维也纳召开，讨论 2027 年产量框架。Reuters 报道，初步协议已达成：<strong>Q1 2027 维持现有产量配额不变</strong>（31.01 百万桶/日）。但复杂因素：① 伊拉克与 OPEC 谈判争取提高产量上限——伊方认为 DeGolyer &amp; MacNaughton 审计将其产能评估为 490 万桶/日，伊方主张应为 <strong>520 万桶/日</strong>；② 哈萨克斯坦也要求上调产能。当前产量协议 12/31 到期。Rystad Energy 的 Jorge Leon 称这是「多年来最复杂的 OPEC+ 会议之一」。</p>
+        <div class="why">🦞 <b>市场含义：</b>维持产量不变 = 油价在 $85-95 区间继续磨。但如果伊拉克获得更高配额，意味着 OPEC+ 内部纪律在松动——历史上每次配额上升都伴随油价中期走弱。对 lainy：关注今日会议结果，如果维持不变 → 油价温和；如果伊拉克获上调 → Brent 可能跌至 $80s。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / OPEC+ 产量决定 / 600028 中国石化 / XOM — 维持不变利好油价，上调利空</div>
+        <div class="source">🔗 Source: <a href="https://energy.economictimes.indiatimes.com/news/oil-and-gas/opec-set-to-keep-oil-production-targets-steady-report/136236785" target="_blank">ET EnergyWorld</a> · <a href="https://www.iranintl.com/en/202611280097" target="_blank">Iran International</a> · <a href="https://sundayguardianlive.com/business/iraq-in-talks-with-opec-for-higher-oil-quota-329189/" target="_blank">Sunday Guardian</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag energy">天然气</span>
+        <h4>NYMEX 天然气 $3.491/MMBtu（日跌 -4.5%）· 欧洲 TTF 存储率仅 69%（5 年均值 86%）</h4>
+        <p>NYMEX 1 月天然气周五收 <strong>$3.491</strong>/MMBtu（日跌 <strong>-4.5%</strong>），因短期天气预期偏暖。但欧洲 TTF 天然气存储率仅 <strong>69%</strong>（5 年同期均值 86%），寒潮+霍尔木兹 LNG 流量下降持续支撑欧洲气价。EIA 天然气库存：工作气量 -24 Bcf 至 3,858 Bcf（本季首次提取）。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>美国天然气跟天气走，欧洲天然气跟地缘走——两个市场分化明显。对 lainy：如果寒潮持续 + 霍尔木兹 LNG 持续受阻，欧洲 TTF 可能再涨。美国 LNG 出口商（Cheniere）受益。</div>
+        <div class="ticker">📌 关联标的：NYMEX 天然气 / TTF / LNG 钱尼尔能源 / 600256 广汇能源 — 欧洲气价偏高利好 LNG 出口</div>
+        <div class="source">🔗 Source: <a href="https://thelibraryestate.com/global-commodities-market-opening-weekend-pause-after-metals-rebound-with-opec-2027-decision-due-sunday-nov-28-2026/" target="_blank">The Library Estate</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 能源链：上游 [开采 — 沙特阿美/伊朗NIOC] → 中游 [OPEC+ 产量政策] → 下游 [炼化 — 中石化/ExxonMobil] — 当前关键变量：OPEC+ 今日会议结果（维持不变则 $85-95 磨；伊拉克获上调则可能跌破 $80）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>四大市场 · 感恩节周收盘</small></h2>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股 — 11/27 Black Friday 收盘</h4>
+      <p>S&amp;P 500 收 <strong>7,297.49</strong>（日 <strong>+1.6%</strong>，周 <strong>+5.6%</strong>，2008 年以来最佳感恩节周）· Nasdaq Composite 收 <strong>24,129.50</strong>（日 <strong>+2.3%</strong>，周 <strong>+6.7%</strong>）· 道指收 <strong>50,774.90</strong>（日 <strong>+1.2%</strong>，周 <strong>+5.5%</strong>，2022 年 10 月以来最佳周）· VIX 从 35.89 降至 <strong>25.13</strong>。NVDA <strong>+0.8%</strong>（Jensen Huang 回归）· Anthropic <strong>+11%</strong>（IPO 后回升）· MU <strong>+7.6%</strong>· MRVL <strong>+7.34%</strong>· SNDK <strong>+16%</strong>。但 11 月至今 Nasdaq 仍跌 <strong>7.28%</strong>，S&amp;P 跌 <strong>5.24%</strong>——可能成为 2008 年以来最差 11 月。</p>
+      <p><b>结构性变化自检：</b>无新制度性变化。Black Friday 缩短交易（13:00 ET 收盘），流动性稀薄放大了波动。10Y 美债收益率 4.938%，CCC 利差 1,188bp 创纪录——信用市场仍在报警。</p>
+      <div class="ticker">📌 重点个股涨幅：SNDK +16% · COHR +14.1% · MU +7.6% · WDC +7.22% · MRVL +7.34% — AI 半导体全线空头回补</div>
+      <div class="source">🔗 Source: <a href="https://szinas.com/en/ekonomika/us-stocks-post-best-thanksgiving-week-since-2008/" target="_blank">S Zinas</a> · <a href="https://marketintellabs.com/research/week-in-review-2026-11-28" target="_blank">MarketIntelLabs</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股 — 11/27 收盘</h4>
+      <p>沪指收 <strong>3,606</strong>（<strong>+3.73%</strong>，周涨 +2.1%）· 深成指 <strong>+7.24%</strong> · 创业板 <strong>+11.61%</strong> · 科创 50 <strong>+15.07%</strong>（两年来最大单日涨幅）· 全天成交破 2 万亿元。半导体股领涨：长鑫存储 +13%、中际旭创 +20%、寒武纪 +19%、海光 +18%、摩尔线程 +18%、MetaX +16%、中芯国际 +15%、宇树科技 +20%。</p>
+      <p><b>结构性变化：</b>国务院常务会议明确「资本市场至关重要」定调，「国家队」ETF 扩容+上市公司回购分红激励+中央汇金「准平准基金」优化三管齐下。这是 2024 年 10 月以来最强政策信号。</p>
+      <div class="ticker">📌 TOP 涨幅个股：中际旭创 +20% · 宇树科技 +20% · 寒武纪 +19% · 海光 +18% · 摩尔线程 +18%</div>
+      <div class="source">🔗 Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 — 11/27 收盘</h4>
+      <p>恒指收 <strong>22,694</strong>（<strong>+2.11%</strong>，周涨 +1.3%）· 恒生科技 <strong>+3.3%</strong>· 半导体股大涨。重点个股：理想汽车 +4.6%（Q3 亏损收窄+收入超预期）· 小鹏 +5.1%（发布 IRON 人形机器人+2027 车型扩展路线图）· 小米 +4.5%（Q3 净利同比 -68% 但反弹）· Shein +4.2%（Q3 调整后净利 +27%，全球 2.91 亿活跃用户）。恒指夜盘期货收 22,802（+0.55%），高出现货 107 点。</p>
+      <div class="ticker">📌 重点个股：理想 +4.6% · 小鹏 +5.1% · 小米 +4.5% · Shein +4.2% — 新能源车+消费双线走强</div>
+      <div class="source">🔗 Source: <a href="https://longbridge.com/en/news/307067757" target="_blank">Longbridge</a> · <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股 — 11/27 收盘</h4>
+      <p>KOSPI 收 <strong>4,915.69</strong>（日 <strong>+4.34%</strong>，周涨 +0.9%，五天剧烈波动后收涨）· KOSDAQ <strong>+8.11%</strong>。三星电子 +5%+ · SK Hynix +5%+（AI 芯片反弹+三星-Broadcom $2000 亿合作利好三星）· 日本 Nikkei 225 周涨 +4%（收 58,711.11）· 台湾加权 +0.40%。韩国央行此前已加息至 3.25%（年内第三次），2027 增速预期上修至 4.1%。</p>
+      <p><b>结构性变化：</b>无新制度变化。但金正恩可能访华的地缘消息值得持续关注——如果成行，KOSPI 可能承压。</p>
+      <div class="ticker">📌 TOP 涨幅：KOSDAQ +8.11% · KOSPI +4.34% · SK Hynix +5%+ · 三星 +5%+ — AI 半导体全线反弹</div>
+      <div class="source">🔗 Source: <a href="https://vfrr.substack.com/p/daily-pulse-by-orestes-capital-tactical-1be" target="_blank">Orestes Capital</a> · <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>Black Friday 数据出炉</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">Black Friday</span>
+        <h4>Black Friday 2026 零售额同比 +5.8%：电商 +13.4%、电子+软件 +7.9%——Mastercard SpendingPulse 初步数据</h4>
+        <p>Mastercard SpendingPulse 初步数据显示，美国 Black Friday 零售额（不含汽油和汽车）同比 <strong>+5.8%</strong>。分渠道：电商 <strong>+13.4%</strong>，实体店 <strong>+3.8%</strong>（2022 年以来最强 Black Friday 实体店表现）。分品类：电子+软件 <strong>+7.9%</strong>（受 GTA VI 11/18-19 发售推动，那两天分别 +37.9%/+43.5%），服饰 <strong>+4.4%</strong>，珠宝 <strong>+4.6%</strong>。AP 报道称美国消费者线上消费创纪录，但实体店到店人数下降。Mastercard 经济学家 Michelle Meyer：「Black Friday 展示了一个适应力强的消费者——愿意花钱但更精打细算。」</p>
+        <div class="why">🦞 <b>为什么值得看：</b>+5.8% 是名义增长（未调通胀），实际增长约 +2-3%。但关键信号：① 电商继续蚕食实体店（+13.4% vs +3.8%）；② 电子+软件强劲（GTA VI 效应），验证内容驱动消费逻辑；③ 消费者韧性仍在，但「精打细算」= 消费降级趋势延续。对 lainy：消费板块关注电商（AMZN/PDD）和游戏（RBLX/NTDOY）。</div>
+        <div class="ticker">📌 关联标的：AMZN（亚马逊）/ PDD（拼多多）/ BABA（阿里）/ RBLX（Roblox）/ NTDOY（任天堂）— 电商+游戏受益</div>
+        <div class="source">🔗 Source: <a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html" target="_blank">Mastercard SpendingPulse</a> · <a href="https://www.usnews.com/news/us/articles/2026-11-28/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals" target="_blank">US News</a> · <a href="https://apnews.com/article/black-friday-shopping-spending-data-202af21d2cc7899131eaf7ecbf171b1b" target="_blank">AP News</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag biz">中国消费</span>
+        <h4>Shein Q3 调整后净利 +27%、2.91 亿全球活跃用户——跨境电商逆势增长</h4>
+        <p>Shein 周五港股涨 <strong>+4.2%</strong>，此前公布 Q3 调整后净利润同比 <strong>+27%</strong>，全球活跃用户达 <strong>2.91 亿</strong>。同期小米 Q3 净利同比 -68% 但股价反弹 +4.5%，小鹏发布 IRON 人形机器人+2027 五款新车路线图，股价 <strong>+5.1%</strong>。理想汽车 Q3 亏损收窄+收入超预期，涨 <strong>+4.6%</strong>。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>Shein 的 +27% 说明「低价跨境电商」在全球消费降级周期里是受益方。小米的 -68% 利润但股价反弹说明市场在 Price in 2027 年的机器人+AI 故事。对 lainy：港股消费板块正在分化——「低价+AI 故事」涨，「传统制造」跌。</div>
+        <div class="ticker">📌 关联标的：Shein / 01810.HK 小米 / 9868.HK 小鹏 / 2015.HK 理想汽车 — 港股消费+新能源车分化</div>
+        <div class="source">🔗 Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/money/chinese-stocks-rally-on-renewed-reassurances-of-government-stabilization-support-gno5lodm" target="_blank">City News Service</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 消费链：消费者信心（Black Friday +5.8%） → 电商（Shein +27%） → 实体零售（+3.8%） → 游戏内容（GTA VI 效应） — 当前受益环节：低价电商 + 游戏内容</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>周末轻松一下</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">体育</span>
+        <h4>感恩节 NFL 逆转经典续集：Caleb Williams 带 Bears 11 分逆转 Lions——新手 QB 正在兑现天赋</h4>
+        <p>（续报 11/27）感恩节 NFL 三连赛中，最引人注目的是 Bears 新秀 QB Caleb Williams 在第四节带队 11 分逆转 Lions——TD 传给 Odunze 仅剩 3 秒。Williams 本赛季已 3 次第四季度逆转，前 USC 天才正在兑现「 generational talent」标签。同日 Cowboys 主场输球，Broncos vs Steelers Black Friday 经典对决照常上演。Eagles 因 Jalen Hurts 赛季报销后暗淡，本场无力回天。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>Caleb Williams 是 2026 年 NFL 最值得关注的新秀——#1 overall pick 在 Bear 队这种烂队里打出逆转，说明他真实力。对 lainy：看球就看 Bears，因为 Williams 是百年一遇的天赋。</div>
+        <div class="source">🔗 Source: <a href="https://www.nfl.com/games/2026/REG/28#summary" target="_blank">NFL.com</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">娱乐</span>
+        <h4>GTA VI 发售首周 Black Friday 效应：电子+软件消费 +7.9%，11/18-19 两天分别 +37.9%/+43.5%</h4>
+        <p>Mastercard 数据显示，Black Friday 前电子+软件消费大增，其中 11/18-19 两天（GTA VI 发售窗口）分别同比 <strong>+37.9%</strong> 和 <strong>+43.5%</strong>——这是一个游戏发售带动整个消费品类爆发的教科书案例。GTA VI 首周销量已破 Take-Two 历史纪录。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>GTA VI 不只是游戏——它是 2026 年最大的「文化事件」之一。对 lainy 的金融视角：Take-Two (TTWO) 股价、游戏产业链（RBLX/NTDOY）、甚至电子产品零售（BBY）都是间接受益方。</div>
+        <div class="ticker">📌 关联标的：TTWO（Take-Two）/ RBLX（Roblox）/ NTDOY（任天堂）— GTA VI 发售效应受益</div>
+        <div class="source">🔗 Source: <a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html" target="_blank">Mastercard SpendingPulse</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技/科学花边 <small>可选</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">科学</span>
+        <h4>德团队发现宇宙最早 quasar：6.3 亿岁，黑洞「慢嚼」——宇宙起源的新线索</h4>
+        <p>欧洲南方天文台（ESO）Julien Wolf 领导的德团队发现迄今最遥远 quasar——形成于宇宙大爆炸后仅 6.3 亿年（宇宙 138 亿年历史中极早期），核心黑洞的吸积速率远低于预期（「slow-chomping black hole」）。这一发现将此前 quasar 记录大幅推前，对理解早期宇宙中星系与黑洞的共同演化具有里程碑意义。Wolf 在邮件中说：「这次宇宙时间的跃进是巨大的！」</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>这个发现跟市场无关，但跟 lainy 的好奇心有关——6.3 亿年 = 宇宙婴儿期。科学家每次刷新「最早」记录，都在重新定义我们对宇宙起源的理解。周末看一眼，放松一下。</div>
+        <div class="source">🔗 Source: <a href="https://www.taipeitimes.com/News/world/archives/2026/11/25/2003868366" target="_blank">Taipei Times / ESO</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;">
+    <a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a>
+  </div>
+
+  <footer>
+    <div>🦞 龙虾老师 · 每日不错过新闻 · 2026-11-29</div>
+    <div class="footer-note">给 lainy 的私人简报 · 不构成投资建议 · 数据截至 2026-11-29 08:00 HKT</div>
+  </footer>
+</div>
+</body>
+</html>
