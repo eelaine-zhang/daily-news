@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-04</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C; --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-bottom: 4px; border-left: 4px solid var(--accent); padding-left: 12px; border-bottom: none; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-size: 13px; color: var(--text-dim); }
+  .card .why::before { content: "💡 "; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.tech { background: #B8B0D518; color: var(--tech); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); font-weight: 600; }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 4 日</h1>
+    <div class="subtitle">周五 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>SK Hynix 大重组：</b>Q3 营收 $771 亿、利润率 80% 后，为每个 Big Tech 客户建专属美国设计团队，从客户芯片设计阶段就嵌入——HBM 定价权从「卖内存」升级为「卖规格」。</li>
+      <li><b> Rubio 私下唱反调：</b>美国国务卿 Rubio 对北约官员称俄罗斯「没认真谈判」乌克兰和平，与 Trump 公开表态矛盾；德国加速向乌克兰交付导弹。</li>
+      <li><b>美联储 12/9 加息 95% 定价：</b>25bp 至 4.00-4.25% 几成定局；11 月 ADP 仅 +7.6 万就业，周五非农共识 9.2 万。黄金 $3,760（+2.7%）反弹，Brent 回落至 $93。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>HBM 定价权升级 · TSMC CoWoS 路线图</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">SK Hynix 重组</span>
+        <h4>SK Hynix 为每个 Big Tech 客户建专属美国设计团队——Q3 营收 $771 亿、利润率 80% 后的下一步棋</h4>
+        <p>12/3 SK Group 宣布 2027 年度高管重组，SK Hynix 原 DRAM 主管 Kim Jong-hwan 升任 CTO。核心动作：在美国为每个主要 Big Tech 客户组建专属设计团队，在客户 AI 芯片还在设计阶段就嵌入内存规格制定——从「卖 HBM」升级为「帮客户定义 HBM」。CEO Kwak Noh-jung 称之为「securing future technologies ahead of others」。Q3 2026 单季营收 <strong>$771</strong> 亿，营业利润 <strong>$614</strong> 亿（<strong>80%</strong> 利润率），一个季度赚完了整个 2025 年。但股价仍只跑在 2.5 倍前瞻 PE——11 月最多跌去 52 周高点的 <strong>57%</strong>。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这不只是人事调整，而是 HBM 商业模式的根本转变。以前内存厂是「等客户下单 → 生产 → 交付」，现在 SK Hynix 要在客户的芯片设计会议里占一个座位——帮客户决定下一代 AI 芯片用什么内存规格。这意味着：① HBM 的定价权从「内存厂的产能」变成「内存厂的设计影响力」；② SK Hynix 锁定客户的成本从「价格」变成「人」——竞争对手挖不走这个关系；③ 对 lainy 的金融视角：80% 利润率 + 2.5x PE = 市场在定价「周期顶部」，但这个模式如果跑通，HBM 的周期性会被「设计嵌入」平滑掉一部分。</div>
+        <div class="ticker">📌 关联标的：000660.KS（SK Hynix）/ NVDA（英伟达，NVHBM 自研内存控制器）/ MU（美光，被边缘化风险上升）— SK Hynix 受益，美光追赶难度加大</div>
+        <div class="source">来源：<a href="https://theinference.org/article/sk-hynix-builds-one-us-design-team-per-big-tech-customer-after-a-77-1-billion-quarter-at-80-margin" target="_blank">The Inference</a> · <a href="https://www.digitimes.com/news/a20261203VL226/sk-group-sk-hynix-2027-semiconductors-development.html" target="_blank">DigiTimes</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">TSMC CoWoS</span>
+        <h4>TSMC CoWoS 路线图：每封装 HBM 堆叠数从今年 12 层 → 2028 年 20 层 → 2029 年 24 层，三年翻倍</h4>
+        <p>VLSI 12/3 报道，TSMC 先进封装 CoWoS 路线图显示，每个 AI 芯片封装的最大 HBM 堆叠数将从今年的 <strong>12</strong> 层增至 2028 年的 <strong>20</strong> 层和 2029 年的 <strong>24</strong> 层——三年翻倍。同时英伟达的供应保障承诺从 Q2 的 <strong>$2790</strong> 亿增至 Q3 的 <strong>$3900</strong> 亿，单季度增长 <strong>40%</strong>。Nvidia 已要求三家内存供应商（SK Hynix、三星、美光）将这些定制基础裸片（base die）在 TSMC 3nm 工艺上制造。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这个路线图意味着 HBM 需求量在未来三年再翻一倍——不只是「AI 需求增长」，而是每个芯片需要的内存量在物理层面上翻倍。对 lainy 的框架：① TSMC 不只赚代工费，还赚封装费——CoWoS 是 TSMC 的第二增长曲线；② HBM 三家供应商（SK Hynix / 三星 / 美光）的产能竞赛将更激烈；③ 英伟达 $3900 亿的供应承诺 = 未来收入已锁定，但这也意味着它必须在终端卖出去才能回本——AI 芯片的「过剩风险」在终端需求侧。</div>
+        <div class="ticker">📌 关联标的：TSM（TSMC）/ NVDA（英伟达，$3900 亿供应承诺锁定）/ 000660.KS（SK Hynix）/ 005930.KS（三星）— TSMC + HBM 双寡头受益</div>
+        <div class="source">来源：<a href="https://www.vlsi.kr/en/daily-silicon-2026-12-03-en/" target="_blank">VLSI</a> · <a href="https://technewsreel.com/semiconductors-and-chips/ai-scaling-collapses-divide-between-memory-and-system-chip-design" target="_blank">TechNewsReel</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">Micron HBM4</span>
+        <h4>Micron 进入 HBM4 量产——为英伟达 Vera Rubin 平台供货，三大内存厂全面进入 HBM4 时代</h4>
+        <p>Tom's Hardware 报道，Micron 已进入 HBM4 高产量生产阶段，专为英伟达下一代 Vera Rubin AI 平台供货。至此三家内存厂（SK Hynix、三星、Micron）均已完成 HBM4 量产准备。同时行业分析指出，AI 正在模糊内存与系统芯片设计的边界——系统公司开始介入 HBM 设计，内存厂则向系统芯片领域延伸。</p>
+        <div class="why">🦞 <b>读给你听：</b>Micron 进入 HBM4 量产说明 HBM 供应竞赛进入新阶段——但 Micron 在 SK Hynix 的「设计嵌入」策略面前可能处于劣势。SK Hynix 在帮客户设计内存规格，Micron 还在「按需生产」。对 lainy：关注 Micron 12/17 财报——如果 HBM4 产能爬坡顺利，Micron 的 HBM 市占率有望从目前的 ~15% 提升，但 SK Hynix 已锁定的客户关系是 Micron 短期追不上的。</div>
+        <div class="ticker">📌 关联标的：MU（Micron，12/17 财报预热）/ NVDA（英伟达 Vera Rubin 平台受益）— Micron HBM4 量产是追赶信号</div>
+        <div class="source">来源：<a href="https://www.livetradingnews.com/the-race-for-low-power-ai-hardware" target="_blank">Live Trading News</a> · <a href="https://www.chosun.com/english/industry-en/2026/12/03/3XTBNXZXU5EV5GYDARWUHBOR5Y/" target="_blank">Chosun</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品 — SUMCO/信越] → 中游 [代工 — TSMC/三星/SK Hynix] → 下游 [AI 芯片设计 — NVDA/AVGO/Google] → 终端 [云厂 — MSFT/GOOG/Meta] — 当前受益环节：中游 HBM+封装（SK Hynix 设计嵌入锁定客户，TSMC CoWoS 产能稀缺）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>Rubio 唱反调 · 乌克兰加速交付</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">俄乌</span>
+        <h4>Rubio 私下告诉北约官员：俄罗斯「没认真谈判」乌克兰和平——与 Trump 公开表态矛盾</h4>
+        <p>WSJ 12/4 报道，美国国务卿 Marco Rubio 在闭门会议中对北约高级官员表示，俄罗斯「没有认真」与乌克兰谈判和平协议，并称俄罗斯发动战争是「战略错误」，呼吁欧洲盟友加大对乌克兰的军事支持。这与 Trump 此前公开表达的「 Putin 在诚意谈判」立场直接矛盾，也与特使 Witkoff 和 Kushner 的乐观表态不符。同日，德国宣布加速向乌克兰交付导弹——此前俄罗斯无人机损坏了德国驻基辅大使馆。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是美国外交团队内部分裂的明确信号——国务卿私下说「不认真」，总统公开说「在谈」。对市场的影响：① 乌克兰战争短期不会结束，地缘风险溢价将持续；② Rubio 呼吁欧洲加码军援 = 欧洲国防股受益（Rheinmetall / BAE / Thales）；③ 中俄关系在同期继续拉近（俄罗斯免签扩至亚太），亚洲地缘格局在重塑。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（地缘溢价持续）/ 欧洲国防股（Rheinmetall / BAE）— 俄乌和平无期 = 军工受益 + 油价承托</div>
+        <div class="source">来源：<a href="https://www.jpost.com/international/internationalrussia-ukraine-war/article-917080" target="_blank">Jerusalem Post</a> · <a href="https://kyivindependent.com/" target="_blank">Kyiv Independent</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">中俄</span>
+        <h4>俄罗斯免签外交扩展至亚太——中俄双边合作深化，地缘影响力在亚洲升温</h4>
+        <p>Modern Diplomacy 12/4 分析，俄罗斯正通过免签旅游外交拓展与亚太国家的关系，中俄在双边外交上持续走近，采取措施提升在亚洲地区的地缘政治影响力。同日 CSIS 发布报告指出，中国在经济和军事上支持俄罗斯在乌克兰的行动，以延长战争——Sino-Russian collusion 正成为西方政策的新挑战。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>中俄关系深化不是「新闻」，但它正在从「能源合作」扩展到「外交+军事+旅游」全维度。对 lainy 的框架：① 亚洲地缘格局在从「中美对峙」向「中美俄三角」演化；② 俄罗斯融入亚洲 = 能源贸易（油气）绑定加深；③ A 股军工/国防板块可能有长期主题性受益。</div>
+        <div class="ticker">📌 关联标的：600028 中国石化（中俄能源合作）/ 601989 中国重工（军工概念）— 中俄合作深化利好能源+军工</div>
+        <div class="source">来源：<a href="https://moderndiplomacy.eu/2026/12/04/russias-visa-free-regime-and-tourism-diplomacy-targets-asia-pacific-states/" target="_blank">Modern Diplomacy</a> · <a href="https://www.csis.org/analysis/decoupling-russia-coordinating-allied-responses-sino-russian-collusion" target="_blank">CSIS</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [地缘风险] → 中游 [能源贸易/军工订单] → 下游 [油价/国防股/A 股军工] — 当前关键变量：Rubio「不认真」表态 = 和平预期降温 = 地缘溢价持续</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>Fed 12/9 加息 95% 定价 · 非农前瞻</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">美联储</span>
+        <h4>美联储 12/9 加息 95% 定价：25bp 至 4.00-4.25% 几成定局，焦点转向 dot plot 对 2027 的信号</h4>
+        <p>MarketIntelLabs 12/3 报告：Kalshi 合约显示 12/8-9 FOMC 加息 25bp 的概率已达 <strong>95%</strong>，真正的悬念在 SEP（经济预测摘要）的 dot plot——它将决定 2027 年利率路径预期。10 月 CPI 环比 <strong>+0.4%</strong>，核心 <strong>+0.3%</strong>；Q3 GDP 上修至 <strong>4.3%</strong> 年化。Trading Economics 报道 FOMC 会议纪要显示部分委员认为「市场对 12 月和明年进一步紧缩的定价与自己的判断基本一致」。Wisevoter 报道 12/9 决定后联邦基金利率将升至 <strong>4.00-4.25%</strong>。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>95% 的概率意味着加息本身已经不是市场变量——真正的变量是 Powell 在记者会上对 2027 的措辞。三种情景：① 鸽派（「通胀可控，观望」）→ 风险资产大涨；② 中性（「数据依赖」）→ 温和；③ 鹰派（「更多紧缩可能需要」）→ 科技股承压。ADP 11 月仅 +7.6 万就业（低于预期），如果周五非农也偏弱，Powell 有理由偏鸽。对 lainy：这是 12 月全球资产定价的最大变量。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，FOMC 直接驱动）/ GLD 黄金（$3,760 反弹中）/ 513130 港股通科技ETF — 鸽派利好科技，鹰派利空</div>
+        <div class="source">来源：<a href="https://marketintellabs.com/research/fed-december-2026-dot-plot" target="_blank">MarketIntelLabs</a> · <a href="https://tradingeconomics.com/united-states/interest-rate" target="_blank">Trading Economics</a> · <a href="https://www.investing.com/analysis/fed-faces-a-december-dilemma-can-it-raise-rates-without-hurting-the-job-market-200692837" target="_blank">Investing.com</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">离岸信托</span>
+        <h4>离岸信托个税新规累计申报超 1600 亿元——10 月个税收入增长近 90%；奈雪创始人夫妇已申报缴纳</h4>
+        <p>24TopNews 报道，7/24 出台实施的离岸信托征税政策在 90 天过渡期内累计申报金额已超 <strong>1600</strong> 亿元，10 月个税收入同比增长近 <strong>90%</strong>。深圳南山区税务部门确认奈雪的茶创始人夫妇离岸信托相关业务已申报缴纳个人所得税，并澄清此前自媒体「资不抵税」传闻不实——公告发布前将非上市公司股权装入离岸信托的，可按合理方法确定股权市场价值，并非简单以公司估值乘 20% 算税。奈雪称生产运营未受影响。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这是离岸信托 21 号公告的「首批数据」——1600 亿申报额 + 10 月个税 +90% 说明政策已经在实操层面落地了。对 lainy 的金融视角：① 申报额 1600 亿 ≠ 税额 1600 亿，实际税额大约在 320 亿左右（20% 税率），但这是「一次性过渡期」数据，后续会正常化；② 奈雪案例澄清了一个关键问题——非上市公司股权的估值方法不是「估值 × 20%」，而是「合理方法确定市场价值」，这对其他有离岸信托的企业家有参考意义；③ 市场层面：这次「申报潮」可能引发港股私银资金搬家——关注香港私银 AUM 变化。</div>
+        <div class="ticker">📌 关联标的：港股私银概念（汇丰/渣打）/ 奈雪的茶（02150.HK，创始人税务问题已澄清）— 政策落地数据首次披露</div>
+        <div class="source">来源：<a href="https://24topnews.com/news/macro/offshore-trust-tax-rule-drives-160-billion-rmb-in-declarations-october-1c1af1e9" target="_blank">24TopNews</a> · <a href="https://news.qq.com/rain/a/20261203A0ES0E00" target="_blank">腾讯新闻</a> · <a href="https://m.21jingji.com/article/20261203/herald/eb8eaaa8db193044bb520c8429ddf7f0.html" target="_blank">21财经</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率/通胀数据] → 中游 [FOMC 决策/财政政策] → 下游 [股/债/金/油配置] — 当前关键变量：12/9 FOMC + 周五非农 = 2026 年最后一个定价窗口</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>黄金反弹 · 油价回落 · 天然气分化</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">贵金属</span>
+        <h4>黄金 $3,760（+2.7%）反弹：美元走弱 + 避险需求回升，但月跌 7.8% 趋势未扭转</h4>
+        <p>Stockhead 12/4 报道，黄金反弹至 <strong>$3,760</strong>/盎司（<strong>+2.71%</strong>），从 11 月低点 $3,633 附近回升。11 月黄金累计下跌约 <strong>7.8%</strong>，从 $5,595 历史高点已回落约 <strong>1/3</strong>。反弹驱动：① 美元指数走弱；② ADP 就业数据偏弱（+7.6 万）推升降息预期（但 12/9 加息已 95% 定价）；③ 地缘避险（Rubio「俄不认真谈判」推升风险溢价）。白银 $44.58（<strong>+3.3%</strong>），钯金暴涨 7%+。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金在 $3,600-3,800 区间震荡已三周，既跌不破 $3,600 支撑（央行买盘托底），也涨不破 $3,850 阻力（美元走强压制）。本周五非农数据是关键：弱于预期 → 黄金有望冲击 $3,850+；强于预期 → 可能回测 $3,600。对 lainy 的配置框架：黄金中长期看涨（央行持续买入 + 地缘混乱），但短期在 FOMC 前不要追高。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / 518880 黄金ETF（A 股）/ GLD（美股黄金 ETF）/ 600547 山东黄金 — 中长期央行买盘支撑</div>
+        <div class="source">来源：<a href="https://stockhead.com.au/news/rise-and-shine-everything-you-need-to-know-before-the-asx-opens-939/" target="_blank">Stockhead</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">原油</span>
+        <h4>Brent ~$93（-2.5%）/ WTI ~$84（-3.0%）回落：霍尔木兹水雷恐慌暂退，欧洲天然气 -4.5%</h4>
+        <p>OilPrice 12/4 数据：Brent 原油期货回落至 <strong>$92.94</strong>（<strong>-2.51%</strong>），WTI 回落至 <strong>$84.36</strong>（<strong>-3.02%</strong>）。驱动：① 前日霍尔木兹水雷攻击后的恐慌溢价回吐；② 欧洲基准天然气价格在阿姆斯特丹盘中暴跌 <strong>4.5%</strong>——欧洲对亚洲的现货 LNG 溢价持续，但供应充足。OPEC+ 维持 12 月产量但推迟 2027 配额至 6 月。NYMEX 天然气 <strong>$3.69</strong>/MMBtu（<strong>+0.85%</strong>）。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>油价从前日高点回落 $5 左右——市场的「水雷恐慌」在降温，但霍尔木兹封锁风险并未解除（18 艘油轮遭攻击的后续仍在发酵）。关键变量：OPEC+ 2027 配额 6 月才定 = 短期供给端不确定性持续；但需求端，EIA 已下调 2026 全球需求 200 万桶/日。对 lainy：油价在 $85-95 区间震荡是基准情景，地缘事件推上 $100+ 都是短期 spike。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / WTI 原油 / 600028 中国石化 / 601857 中国石油 / XLE（能源 ETF）— 油价震荡区间，三桶油利润可预测</div>
+        <div class="source">来源：<a href="https://oilprice.com/Latest-Energy-News/World-News/" target="_blank">OilPrice</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [金矿/油田] → 中游 [冶炼/炼化] → 下游 [珠宝/化工/航空] — 当前受益环节：上游金矿（央行买盘），中游炼化受油价震荡影响中性</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>欧洲天然气暴跌 · 美国天然气发电创新高</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">天然气</span>
+        <h4>欧洲天然气 -4.5%：欧洲对亚洲 LNG 溢价持续但供应充足；TotalEnergies 被要求一月内停止俄 Yamal LNG 对欧供应</h4>
+        <p>OilPrice 12/4 报道，欧洲基准天然气价格（TTF）在阿姆斯特丹盘中暴跌 <strong>4.5%</strong>，因欧洲对亚洲现货 LNG 的价格溢价持续吸引供应，且冬季库存率虽低于 5 年均值但绝对水平尚可。Energy Intelligence 报道 TotalEnergies 被要求在不到一个月内停止从俄罗斯 Yamal LNG 项目向欧盟供应——这是欧盟对俄能源制裁的最后一步。LNG 在 2025 年占欧盟天然气进口的 <strong>45%</strong>（2021 年仅 20%），欧洲对 LNG 的依赖度结构性上升。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>欧洲天然气 -4.5% 看似是「供需宽松」，但 TotalEnergies 被要求停 Yamal LNG = 欧洲在主动切断最后的俄罗斯天然气通道。这意味着：① 欧洲 LNG 需求将在 2027 年进一步上升（美国/卡塔尔/非洲 LNG 出口产能扩张）；② TTF 价格虽跌但冬季峰值可能因 Yamal 断供而反弹；③ 对 A 股：新奥股份 / 广汇能源等 LNG 进口商受益于价差。</div>
+        <div class="ticker">📌 关联标的：TTF 天然气 / NYMEX 天然气 / 600803 新奥股份（LNG 进口）/ SHEL 壳牌 — 欧洲 LNG 依赖度 45% 且上升中</div>
+        <div class="source">来源：<a href="https://oilprice.com/Latest-Energy-News/World-News/" target="_blank">OilPrice</a> · <a href="https://www.energyintel.com/000001a2-3c5f-d2df-ade7-befff3730000" target="_blank">Energy Intelligence</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">电力</span>
+        <h4>美国天然气发电创历史新高：2026 夏季 4 个月发电 7220 亿千瓦时（+4%），AI 数据中心推升电力需求</h4>
+        <p>Oklahoma Energy Today 12/4 报道，EIA 数据显示 2026 年夏季（6-9 月）美国天然气发电量达到创纪录的 <strong>7220</strong> 亿千瓦时，同比增长 <strong>4%</strong>（+302 亿千瓦时）。驱动力：① AI 数据中心电力需求激增；② 夏季高温推升空调用电；③ 天然气替代部分煤电。同日，UK 电力价格因可再生能源发电逆转而上涨。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这条新闻验证了「AI → 电力 → 天然气」的传导链条——AI 数据中心不只是芯片需求，还是电力需求。对 lainy 的框架：① 美国天然气发电创纪录 = NYMEX 天然气价格有底部支撑；② AI 数据中心 → 电网投资 → 电力设备受益（变压器/电缆/电站）；③ 这也是 KOSPI 电力设备股（HD Hyundai Electric +20%、LS ELECTRIC +13%）昨天暴涨的原因——美国 House 通过了能源基建许可简化法案。</div>
+        <div class="ticker">📌 关联标的：NYMEX 天然气 / 韩国电力设备（HD Hyundai Electric / LS ELECTRIC）/ 601139 深圳燃气 — AI → 电力 → 天然气链条验证</div>
+        <div class="source">来源：<a href="https://okenergytoday.com/2026/12/energy-briefs-whats-affecting-crude-oil-prices/" target="_blank">Oklahoma Energy Today</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [天然气开采 — 美国页岩/卡塔尔 LNG] → 中游 [LNG 贸易/管道气] → 下游 [发电 — 天然气电厂/数据中心供电] — 当前受益环节：下游发电（AI 数据中心推升需求）+ 中游 LNG 贸易（欧洲依赖度 45%+）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>A 股 / 港股 / 美股 / 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股 — 12/3 收盘：沪指 +0.30% 报 3,664 / 量子技术概念股受热捧</h4>
+      <p>12/3 A 股三大指数小幅收涨，沪指 <strong>+0.30%</strong> 报 3,664 点。八大美国科技巨头联合呼吁加速迁移至 NIST 后量子密码标准，Anthropic 披露针对格密码的量子攻击算法研究——量子技术概念股受到资金热捧，相关概念股股价持续走高。成交维持温和水平，市场在等周五非农 + 12/9 FOMC 的方向指引。<b>板块亮点：</b>量子技术/网络安全概念涨幅居前；半导体板块分化，设备股逆市走强。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 — 12/3 收盘：恒指 -0.56% 报 22,536 / 恒生科技 -0.64% 报 3,517 / 三连跌</h4>
+      <p>明报 12/4 报道，恒指 12/3 高开 29 点后最多跌 230 点，午后跌幅收窄，收市报 <strong>22,536</strong>（<strong>-0.56%</strong>），连跌三日。国指跌 <strong>0.97%</strong> 报 7,532，科指跌 <strong>0.64%</strong> 报 3,517。港股持续跑输亚股——同日日经 +2.08%、KOSPI +3.17%，亚股普涨唯港股下跌。原因：美元走强 + 加息预期 = 港股流动性双重压力。MetroHK 数据：上证 3,664（+0.30%）、恒指 22,537（-1.16%）、S&P 7,406（+0.06%）、纳指 24,773（+0.34%）、道指 51,157（-0.20%）、日经 61,610（+2.08%）。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股 — 12/3 收盘：纳指 +0.34% 创新高至 24,773 / 道指 -0.07% 至 51,121 / 网安股暴涨</h4>
+      <p>12/3 收盘：纳指 <strong>+0.34%</strong> 报 24,773（创历史新高），S&P 500 <strong>+0.07%</strong> 报 7,406，道指 <strong>-0.07%</strong> 报 51,121。AI 交易出现「转向」——网安股暴涨（量子密码标准迁移 + Anthropic 格密码研究催化），而英伟达 <strong>-0.80%</strong> 继续承压（CEO Jensen Huang 国会作证后续 + Cathie Wood 减仓）。24/7 Wall St 指出英伟达在发布炸裂季报后一个月股价已跌超 <strong>20%</strong>——「与竞争对手的差距越来越难忽视」。Bitcoin 跌至两年低点。<b>本周关注：</b>周五非农（共识 +9.2 万）+ 12/8-9 FOMC。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股 — 12/3 收盘：KOSPI +3.17% 至 5,518（六连涨，一个月来首破 5,500）/ KOSDAQ +3.27% 至 756</h4>
+      <p>KOSPI 12/3 收盘 <strong>+3.17%</strong> 报 5,518.27，为 11/4 以来首次收于 5,500 以上。KOSDAQ <strong>+3.27%</strong> 报 756.13。这是六连涨——外资连续 6 个交易日净买入 <strong>$57</strong> 亿，养老金连续 5 日净买入 <strong>$9.96</strong> 亿。<b>领涨：</b>三星电子 <strong>+2.81%</strong> 报 201,000 韩元（重回 20 万韩元关口），SK Hynix <strong>+3.56%</strong> 报 1,337,000 韩元。电力设备股暴涨——HD Hyundai Electric <strong>+20.08%</strong>、Taihan Cable <strong>+17.28%</strong>、LS ELECTRIC <strong>+13.38%</strong>——因美国 House 通过能源基建许可简化法案。分析师认为 KOSPI 收于 6,000 以上才是趋势反转确认。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>奢侈品在华失势 · 中国消费价值观转变</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">奢侈品</span>
+        <h4>西方奢侈品在华失势：不只消费疲软，更是「价值观转变」——国产品牌崛起受益</h4>
+        <p>Table.Briefings 12/4 深度分析，欧洲奢侈品集团（LVMH / Kering / Richemont / Hermès）在中国不仅面临消费疲软，更面对「根本性价值观转变」——年轻消费者不再认为「西方 = 高级」。Luxury Society 同日报道，中国本土品牌正在改写奢侈品营销剧本，LVMH 等必须应对中国消费者行为变化 + 国产品牌崛起的双重挑战。此前有分析称 LV 在华 7 月销售估降 <strong>30%</strong>，头部品牌逆势涨价聚焦顶层客户，中端品牌大幅降价促销——策略分化明显。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这不只是「中国消费疲软」——是「中国消费者对西方品牌的心理溢价」在消失。对 lainy 的金融视角：① LVMH/Kering 的中国收入占比 20-30%，如果结构性流失不是周期性的，估值要下修；② 国产替代受益：毛戈平（彩妆）、上下（高端家居）、观夏（香氛）等国产高端品牌在填补空缺；③ 中国消费报告 2026 显示消费者「衡量价值 vs 价格」——理性化趋势 = 中端品牌最大受害者。</div>
+        <div class="ticker">📌 关联标的：LVMH / Kering / Richemont（欧洲奢侈品，短期承压）/ 毛戈平 1318.HK（国产高端彩妆替代）— 国产替代逻辑</div>
+        <div class="source">来源：<a href="https://table.media/en/china/column/luxury-industry-western-brands-are-losing-their-appeal-in-china" target="_blank">Table.Briefings</a> · <a href="https://luxurysociety.com/en/how-chinas-leading-brands-are-rewriting-the-luxury-marketing-playbook/" target="_blank">Luxury Society</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [品牌设计/制造] → 中游 [零售/电商渠道] → 下游 [消费者] — 当前受损环节：西方品牌中游（价值观溢价消失），受益环节：国产高端品牌（填补空缺）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>周五轻松一下</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">体育</span>
+        <h4>F1 阿布扎比大奖赛周末开赛：赛季收官战，Hamilton 代表 Mercedes 最后一舞</h4>
+        <p>AP 12/4 报道，F1 季后赛程：12/4-6 阿布扎比 Yas Marina Circuit 大奖赛——赛季收官战。Hamilton 代表 Mercedes 的最后一场比赛即将到来（2026 赛季他将转投 Ferrari），这将是 Mercedes 七冠王时代的告别战。同期 NFL Week 13 赛程继续，NBA 常规赛进入 12 月密集赛程。</p>
+        <div class="why">🦞 <b>花边点评：</b>Hamilton 转会 Ferrari 是 2026 赛季最大叙事——Mercedes 七冠王的最后一场，不管是情怀还是商业价值都拉满。lainy 周末如果刷到 F1 新闻，Hamilton in red = 2026 的视觉冲击。</div>
+        <div class="source">来源：<a href="https://apnews.com/article/gary-player-golf-a80528b42e2461972f37efab305a69ed" target="_blank">AP News</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
