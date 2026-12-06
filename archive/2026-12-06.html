@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-06</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+    --tech: #B8B0D5; --energy: #C4A77D; --gold: #B8A07E;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74, 70, 64, 0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 20px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none !important; padding-bottom: 4px !important; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; color: var(--text-dim); font-size: 13px; }
+  .card .why::before { content: "🦞 "; font-style: normal; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.energy { background: #C4A77D18; color: var(--energy); }
+  .tag.gold { background: #B8A07E18; color: var(--gold); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #f0ede5; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+  .closed { color: var(--text-dim); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 6 日</h1>
+    <div class="subtitle">周六 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>英伟达内控风暴升级：</b>SEC 正式提交延迟申报（Form 12b-25），PwC 审计意见被撤回，董事会调查范围扩大到黄仁勋与员工关系 + 台湾出口管制违规——10-Q 必须在 12/9 前提交。</li>
+      <li><b>沙特对胡塞武装开战：</b>沙特主导联军 12/5 对也门胡塞武装展开「坚决军事行动」，空袭萨那等 6 省——红海航运安全风险再升级。</li>
+      <li><b>巴菲特长眠奥马哈：</b>12/3 已在家乡小型仪式下葬，与发妻苏珊同葬一园；伯克希尔明年股东大会将举行公开致敬。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>英伟达内控风暴持续升级</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">英伟达 · 持续关注</span>
+        <h4>英伟达 SEC 正式提交延迟申报：PwC 审计意见被撤回，调查扩大到黄仁勋个人关系 + 台湾出口管制</h4>
+        <p>12/4 英伟达向 SEC 提交 Form 12b-25（延迟申报通知），由 CFO Colette Kress 签署。核心披露：<strong>①</strong> 高管未能「在顶层设定适当基调」，未能按规定报告相关方关系；<strong>②</strong> 管理层和 PwC 对 FY2026 内控有效性的结论「不再可信赖」，PwC 的审计意见同步撤回；<strong>③</strong> 董事会调查范围扩大到：黄仁勋与英伟达员工的关系、一名前高管与 Super Micro 销售负责人的关系、以及可能的出口管制违规——英伟达正在重新评估在台湾的某些受控产品出货；<strong>④</strong> 公司称这些缺陷未导致过去财报数据错误重述；<strong>⑤</strong> 拟在 12/9 延期截止前提交 10-Q。英伟达股价周四收盘跌 <strong>7.81%</strong>，SOX 芯片 ETF 跌 <strong>6.4%</strong>。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>昨天报了「10-Q 延迟 + 内控缺陷」，今天是实质升级——PwC 审计意见被撤回意味着此前所有 FY2026 财务报告的审计背书都失效了。更关键的新增量：调查从「前销售主管」扩大到黄仁勋本人与员工的关系、Super Micro 关联、以及台湾出货的出口管制合规。这不是财务问题，是公司治理 + 国家安全双重雷。对 lainy 的金融视角：① 如果 PwC 最终出具否定意见，NVDA 估值锚会动摇；② 出口管制违规可能触发 BIS 罚款或出口许可撤销——直接影响数据中心芯片出货；③ 12/9 是关键日——如果 10-Q 再延迟，SEC 可能启动强制退市程序。</div>
+        <div class="ticker">📌 关联标的：NVDA（核心承压）/ SMH（半导体 ETF 情绪）/ 513760 半导体ETF（A 股映射）/ Super Micro SMCI（关联调查）— 短期风险溢价上升，调查结果未出前承压</div>
+        <div class="source">来源：<a href="https://cellcog.ai/blog/nvidia-delays-10q-material-weaknesses/" target="_blank">CellCog</a> · <a href="https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q" target="_blank">Axios</a> · <a href="https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form" target="_blank">Filing Insights</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">Amazon × HBM4</span>
+        <h4>Amazon 谈判三星 + SK 海力士供应 HBM4/HBM4E——Trainium4 AI 加速器内存锁定两大来源</h4>
+        <p>12/4-5 多家媒体报道，Amazon Web Services（AWS）正在与三星电子和 SK 海力士谈判采购 HBM4 和 HBM4E 内存，用于下一代 Trainium4 AI 加速器。继上周 Trainium3 正式挑战英伟达之后，Amazon 正在锁定内存供应链——这意味着 AWS 的自研芯片战略不仅停留在芯片设计，而是深入到 HBM 供应链层面。三星和 SK 海力士是目前仅有的两家能量产 HBM4 的厂商。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是 Amazon「去英伟达化」战略的关键一步——Trainium3 挑的是 GPU 设计，Trainium4 的 HBM4 采购是在锁内存。对 HBM 格局的影响：SK 海力士已经绑定英伟达 + Microsoft，现在再加 Amazon；三星绑定 Broadcom + Amazon。两大内存厂都被 AI 云厂瓜分完毕，美光（MU）进一步被边缘化。对 lainy：HBM 双寡头的定价权在持续强化——这不是周期性内存，是结构性稀缺资源。</div>
+        <div class="ticker">📌 关联标的：000660.KS SK 海力士 / 005930.KS 三星 / AMZN Amazon / NVDA（云厂自研芯片长期替代风险）— HBM 双寡头受益，MU 被边缘化风险上升</div>
+        <div class="source">来源：<a href="https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html" target="_blank">DigiTimes</a> · <a href="https://www.gurufocus.com/news/9239650/amzn-amazon-negotiates-hbm4-memory-supply-from-samsung-sk-hynix-for-trainium4" target="_blank">GuruFocus</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">特朗普 · 芯片国安</span>
+        <h4>特朗普在里根国防论坛定调：半导体 = 核心国安装备，类比航空母舰</h4>
+        <p>12/5 特朗普在里根国家国防论坛发表讲话，将半导体定位为与航空母舰同等级别的「核心国安硬件」，同时国会参议院正在质询英伟达——一家其芯片驱动了大部分 AI 热潮的公司。特朗普将半导体和 AI 与 $1.5 万亿国防预算需求绑定。商务部长 Lutnick 也在接受国会审查中。这标志着美国芯片政策从「产业政策」正式转向「国防政策」——意味着出口管制将更加严格，且预算可能向芯片制造倾斜。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>把芯片比作航母，意思是「芯片不能依赖外国制造」。对市场的影响：① TSMC 亚利桑那扩建将继续获得政策红利（特朗普此前已宣布 TSMC 总投资达 $3650 亿）；② 英伟达出口管制合规调查会更严——与上面 PwC 事件叠加，NVDA 的地缘政治风险溢价在上升；③ 国防预算 $1.5 万亿中有多少流向芯片？这对 AMAT/LRCX 等设备商也是利好。</div>
+        <div class="ticker">📌 关联标的：TSM（TSMC 美国建厂受益）/ NVDA（管制趋严承压）/ AMAT（设备商国防预算受益）/ LRCX — 芯片「国防化」利好本土制造 + 设备商</div>
+        <div class="source">来源：<a href="https://cryptobriefing.com/trump-chips-national-security-nvidia-scrutiny/" target="_blank">CryptoBriefing</a> · <a href="https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06" target="_blank">AP News</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品] → 中游 [代工 TSMC/三星] → 下游 [AI 芯片 NVDA/AMZN Trainium] → 终端 [云厂 MSFT/GOOG/Meta] — 当前承压环节：下游 NVDA（内控 + 出口管制双重风险），受益环节：中游 HBM 双寡头（三星+SKH 绑定所有云厂）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>沙特开战胡塞 · 伊朗外长喊话 · 巴菲特下葬</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">也门局势</span>
+        <h4>沙特主导联军对胡塞武装展开「坚决军事行动」——空袭萨那等 6 省，要求平民撤离也门石油公司关键设施</h4>
+        <p>12/5 沙特主导的多国联军发言人图尔基·马利基在社交媒体宣布，联军已对也门胡塞武装「采取坚决军事反击行动」，回应胡塞对沙特境内平民和民用设施的袭击。联军同时要求平民撤离也门石油公司（YPC）位于首都萨那的关键设施所在区域，并公布地图标点。据 Wikipedia 记载，联军摧毁了胡塞 5 个弹道导弹储存隧道和 4 个发射器。这是数月以来沙特对胡塞最大规模军事行动。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>红海/曼德海峡安全形势再度升级——胡塞此前对沙特 Red Sea 港口的袭击已经让 Brent 一度破 $100。现在沙特直接空袭萨那 = 冲突升级信号。对油价：短期地缘溢价再升，Brent 周末报 $91.66 已计入部分风险。对航运：曼德海峡 + 霍尔木兹双咽喉仍在紧张中。对 lainy：这条线直接传导到油价 → 通胀 → 美联储政策 → 科技股估值，是当前最大的宏观风险变量。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / 600028 中国石化 / XOM 埃克森美孚 — 地缘溢价上升利好油价，但 JETS 航空 / XLY 消费受损</div>
+        <div class="source">来源：<a href="https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis" target="_blank">Express Tribune</a> · <a href="https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972" target="_blank">DW</a> · <a href="https://www.jpost.com/middle-east/article-917186" target="_blank">Jerusalem Post</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">美伊 · 伊朗外长</span>
+        <h4>伊朗外长在多哈论坛表态：与美方谈判的所有渠道仍敞开——但「非战非和」局面不可接受</h4>
+        <p>12/5 伊朗外长阿拉格齐在卡塔尔多哈论坛上表示，对伊朗而言当前「非战非和」的局面不可接受，局势无法长期持续。他强调伊朗更倾向外交解决，但取决于美方是否认真。伊朗已提出方案，诉求与美伊谅解备忘录一致——「方案就摆在桌面上，他们随时可以采纳」。同时，美国民众对美军信心跌至 41%（2018 年调查启动以来最低，从 70% 跌至 41%），支持对伊朗军事行动的比例从 6 月的 54% 降至 45%。</p>
+        <div class="why">🦞 <b>市场含义：</b>伊朗外长释放谈判信号 = 地缘风险降温的可能性在增加。如果美伊谈判恢复，油价可能快速回落 $10-15（Brent 回 $80s）。但注意：美国国内对伊朗军事行动的支持率正在下降（45% vs 54%），政治上特朗普有动机「找台阶下」。反向风险：沙特同时对胡塞开战 = 海湾联盟在「自己解决问题」，可能削弱美伊谈判的紧迫性。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（谈判成功则回落）/ SPY 美股（地缘降温利好风险偏好）/ GLD 黄金（避险需求可能降温）</div>
+        <div class="source">来源：<a href="https://k.sina.com.cn/article_7857201856_1d45362c001908wpwb.html" target="_blank">新浪国际</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">巴菲特</span>
+        <h4>巴菲特长眠奥马哈：12/3 小型家庭仪式下葬，与发妻苏珊同葬一园——伯克希尔明年股东大会将公开致敬</h4>
+        <p>12/5 AP 报道，巴菲特之子霍华德·巴菲特透露，巴菲特已于 12/3 在家乡内布拉斯加州奥马哈的林茵纪念公园（Forest Lawn Memorial Park）举行小型家庭仪式下葬，仅三名子女和仍在世的胞妹出席。巴菲特与 2004 年辞世的第一任妻子苏珊·巴菲特长眠于同一座墓园。霍华德表示，友人日后计划举办追思会，明年伯克希尔·哈撒韦年度股东大会也将举行公开致敬仪式。巴菲特 12/1 辞世，享年 96 岁。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>巴菲特选择在家乡、在发妻身旁、以最小仪式告别——这很巴菲特。低调、务实、不张扬。对市场：伯克希尔年度股东大会的公开致敬将成为一个时代落幕的正式句号。对 lainy：BRK.A/BRK.B 的继承问题（Greg Abel 接棒）已经在巴菲特生前安排好，不会对股价产生冲击。但「巴菲特溢价的消失」——即市场对 BRK 给予的「传奇折扣」——可能在 1-2 年内逐步反映。</div>
+        <div class="ticker">📌 关联标的：BRK.A / BRK.B — 继承已安排，短期无股价冲击；长期「传奇溢价」可能逐步消失</div>
+        <div class="source">来源：<a href="https://apnews.com/article/warren-buffett-burial-death-ec8d5d8297f05c34b547b7387fec8084" target="_blank">AP News</a> · <a href="https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html" target="_blank">CNBC</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">盖茨 vs 马斯克</span>
+        <h4>盖茨与马斯克公开互喷：「马斯克大骗子」vs「盖茨是不折不扣的坏人」</h4>
+        <p>盖茨日前接受采访驳斥马斯克关于削减 USAID 资金未致人死亡的说法，称其为「弥天大谎」，表示 USAID 在艾滋病、疟疾、结核病方面做了大量救命工作，预算削减导致数十万人丧生。马斯克 12/5 在 X 平台回击：「盖茨就是个不折不扣的坏人，毫无可取之处。」这场美国两大富豪的公开互喷正在持续发酵。</p>
+        <div class="why">🦞 <b>花边视角：</b>这不是第一次科技富豪互喷（ Musk vs Zuck 的笼中格斗约战还在），但这次涉及的是严肃议题——USAID 削减是否导致人道危机。对 lainy：轻松看，但也反映了硅谷巨头在 DOGE（政府效率部）改革中的分歧正在公开化。</div>
+        <div class="source">来源：<a href="https://k.sina.com.cn/article_7857201856_1d45362c001908wpwb.html" target="_blank">新浪国际</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油开采 — 沙特阿美/伊朗NIOC] → 中游 [航运 — 曼德海峡/霍尔木兹双咽喉] → 下游 [炼化 — 中石化/ExxonMobil] — 当前关键变量：沙特对胡塞开战 + 伊朗外长释放谈判信号 = 地缘博弈复杂化</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>FOMC 12/9 加息 100% 定价 · CPI 关键变量</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">FOMC 12/9</span>
+        <h4>美联储 12/9 加息 25bp 概率升至 100%——但非农数据偏弱可能改变 dot plot 叙事</h4>
+        <p>本周宏观焦点全部集中在 12/8-9 FOMC 会议。Fed funds futures 定价 25bp 加息概率已达 <strong>100%</strong>（从昨天的 91.9% 升至 100%），将联邦基金利率从 3.75-4.00% 提升至 <strong>4.00-4.25%</strong>——这将是 2026 年第二次加息。10 年期美债收益率仍收于 <strong>5%</strong> 以上，全周涨近 8bp；2 年期收益率报 <strong>4.8%</strong>，全周涨近 10bp。但上周公布的 11 月非农意外减少 6000 人（预期 +9 万），可能给 FOMC 的鹰派成员带来犹豫——焦点转向 dot plot 对 2027 的信号。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>加息本身已经完全定价（市场不会因为 25bp 而大跌），真正的变量是：① 非农数据偏弱——如果 FOMC 声明承认就业市场走弱，dot plot 可能下修 2027 加息路径，这反而是鸽派信号；② 如果 FOMC 坚持鹰派 + 上修 2027 路径，纳指可能再跌 2-3%。对 lainy：当前最关键的一句话——加息本身不是新闻，dot plot 和新闻发布会才是。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，dot plot 鸽派则反弹）/ GLD 黄金（$3,783，非农偏弱已推升）/ 513130 港股通科技ETF — 鸽派利好科技，鹰派利空</div>
+        <div class="source">来源：<a href="https://en.coinotag.com/fed-rate-hike-december-fomc-25-basis-points" target="_blank">CoinOTAG</a> · <a href="https://alanlongbon.substack.com/p/the-us-feds-december-meeting-a-hike" target="_blank">Alan Longbon</a> · <a href="https://news.futunn.com/en/post/1006590294/weekly-outlook-the-fed-leads-global-central-banks-in-year" target="_blank">Futu News</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">Citi 金价</span>
+        <h4>花旗下调短期金价目标：0-3 个月 $3,700 / 6-12 个月 $4,200——宏观压力与长期看涨并存</h4>
+        <p>花旗（Citi）本周将 0-3 个月金价目标从 $3,800 下调至 <strong>$3,700</strong>/oz，6-12 个月目标维持 <strong>$4,200</strong>/oz。当前金价 <strong>$3,783</strong>（+0.3%），处于两者之间。Saxo Bank 认为大宗商品在美元走强 + 收益率上升环境下仍能持稳。ING 指出油价正走向 6 月以来首次月度下跌（地缘风险溢价消退 + 中东供应改善）。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>花币的双目标 = 短期承压（加息 + 美元强 + 美债 5%+），中长期看涨（央行购金 + 地缘 + 降息预期）。对 lainy 的配置框架：短期可能回调到 $3,700，但 $4,200 的 12 个月目标意味着当前价位仍有 ~11% 上行空间。策略：回调是加仓机会，不是止损。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 $3,783 / 518880 黄金ETF（A 股）/ GLD（美股）/ SLV 白银 $46.12 — 短期承压，中长期央行购金支撑</div>
+        <div class="source">来源：<a href="https://commoditynews.morgandowney.com/news/2026-12-05" target="_blank">Morgan Downey Commodity News</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 传导链：加息 25bp（已定价）→ dot plot 对 2027 信号（真正变量）→ 美债收益率 / 美元 → 风险偏好 → 科技股估值 — 关键日：12/9 FOMC + 10-Q 截止日同日</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>周末休市 · 周五收盘参考</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag gold">贵金属</span>
+        <h4>黄金 $3,783（+0.3%）/ 白银 $46.12（-0.6%）——非农偏弱推升避险，但美元强势压制</h4>
+        <p>现货金 <strong>$3,783</strong>/oz（+0.3%），白银 <strong>$46.12</strong>（-0.6%）。金银走势分化——非农数据偏弱推升降息预期利好黄金，但美元指数 <strong>104.95</strong> 走强压制白银。Citi 0-3 个月目标 $3,700 / 6-12 个月 $4,200。</p>
+        <div class="why">🦞 <b>市场含义：</b>黄金在 $3,750-3,800 区间震荡，FOMC 12/9 是方向选择关键。鸽派 → 金价冲 $3,850+；鹰派 → 回测 $3,700。央行购金趋势不变（结构支撑），地缘风险（沙特开战胡塞）提供额外避险买盘。</div>
+        <div class="ticker">📌 关联标的：518880 黄金ETF / 600547 山东黄金 / GLD / SLV — 央行持续购金，中长期看涨；短期 FOMC 前观望</div>
+        <div class="source">来源：<a href="https://commoditynews.morgandowney.com/news/2026-12-05" target="_blank">Morgan Downey</a> · <a href="https://goldprice.com/gold-price-today" target="_blank">GoldPrice</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag energy">工业金属</span>
+        <h4>铜价 $12,468/吨（-0.7%）——美元走强 + AI 需求忧虑拖累</h4>
+        <p>LME 铜 <strong>$12,468</strong>/吨（-0.7%），连跌两日。美元指数 104.95 走强压制金属价格；同时英伟达内控风暴引发 AI 资本开支忧虑——AI 数据中心是当前铜需求增长最快领域之一。锡价周五跌 <strong>$1,857</strong>（-4%），因 OpenAI 营收增长不及预期拖累科技情绪。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>铜价走弱 = 双重信号：① 美元强让所有以美元计价的大宗商品承压；② AI 资本开支疑虑 = 如果英伟达出了大问题，AI 基建投资可能放缓，铜的需求增长逻辑会动摇。对 lainy：短期铜价承压，但 AI 数据中心的长期电力/铜需求不会因为一家公司的内控问题而消失。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / 江西铜业 600362 / 紫金矿业 601858 / Freeport FCX / COPX — 短期承压，AI 长期需求逻辑未变</div>
+        <div class="source">来源：<a href="https://commoditynews.morgandowney.com/news/2026-12-05" target="_blank">Morgan Downey</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag energy">原油</span>
+        <h4>Brent $91.66 / WTI $83.25——OPEC+ 维持 12 月产量不变，沙特开战胡塞推升地缘溢价</h4>
+        <p>周末 Brent 报 <strong>$91.66</strong>（+0.03%），WTI <strong>$83.25</strong>（+0.1%）。OPEC+ 决定 12 月产量维持在 9 月水平不变——7 个自愿减产成员国的产量配额未调整。同时沙特对胡塞武装开战推升地缘溢价。但 ING 指出油价正走向 6 月以来首次月度下跌——地缘风险溢价在消退 + 中东供应改善。NYMEX 天然气 <strong>$3.579</strong>/MMBtu（-0.2%）。</p>
+        <div class="why">🦞 <b>市场含义：</b>两个方向拉扯：① OPEC+ 维持产量 + ING 看月跌 = 供应面偏松；② 沙特开战胡塞 + 伊朗谈判信号 = 地缘面双向波动。结果：Brent 在 $90 附近震荡，方向取决于 12/9 FOMC 和美伊谈判进展。</div>
+        <div class="ticker">📌 关联标的：Brent $91.66 / WTI $83.25 / 600028 中国石化 / 601857 中国石油 / XOM 埃克森美孚 — OPEC 维持产量 + 地缘事件 = 短期 $88-95 区间震荡</div>
+        <div class="source">来源：<a href="https://commoditynews.morgandowney.com/news/2026-12-05" target="_blank">Morgan Downey</a> · <a href="https://thedailyscout.com/s/2nmHjk9eMPk" target="_blank">The Daily Scout</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 传导链：OPEC 维持产量 + 沙特开战胡塞 → 油价 $90 震荡 → 通胀粘性 → FOMC 加息定价 → 美元 105 → 金属承压 / 黄金避险 — 当前格局：大宗商品整体在「加息 + 强美元」环境下等待 FOMC 方向</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>伊朗冬季停电危机 · OPEC+ 产量政策</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag energy">伊朗电力</span>
+        <h4>伊朗面临冬季停电和天然气短缺——5/6/14 号天然气处理厂年底前才恢复运营</h4>
+        <p>OilPrice 12/5 报道，伊朗正准备应对冬季电力短缺和天然气供应危机。伊朗天然气日产量缺口持续，5/6/14 号天然气处理设施预计要到 <strong>12 月底</strong>才能恢复运营。这意味着伊朗冬季可能面临工业限电 + 民用取暖不足的双重压力。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>伊朗天然气短缺 = ① 伊朗国内经济压力上升 → 可能增加谈判动机（与外长多哈论坛表态一致）；② 如果伊朗限制出口以保国内供应，全球天然气市场可能收紧；③ TTF 欧洲天然气 €80/MWh 已经高位，如果伊朗 LNG 出口受限，亚洲溢价可能扩大。</div>
+        <div class="ticker">📌 关联标的：TTF €80/MWh / NYMEX $3.579/MMBtu / LNG 钱尼尔能源 — 伊朗供应不确定 + 欧洲冬季需求 = 天然气高位维持</div>
+        <div class="source">来源：<a href="https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html" target="_blank">OilPrice</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag energy">OPEC+</span>
+        <h4>OPEC+ 维持 12 月产量不变 + 与 IRU 首次能源对话——道路运输在能源转型中的角色</h4>
+        <p>OPEC+ 7 个自愿减产成员国决定 12 月产量维持在 2026 年 9 月水平不变。同时 OPEC 与国际铁路联盟（IRU）在维也纳举行首次能源对话会议，讨论石油市场、长期展望以及道路运输在能源转型中的角色。Morgan Downey 指出：电力/数据中心需求到 2030 年将翻倍，贸易绕过霍尔木兹的管道正在削减流量，但 2027-28 年石油供应仍过剩。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>OPEC+ 不增产 = 在 $90 油价水平选择「观望」——既不压价也不追涨。这给油价一个 $85-95 的隐性区间。对 lainy：三桶油（中石油/中石化/中海油）在 $85+ 油价下的盈利弹性依然强劲——每涨 $10 利润增 15-20%。</div>
+        <div class="ticker">📌 关联标的：600028 中国石化 / 601857 中国石油 / 600938 中海油 / XOM 埃克森美孚 / CVX 雪佛龙 — 油价 $85-95 区间利好三桶油盈利</div>
+        <div class="source">来源：<a href="https://wisevoter.com/world/2026/12/05/opec-iru-energy-dialogue-road-transport" target="_blank">Wisevoter</a> · <a href="https://thedailyscout.com/s/2nmHjk9eMPk" target="_blank">The Daily Scout</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油开采 — OPEC+ 维持产量] → 中游 [天然气处理 — 伊朗短缺] → 下游 [炼化 + 电力 — 三桶油/ExxonMobil] — 当前格局：OPEC 维持 + 伊朗短缺 = 油气高位震荡</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>周六休市 · 周四 12/4 收盘参考</small></h2>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股 — 12/4 收盘：沪指 -1.24% 报 3,619 / 深成指 -3.03% / 创业板 -4.48% / 成交 2.02 万亿</h4>
+      <p>12/4 收盘三大指数普跌，创业板重挫 <strong>-4.48%</strong>。导火索为 OpenAI 营收不及预期叠加英伟达延迟财报及高管调查，引发 AI 投资叙事动摇，科技板块全面回调。<b>热点：</b>量子密码概念股逆市走强——格尔软件 5 天 4 板、大唐电信 3 连板、三未信安/电科网安 5 天 3 板。<b>成交</b> 2.02 万亿，资金面偏紧。<b>本周</b> A 股受外围科技股拖累，但量子/密码等国产替代主题逆势走强。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 — 12/4 收盘：恒指 -1.17% 报 22,273 / 恒生科技 -1.38% / MiniMax 逆市涨超 17%</h4>
+      <p>恒指失守 22,300 关口，恒生科技跌 <strong>-1.38%</strong>。AI 概念股整体回调但 MiniMax 逆市大涨 <strong>+17%</strong>+，成为港股最亮眼的 AI 个股。美债收益率 5%+ + 油价高位 = 港股面临「资金外流 + 估值下调」双重压力。<b>下周关注：</b>FOMC 12/9 结果对港股流动性至关重要——鸽派则恒指有望收复 22,500，鹰派则可能下探 22,000。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股 — 12/4 收盘：纳指 -2.37% 报 24,187 / S&amp;P 500 -1.47% 报 7,297 / 道指 -0.77% 报 50,761 / VIX +17%</h4>
+      <p>美股大型科技股全线下跌，英伟达跌逾 <strong>7%</strong>，微软跌逾 <strong>3%</strong>，特斯拉跌逾 <strong>3%</strong>，谷歌跌逾 <strong>2%</strong>。VIX 飙升 <strong>17%</strong>。SOX 芯片 ETF 跌超 <strong>6%</strong>——AI 需求质疑 + 英伟达内控风暴是主因。<b>周末期货：</b>S&P 500 期货报 7,305（-1.5%），市场情绪仍偏弱。<b>下周超级周：</b>FOMC 12/8-9 + CPI 数据 + 英伟达 10-Q 12/9 截止日——三个事件同日。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股 — 12/4 收盘：KOSPI -5.02% 报 5,242 / 盘中两次熔断 / 从涨 3% 翻转到暴跌 5%</h4>
+      <p>KOSPI 12/4 经历剧烈震荡——盘中一度涨 <strong>3%</strong>（六连涨后惯性冲高），随后因美股芯片股暴跌传导，单日重挫 <strong>-5.02%</strong> 报 5,241.55，盘中两次触发熔断。日内高低差达 455 点。三星电子、SK 海力士均大幅下跌。金融新闻报道指出：「OpenAI 警告震动了 KOSPI」——AI 叙事动摇直接打击韩国权重股。<b>下周</b>：韩股将受 FOMC + 英伟达 10-Q 双重影响，三星/SK 海力士波动率可能维持高位。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>消费降级持续 · 酒消费分化</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">消费趋势</span>
+        <h4>2026 年消费降级比想象中更严重：人均三四百元餐厅关门，5 元麦当劳排长龙</h4>
+        <p>腾讯新闻 12/5 报道指出消费降级四个明显现象：① 人均三四百元的中端餐厅数量一路下滑；② 麦当劳 5 元板烧鸡腿堡门前大排长龙；③ 瑞幸和库迪价格战消费者欢呼；④ 消费者从「买商品」转向「买体验」——服务零售 +5.3% 远超商品零售 +1.1%。36 氪同日报道「酒消费分化时代」——两极狂欢、中间承压，2026 春节酒市高端与低端火爆、中端萎缩。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>消费降级不是新概念，但 2026 年底的数据显示它比预期更深、更广。对 lainy 的消费股配置：① 中端消费（呷哺呷哺、海澜之家）是最危险的位置——两头挤压；② 高端（茅台、海底捞）韧性强；③ 低端（瑞幸、蜜雪冰城）在价格战中反而扩张份额。选股逻辑：「要么最贵，要么最便宜，中间死」。</div>
+        <div class="ticker">📌 关联标的：600519 贵州茅台（高端韧性）/ 瑞幸（低价扩张）/ 002747 埃斯顿（中端承压）— 消费降级利好两端，挤压中端</div>
+        <div class="source">来源：<a href="https://news.qq.com/rain/a/20261029A085FQ00" target="_blank">腾讯新闻</a> · <a href="https://36kr.com/p/3705571749884674" target="_blank">36氪</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原材料] → 中游 [制造 — 食品/家电] → 下游 [渠道 — 餐饮/电商/超市] — 当前受损环节：中端中游制造（价格战+成本上升），受益环节：低价下游（瑞幸/库迪/麦当劳）+ 高端消费（茅台/海底捞）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>陆毅女儿出道 · 央视盛典 · 复仇者联盟 5</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">星二代出道</span>
+        <h4>陆毅女儿贝儿（陆雨萱）出道首秀央视鸿蒙星光盛典——刚满 18 岁签约百沐娱乐</h4>
+        <p>12/5 央视鸿蒙星光盛典上，陆毅的女儿贝儿（陆雨萱）以小提琴演奏者身份登台完成出道首秀，距离她 18 岁生日当天官宣签约百沐娱乐仅一个多月。整场盛典星光云集，但率先被推上热搜的却是这位刚满 18 岁的新面孔。这是她出道后的首个公开舞台表演。</p>
+        <div class="why">🦞 <b>花边点评：</b>星二代出道自带流量——陆毅 + 鲍蕾的基因果然强大，贝儿的颜值和才艺双双在线。18 岁就上央视盛典，资源确实不一样。lainy 如果刷到热搜，这就是为什么全网都在讨论。</div>
+        <div class="source">来源：<a href="https://k.sina.com.cn/article_7857201856_1d45362c001908wq9p.html" target="_blank">新浪娱乐</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">漫威</span>
+        <h4>《复仇者联盟 5》话题持续发酵——鸿蒙星光盛典同日还有漫威新动态</h4>
+        <p>新浪娱乐 12/6 早间报道提及《复仇者联盟 5》相关话题持续在社交平台发酵，与央视鸿蒙星光盛典同为热搜关键词。具体漫威新动态细节待跟进。</p>
+        <div class="why">🦞 <b>轻松一下：</b>漫威宇宙第五阶段的消息总是能让粉丝和吃瓜群众都兴奋。lainy 周末如果需要放松，可以关注一下相关热搜。</div>
+        <div class="source">来源：<a href="https://k.sina.cn/article_7857201856_1d45362c001908wq1s.html" target="_blank">新浪娱乐</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技花边 <small>一条就好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">航运减排</span>
+        <h4>全球航运减排谈判达成初步共识——IMO 第 85 届海保会闭幕，2050 净零目标推进中</h4>
+        <p>国际海事组织（IMO）海上环境保护委员会第 85 届会议 12/4 在伦敦闭幕。虽未能最终敲定国际航运业温室气体减排规则，但各方初步形成了一揽子中期减排措施方案概要。全球航运业温室气体排放约占全球总量的 3%。IMO 2023 年提出 2050 年前后实现净零排放目标，2025 年 4 月批准净零框架草案，原计划 2025 年 10 月通过但因分歧休会一年。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>航运占全球碳排放 3%——比很多人想象的大。航运减排 = ① 新船燃料转型（LNG/甲醇/氨）→ 利好替代燃料技术公司；② 船舶能效升级 → 利好改装服务；③ 碳税/碳交易机制可能覆盖航运 → 增加运输成本。对 lainy：这是一条「慢但不可逆」的长期趋势。</div>
+        <div class="source">来源：<a href="https://k.sina.com.cn/article_7857201856_1d45362c001908wpwb.html" target="_blank">新华社/新浪</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
