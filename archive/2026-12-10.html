@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-10</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C; --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 4px solid var(--macro); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74,70,64,0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 20px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; font-size: 13px; font-style: normal; }
+  .card .why::before { content: "💡 "; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.tech { background: #B8B0D518; color: var(--tech); }
+  .source { font-size: 12px; color: var(--text-dim); margin-top: 8px; }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 10 日</h1>
+    <div class="subtitle">周四 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>Fed 加息落地：</b>美联储 12/9 宣布加息 25bp 至 4.00-4.25%（年内第二次），Powell 暗示 2027 年可能继续紧缩；特朗普怒斥 Fed「绞杀美国经济」，美股收盘近平。</li>
+      <li><b>Broadcom 财报炸裂：</b>Q4 营收 $354 亿（+97%），AI 芯片收入 $223 亿（+245%），净利翻倍至 $157 亿——AI 芯片需求远未熄火。但 LA Times 报道 AI 内存超级周期出现裂缝。</li>
+      <li><b>伊朗全国停摆：</b>因战争导致燃料短缺，伊朗宣布全国停工省油；霍尔木兹 LNG 船遭袭持续。中国 11 月 CPI 降至 0.6%、PPI 回落至 5.3%。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>你最近在学的那条线</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">Broadcom Q4 财报</span>
+        <h4>Broadcom Q4 营收 $354 亿（+97%），AI 芯片收入 $223 亿暴增 245%——净利翻倍至 $157 亿，远超预期</h4>
+        <p>Broadcom 12/9 美东盘后发布 FY2026 Q4 财报：营收 <strong>$35.4</strong> 亿（同比 <strong>+97%</strong>），净利润 <strong>$15.7</strong> 亿（每股 $3.22），较去年同期 $8.5 亿翻近一倍。CEO Hock Tan 表示：「Q4 AI 半导体收入 <strong>$223</strong> 亿，同比增长 <strong>245%</strong>。」全年营收指引也超分析师预期。AI 定制芯片（XPU）和网络芯片需求远未见顶。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Broadcom 是英伟达之外 AI 芯片赛道最大赢家。$223 亿 AI 半导体单季收入 = 全年化近 $900 亿，证明 hyperscaler 定制 ASIC 需求与英伟达 GPU 并行爆发。对 lainy 的金融视角：① 验证 AI capex 还在加速，并未放缓；② Broadcom 三星代工合作的意义在此彰显——TSMC 产能被英伟达塞满，Broadcom 走三星路线拿到产能；③ 对 SK Hynix HBM4 供应也是利好，Broadcom ASIC 同样需要 HBM。</div>
+        <div class="ticker">📌 关联标的：AVGO（Broadcom，核心受益）/ TSM（TSMC）/ 000660.KS（SK Hynix）/ 005930.KS（三星）— AI 芯片需求双线验证</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" target="_blank">CNBC</a> · <a href="https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html" target="_blank">PR Newswire</a> · <a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" target="_blank">Broadcom IR</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">英伟达 · 国会听证</span>
+        <h4>黄仁勋今日赴众议院情报委员会闭门作证——主席 Crawford 将追问中国间谍风险</h4>
+        <p>CNBC 报道，英伟达 CEO 黄仁勋定于 12/10（周四）在众议院情报委员会进行闭门、机密级听证。主席 Mike Crawford 表示将重点追问英伟达在防止 AI 芯片经第三国流入中国方面的合规漏洞，以及与中企的技术接触是否存在间谍风险。此次听证不留公开记录。此前联邦检察官已正式起诉中国公民涉嫌转运英伟达芯片（12/8 早报已报）。</p>
+        <div class="why">🦞 <b>市场含义：</b>这是 AI 芯片出口管制升级的最新信号。机密听证 = 内容不公开，但市场会从后续政策走向推测讨论内容。如果听证后出台更严格的出口管制（比如扩展到 H200 降规版或更多第三国限制），将直接影响英伟达中国区收入。对 lainy：关注本周五英伟达股价反应——如果市场解读为「管制升级风险」，短期利空 NVDA；如果解读为「作秀成分多」，影响有限。</div>
+        <div class="ticker">📌 关联标的：NVDA（英伟达，管制风险）/ SMH（半导体 ETF）/ 159992 半导体ETF（A 股）— 管制升级利空，国产替代利多</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html" target="_blank">CNBC</a> · <a href="https://chipdispatch.com/articles/nvidia-s-huang-faces-house-intelligence-panel-in-secret-with-no-record" target="_blank">Chip Dispatch</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">AI 内存裂缝</span>
+        <h4>LA Times：AI 内存超级周期出现裂缝——NAND 闪存合约价近两年来首跌，三星/SK 海力士/美光合计市值蒸发约 $1 万亿</h4>
+        <p>LA Times 12/9 深度报道：AI 拉动的内存超级周期正在出现裂痕。① NAND 闪存合约价 11 月环比跌约 <strong>8%</strong>，为近两年首次下跌；② DRAM 现货价数月来持续走弱；③ Bernstein 下调美光评级并砍三星/SK Hynix/Kioxia 目标价近一半；④ 自 10 月以来，三星+SK 海力士+美光合计市值蒸发约 <strong>$1 万亿</strong>。BNP Paribas 将内存供需平衡预期从 2028 年中提前到 2027 年中。原因：AI neocloud 部门爆雷、英伟达监管压力、美国数据中心建设遭居民反对、中国出口管制压缩需求。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这条新闻对 lainy 的 AI 产业链理解很重要——AI 不是铁板一块。GPU 需求还在暴涨（Broadcom 财报证明），但内存（HBM/DRAM/NAND）可能比预期更早见顶。核心矛盾：HBM4 的高端需求仍在（三星、SK Hynix 大单绑定），但通用 DRAM/NAND 的 AI 光环正在褪色。投资 HBM 概念要区分「HBM4 定制大单」vs「通用内存周期」——后者风险在上升。</div>
+        <div class="ticker">📌 关联标的：MU（美光，被下调）/ 000660.KS（SK Hynix）/ 005930.KS（三星）— HBM 定制大单仍稳，通用内存周期下行</div>
+        <div class="source">来源：<a href="https://www.latimes.com/business/story/2026-12-09/ai-memory-boom-shows-cracks-as-chip-prices-fall-demand-faces-new-doubts" target="_blank">LA Times</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">中国云厂自研芯片</span>
+        <h4>TrendForce 深度：中国四大云厂自研芯片+国产替代加速——TSMC 被迫暂停部分中方先进制程订单</h4>
+        <p>TrendForce 12/9 深度报告分析阿里、腾讯、百度、字节跳动四大云厂的自研芯片策略：Reuters 报道因美国出口管制收紧，TSMC 已暂停部分中国芯片设计公司的先进制程订单并转引导至成熟制程。中国云厂正在加速定制 ASIC 路线——百度的昆仑、阿里的含光、腾讯的紫霄均在推进。同时长江存储在消费级 NAND 上已规模化竞争，中国贸易商清库存压低现货价。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这条线是 lainy 一直在学的 AI 芯片产业链的「中国版本」。TSMC 被迫暂停中方订单 = 国产替代加速。对市场：① 华虹/中芯国际成熟制程产能利用率上升；② 长江存储 NAND 份额扩大；③ AI 算力国产化主题在 A 股会反复炒。</div>
+        <div class="ticker">📌 关联标的：688981 中芯国际（成熟制程受益）/ 002049 紫光国微 / 688256 寒武纪（国产 AI 芯片）— 国产替代主线持续</div>
+        <div class="source">来源：<a href="https://www.trendforce.com/news/2026/12/09/deep-dive-beyond-nvidia-inside-the-custom-silicon-and-domestic-sourcing-strategies-of-chinas-four-cloud-giants" target="_blank">TrendForce</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品] → 中游 [代工 — TSMC/三星/中芯] → 下游 [AI 芯片设计 — NVDA/AVGO/华为/百度] → 终端 [云厂 — MSFT/GOOG/阿里/腾讯] — 当前受益环节：AI 定制 ASIC（Broadcom 验证）；受损环节：通用内存（NAND/DRAM 周期下行）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>影响油价与全球风险偏好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">伊朗燃料危机</span>
+        <h4>伊朗宣布全国停工省油——战争导致能源短缺恶化，冬季需求高峰前紧急措施</h4>
+        <p>Guardian/CNBC/BBC 12/9-10 报道：伊朗政府宣布全国性停工（one-day shutdown），影响数千万人。官方说法同时包含「流感季防控」和「燃料节约」，但 Guardian 指出这是战争导致能源供应紧张的明显承认。伊朗与美国的军事冲突破坏了天然气供应基础设施，加上持续制裁，使得冬季需求高峰前能源短缺恶化。BBC 采访德黑兰居民称「这次停工没太大效果」。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>伊朗燃料危机 = 中东冲突已从军事层面传导到民用经济。对 lainy 的金融视角：① 伊朗 LNG 出口受限 = 全球天然气供应收紧（NYMEX 天然气 +2.96% 至 $3.68/MMBtu）；② 霍尔木兹海峡 LNG 船遭袭（12/7 Umm Slal 号被击中起火）= 亚洲 LNG 到岸价仍有地缘溢价；③ 如果伊朗能源危机持续，其国内不稳可能迫使德黑兰在核谈判中更弹性或更激进——双向风险。</div>
+        <div class="ticker">📌 关联标的：NYMEX 天然气 / LNG 钱尼尔能源 / 600028 中国石化 / 601857 中国石油 — 天然气受益，油价地缘溢价持续</div>
+        <div class="source">来源：<a href="https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies" target="_blank">The Guardian</a> · <a href="https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html" target="_blank">CNBC</a> · <a href="https://www.bbc.com/news/articles/cm04w2vdw7d0o" target="_blank">BBC</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">霍尔木兹升级</span>
+        <h4>IRGC 声称美国正被「驱逐出中东」，警告完全撤军迫在眉睫——12/7 LNG 船 Umm Slal 在霍尔木兹被击中起火</h4>
+        <p>Times of India 报道伊朗 IRGC 声称美国正走向「完全军事撤出中东」。同时，Oliver Boyd Barrett Substack 报道 12/7 一枚伊朗弹丸击中霍尔木兹海峡的 LNG 船 Umm Slal，引发火灾——这是霍尔木兹袭击从油轮扩大到 LNG 船的最新案例。Britannica 已将「霍尔木兹海峡」标注为受 2026 伊朗战争影响区域。</p>
+        <div class="why">🦞 <b>市场含义：</b>IRGC 的「驱逐说」可能是宣传，但霍尔木兹 LNG 船被击中是实打实的升级。从油轮到 LNG 船 = 从原油到天然气的供应威胁都在升级。对 lainy：如果美伊谈判破裂 + 霍尔木兹封锁实际化，Brent 可能在当前 $90 基础上再涨 $10-15；天然气更敏感。Trump 暂停轰炸后 IRGC 反而高调——说明伊朗认为自己占了上风。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / NYMEX 天然气 / GLD 黄金（避险）— 霍尔木兹升级 = 能源 + 避险双升</div>
+        <div class="source">来源：<a href="https://timesofindia.indiatimes.com/videos/international/iran-claims-us-has-been-driven-out-of-middle-east-warns-complete-withdrawal-is-now-imminent/videoshow/136607363.cms" target="_blank">Times of India</a> · <a href="https://oliverboydbarrett.substack.com/p/the-folly-of-big-claims-on-ukraine-hormuz" target="_blank">Substack</a> · <a href="https://www.britannica.com/event/2026-Iran-war" target="_blank">Britannica</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [伊朗天然气设施受损] → 中游 [霍尔木兹海峡航运 — 油轮+LNG 船受袭] → 下游 [亚洲/欧洲 LNG 到岸价] — 当前受损环节：中游航运（LNG 船首次被击中，风险升级）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>Fed 加息 · CPI/PPI · 避险</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">Fed 决议</span>
+        <h4>美联储 12/9 加息 25bp 至 4.00-4.25%——年内第二次加息，Powell 暗示 2027 年继续紧缩；特朗普怒斥「绞杀经济」</h4>
+        <p>CNBC/Fox Business/Federal Reserve 官网 12/9：FOMC 全票通过加息 <strong>25bp</strong>，联邦基金利率目标区间升至 <strong>4.00-4.25%</strong>。这是 2026 年第二次加息（上次约在年中）。美联储声明指出通胀仍然顽固，dot plot 显示 2027 年可能继续加息路径。特朗普在决议后愤怒指责美联储「绞杀美国经济」。Trading Economics 确认这是年内第二次加息。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Fed 连续加息 = 通胀比预期更顽固。对 lainy 的金融视角：① 2027 年继续加息预期 = 美债收益率上行 = 科技股估值承压；② 但美股 12/9 收盘近平（道指 -0.01%、S&amp;P +0.01%、纳指 +0.16%）说明市场已 100% 定价；③ 特朗普公开施压 Fed = 政治风险，如果 2027 年 Trump 换掉 Powell，市场波动加剧；④ 对港股：Fed 加息 = 美元走强 = 港币联系汇率下资金外流压力。但 A 股影响有限（不在美元周期内）。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，已定价）/ 513130 港股通科技ETF / GLD 黄金 — 鹰派利空科技，利好黄金</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank">CNBC</a> · <a href="https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026" target="_blank">Fox Business</a> · <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank">Federal Reserve</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">中国 CPI/PPI</span>
+        <h4>中国 11 月 CPI 降至 0.6%（符合预期），PPI 从四年半高位回落至 5.3%——输入成本仍涨 8.4%</h4>
+        <p>Reuters/China Daily/国家统计局 12/9 发布：11 月 CPI 同比 <strong>+0.6%</strong>（较 10 月 0.7% 回落），符合预期。PPI 同比 <strong>+5.3%</strong>，从 10 月四年半高点回落，但略高于预期的 5.2%。PPI 环比 <strong>-0.3%</strong>（10 月为 +0.7%），显示工业品价格正在降温。但工业投入成本仍同比涨 <strong>8.4%</strong>，剪刀差依然存在。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>CPI 低 + PPI 高 = 通胀传导不畅 = 中下游利润被挤压。对 lainy：① CPI 0.6% = 通缩风险大于通胀风险，央行有降息空间但 Fed 加息限制了操作空间；② PPI 回落 = 工业品价格降温，上游利润压缩；③ 投入成本涨 8.4% 但出厂价在跌 = 制造业利润率恶化。消费股中下游受益于 PPI 降温（原材料成本下降），但 CPI 低迷说明终端需求仍弱。</div>
+        <div class="ticker">📌 关联标的：600519 贵州茅台（CPI 低迷但高端消费韧性）/ 600036 招商银行（央行降息空间受限）— 低 CPI = 弱需求，PPI 回落 = 上游承压</div>
+        <div class="source">来源：<a href="https://www.reuters.com/markets/europe/chinas-producer-price-inflation-eases-november-2026-12-09/" target="_blank">Reuters</a> · <a href="https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html" target="_blank">China Daily</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率 — Fed 4.00-4.25%] → 中游 [汇率/资金流向 — 美元走强] → 下游 [资产配置 — 股/债/金/油] — 当前关键变量：2027 年加息路径 + Trump 政治压力</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>金 / 银 / 铜 / 油</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">贵金属</span>
+        <h4>黄金 $3,777→$3,724 剧烈波动（FOMC 日内振幅 $3,740-$3,841），Fed 加息后下跌 0.93%；白银同步走弱</h4>
+        <p>Trading Economics/Investing.com/Finexus 12/9-10：黄金在 FOMC 公告前一度冲高至 <strong>$3,841</strong>，但加息后跌至 <strong>$3,724</strong>（-0.93%），最终收约 <strong>$3,777</strong>。日内振幅超 <strong>$100</strong>，反映 FOMC 前后极高波动。白银同步走弱。Investing.com 指出 Fed 声明后的 2027 年紧缩预期打压了贵金属。但地缘风险（霍尔木兹/伊朗）限制了跌幅。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金在 Fed 加息后下跌是教科书逻辑——利率上升 = 持有黄金机会成本上升。但要注意：① 日内 $100 振幅 = 市场分歧巨大；② 地缘风险（伊朗/霍尔木兹）提供底部支撑；③ 中国央行持续购金是结构性支撑。对 lainy：短期可能回调至 $3,700 测试支撑，但中长期在 Fed 紧缩 + 地缘混乱环境下，黄金仍是核心配置。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / 518880 黄金ETF（A 股）/ GLD（美股黄金 ETF）/ 600547 山东黄金 — 短期回调，中长期看涨</div>
+        <div class="source">来源：<a href="https://tradingeconomics.com/commodity/gold" target="_blank">Trading Economics</a> · <a href="https://in.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5747544" target="_blank">Investing.com</a> · <a href="https://api.finexus.net/api/news/earnings/135598/html" target="_blank">Finexus</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">原油 & 天然气</span>
+        <h4>Brent ~$89.91（-0.93%）/ WTI 承压 / NYMEX 天然气 +2.96% 至 $3.68——EIA 库存增加压制油价，天然气逆势飙升</h4>
+        <p>InsiderFinance/OilPrice/Finexus 12/9-10：Brent 原油 <strong>$89.91</strong>（-0.93%），WTI 同步走弱。Fed 加息 + EIA 库存增加双重压制原油。但天然气逆势大涨 <strong>+2.96%</strong> 至 <strong>$3.68</strong>/MMBtu——冬季天气 + 中东 LNG 供应中断推升。OPEC 一篮子参考价 $82.20（-0.89%）。LNG 现货价：东北亚 $24/MMBtu（-3.20），西南欧 $23/MMBtu（-3.75）。</p>
+        <div class="why">🦞 <b>市场含义：</b>油价在 Fed 加息后回落是「需求破坏」逻辑——加息 = 经济减速 = 需求下降预期。但天然气逆势 = 地缘供应中断（伊朗燃料危机 + 霍尔木兹 LNG 船被袭）的影响超过了宏观利空。对 lainy：原油在 $90 附近拉锯（地缘溢价 vs 需求担忧），天然气偏强运行（冬季 + 中东供应风险）。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / NYMEX 天然气 / 600028 中国石化 / XLE（能源 ETF）— 油价回调但天然气走强</div>
+        <div class="source">来源：<a href="https://www.insiderfinance.io/commodity-prices" target="_blank">InsiderFinance</a> · <a href="https://oilprice.com/" target="_blank">OilPrice</a> · <a href="https://www.energyintel.com/000001a2-5caf-d645-a7ee-deff30730000" target="_blank">Energy Intelligence</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">工业金属</span>
+        <h4>铜价延续跌势：12 月以来从高点回落约 19%，重回 20% 跌幅线以下——美元走强 + 全球增长忧虑双重压制</h4>
+        <p>Phemex 12/9 分析：铜价在 12 月初反弹后再次回落，本轮跌幅约 <strong>19%</strong>，重回 20% 跌幅线下方。核心驱动：① Fed 加息推升美元 = 以美元计价的大宗商品承压；② 全球经济增长担忧（AI neocloud 爆雷 + 数据中心建设放缓）；③ 中国 11 月铜进口虽创两年新高 50.3 万吨，但总体需求面仍弱。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>铜是「经济的铜博士」——铜价跌 = 市场在定价全球增长放缓。但中国进口新高是个亮点，说明国家储备在低位吸货。对 lainy：铜价短期承压（美元+加息），但中长期新能源转型（电动车电网/充电桩/光伏）对铜的需求是结构性的。江西铜业/紫金矿业在铜价低位时是「周期底部」配置候选。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / 600362 江西铜业 / 601899 紫金矿业 / COPX（铜 ETF）— 短期承压，中长期新能源需求支撑</div>
+        <div class="source">来源：<a href="https://phemex.com/blogs/why-is-copper-price-falling" target="_blank">Phemex</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿企 — 紫金/江西铜/Freeport] → 中游 [冶炼/精炼] → 下游 [电网/新能源/建筑] — 当前受损环节：上游矿企（铜价 19% 跌幅），但中国国储在吸货</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>原油 / 天然气</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">天然气</span>
+        <h4>NYMEX 天然气 +2.96% 至 $3.68/MMBtu——冬季天气 + 中东 LNG 供应中断双驱动；LNG 现货价回落</h4>
+        <p>Finexus/Prestige Business/Energy Intelligence 12/9-10：NYMEX 1 月天然气合约 <strong>+2.96%</strong> 收于 <strong>$3.68</strong>/MMBtu，逆势走强。Prestige Business 报道天然气周二因「地缘风险回归市场」而反弹。但 LNG 现货价回落：东北亚 <strong>$24</strong>/MMBtu（-3.20），西南欧 <strong>$23</strong>/MMBtu（-3.75）。PRICE Group 报道 12 月 feedgas 均值 19.8 Bcf/d，超过 11 月纪录。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>天然气在 Fed 加息日逆势涨 = 地缘供应风险主导。对 lainy：① NYMEX 天然气涨 = 美国国内冬季需求 + 出口 LNG 设施满载；② LNG 现货价回落 = 亚洲/欧洲库存充足短期压制；③ 伊朗燃料危机 + 霍尔木兹 LNG 船被袭 = 随时可能推升 LNG 现货。三桶油中，中石化（炼油+天然气进口双线）受益最直接。</div>
+        <div class="ticker">📌 关联标的：NYMEX 天然气 / 600028 中国石化 / 601857 中国石油 / LNG 钱尼尔能源 — 天然气逆势走强</div>
+        <div class="source">来源：<a href="https://api.finexus.net/api/news/earnings/135598/html" target="_blank">Finexus</a> · <a href="https://www.prestigebusiness.energy/marketreports/energy-market-update09-dec2026" target="_blank">Prestige Business</a> · <a href="https://www.energyintel.com/000001a2-5caf-d645-a7ee-deff30730000" target="_blank">Energy Intelligence</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [美国页岩气/中东 LNG 出口] → 中游 [LNG 船运 — 霍尔木兹风险] → 下游 [亚洲/欧洲进口 — 中国新奥/广汇] — 当前受益环节：上游天然气（冬季+地缘），受损环节：中游航运</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>A 股 / 港股 / 美股 / 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股 — 12/9（周三）收盘：三大指数缩量下跌，创业板指跌超 1%</h4>
+      <p>A 股尾盘震荡回落，三大指数集体收绿。创业板指跌超 <strong>1%</strong>，深成指跌近 <strong>1%</strong>。沪深两市成交额 <strong>1.42 万亿</strong>，较上日缩量 1359 亿。全市场超 <strong>4400</strong> 只个股下跌。量子科技、芯片股活跃，零售、农业板块走弱。中证 500ETF 嘉实成交额创历史天量 <strong>52.09 亿</strong>（较前日 2.5 亿放大约 20 倍）。<b>今日关注：</b>Fed 加息对 A 股情绪影响有限，但港股可能承压。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 — 12/9（周三）收盘：恒指 -0.49% 报 22,443 / 恒生科技 -0.76% — Fed 前谨慎，地产领跌</h4>
+      <p>恒指收跌 <strong>109 点</strong>（-<strong>0.49%</strong>）报 <strong>22,443</strong>，结束两日反弹。恒生科技 <strong>-0.76%</strong> 报 <strong>3,523</strong>。全日成交 HK$156 亿。地产板块领跌（中国海外发展跌近 9%），生物科技偏弱，药明集团回吐。Fed 决议前谨慎情绪主导。<b>今日关注：</b>Fed 加息落地 + Powell 鹰派表态可能进一步压制港股。但 A 股资金面独立，影响有限。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股 — 12/9（周三）收盘：道指 -0.01% / S&amp;P +0.01% / 纳指 +0.16% — Fed 加息已 100% 定价，VIX -5%</h4>
+      <p>道指 <strong>50,735</strong>（-0.01%），S&amp;P 500 <strong>7,258</strong>（+0.01%），纳指 <strong>24,063</strong>（+0.16%），VIX <strong>20.73</strong>（-5.04%）。市场完全定价 Fed 加息，收盘近平。亚洲盘早期期货：纳指 100 +0.6%，S&amp;P +0.4%——risk-on。Broadcom 盘后财报大涨。Micron 盘中跳涨。<b>今日关注：</b>Broadcom 财报 + 黄仁勋国会听证 = AI 面板今日定方向。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股 — 12/9（周三）收盘：KOSPI -1.27% 报 5,260.88 — 三星 -2.46% / SK Hynix -3.23%，成交额创年内新低</h4>
+      <p>KOSPI 收跌 <strong>1.27%</strong> 报 <strong>5,260.88</strong>，失守 5,300。三星电子 <strong>-2.46%</strong> 报 182,400 韩元，SK Hynix <strong>-3.23%</strong> 报 122.9 万韩元。外资+机构净卖出三星和 SK Hynix 为前两大净卖出标的。成交额创年内新低——FOMC + Broadcom 财报前极度谨慎。KOSDAQ -0.58%。<b>今日关注：</b>Broadcom 财报 + Fed 结果对韩股芯片板块的情绪修复。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>奢侈品 · 市场</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">奢侈品降温</span>
+        <h4>中国奢侈品市场降温：LVMH Q3 时装皮具营收同比下滑 5%，大中华区拖累主因——体验式门店成为新策略</h4>
+        <p>EuropeSays/Weibo 12/8-9 报道：LVMH 核心时装与皮具部门 Q3 营收同比 <strong>-5%</strong>，集团总销售额不及分析师预期，大中华区消费疲软是主要拖累。胡润百富 2026 报告显示：中国高净值人群计划将腕表、珠宝等物质消费年均支出 <strong>-10%</strong>，同时旅游、健康、教育等服务体验消费 <strong>+12%</strong>。奢侈品牌转向「体验式门店」策略。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这跟 lainy 学的「服务消费 > 商品消费」趋势完全一致。中国高净值从「买东西」转向「买体验」= 奢侈品零售承压。对 lainy 的消费股框架：① LVMH/Kering/爱马仕大中华区增速放缓 = 估值压力；② 但高端服务消费（旅游/健康）在受益；③ 胡润数据 = 高净值行为变化比 CPI 更前瞻。</div>
+        <div class="ticker">📌 关联标的：LVMH.PA（LVMH）/ KER.PA（Kering）/ 600519 贵州茅台（高端消费不同品类）— 奢侈品承压，服务消费受益</div>
+        <div class="source">来源：<a href="https://www.europesays.com/france/123085/" target="_blank">EuropeSays</a> · <a href="https://weibo.com/2/detail/comos:nkcmzie5951518" target="_blank">Weibo</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag biz">中美消费差距</span>
+        <h4>时尚行业增长放缓：中国消费者 2026 年人均时尚支出约 $295，仅为美国的 1/5（$1,460）</h4>
+        <p>Consulting.us 12/9 报道：McKinsey/BoF Fashion 报告显示，2027 年时尚行业增长将放缓，中国消费者 2026 年人均时尚支出约 <strong>$295</strong>，约为美国 <strong>$1,460</strong> 的 1/5。消费习惯转变——从「买更多」转向「买更好」——正在重塑全球时尚供应链。</p>
+        <div class="why">🦞 <b>市场含义：</b>$295 vs $1,460 = 5 倍差距 = 中国消费升级的天花板远未触及。但短期疲软 + 胡润数据显示高净值在减少物质消费 = 短期估值压力。对 lainy：这是「长期看多中国消费」和「短期数据疲软」的经典矛盾——看时间框架。</div>
+        <div class="ticker">📌 关联标的：安踏体育（国产品牌替代）/ 600519 贵州茅台（高端消费锚）— 短期承压，长期空间大</div>
+        <div class="source">来源：<a href="https://www.consulting.us/news/14335/slower-growth-in-fashion-in-2027-as-consumer-habits-shift" target="_blank">Consulting.us</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原材料] → 中游 [品牌 — LVMH/Kering/安踏] → 下游 [零售 — 体验式门店/电商] — 当前受损环节：传统零售门店；受益环节：体验式消费 + 线上</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>聊天也能用上</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">HBO · Harry Potter</span>
+        <h4>HBO 发布《哈利波特》剧集最终预告片——Peeves 恶作剧鬼 25 年后首次真人化！三头犬 Fluffy 亮相</h4>
+        <p>HBO 12/9 发布《哈利波特与魔法石》剧集最终预告片。最大爆点：Peeves（恶作剧鬼）——原著七部都有但电影从未出现的角色——25 年后终于真人化！三头犬 Fluffy、Snape 教授也亮相。Yahoo/Collider/Parade 等媒体密集报道。HBO 把此剧定位为圣诞档核心 IP 推广。</p>
+        <div class="why">🦞 <b>花边点评：</b>Peeves 25 年没被拍出来是有原因的——2001 年第一部电影里 Rik Mayals 拍了的戏被全删了。现在 HBO 终于让原著粉圆梦了。lainy 如果小时候看过哈利波特，这个消息应该能让你会心一笑。</div>
+        <div class="source">来源：<a href="https://bytewire.news/hbo-releases-final-harry-potter-trailer-showing-peeves-fluffy/" target="_blank">ByteWire</a> · <a href="https://parade.com/news/hbos-harry-potter-trailer-brings-back-the-character-the-movies-cut" target="_blank">Parade</a> · <a href="https://collider.com/harry-potter-hbo-peeves-return-final-trailer/" target="_blank">Collider</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">Google 年度搜索</span>
+        <h4>Google Year in Search 2026 揭晓：年度最热搜索人物和新闻盘点</h4>
+        <p>Parade 报道 Google 2026 年度搜索回顾发布，揭示今年最热搜索的人物和新闻事件。包括 Dolly Parton 和 Hayden Panettiere 的去世、Chuck Norris、Eric Dane、Tim Curry、Catherine O'Hara 等名人相关搜索上榜。Country music star Alan Jackson 因 CMT 疾病退役也成为热门搜索。</p>
+        <div class="why">🦞 <b>轻松一下：</b>每年 12 月 Google Year in Search 都是了解「2026 年大家到底在搜什么」的最快窗口。lainy 如果好奇今年全网最热话题，可以去看看 Google 的年度回顾页面——比任何年终总结都真实。</div>
+        <div class="source">来源：<a href="https://parade.com/news/google-year-in-search-reveals-2026-top-trending-news-and-people" target="_blank">Parade</a> · <a href="https://www.eonline.com/news" target="_blank">E! Online</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
