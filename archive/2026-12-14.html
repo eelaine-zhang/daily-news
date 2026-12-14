@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-14</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+    --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 20px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; font-size: 13px; color: var(--text-dim); }
+  .card .why::before { content: "💡 "; font-style: normal; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 14 日</h1>
+    <div class="subtitle">周一 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>AI 芯片恐慌加剧：</b>英伟达股价触及 2026 年新低，投资者抛售 AI 概念股；美国关闭 3 个对华 AI 芯片出口漏洞，台积电 ADR 较 10 月高点回落约 30%。</li>
+      <li><b>俄乌局势升级：</b>FT 报道特朗普与泽连斯基 50 分钟通话气氛紧张，特朗普质疑乌方和平意愿并要求其赴莫斯科与普京直接谈判；美伊霍尔木兹 72 小时窗口协议浮出水面。</li>
+      <li><b>超级央行周来袭：</b>本周英央行、欧央行、日央行相继利率决议 + 美国 11 月 PPI/零售销售数据 + 周五三巫日到期；10 年期美债收益率降至 4.90%。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>你最近在学的那条线</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">英伟达</span>
+        <h4>英伟达股价触及 2026 年新低——投资者抛售 AI 概念股，「just getting out of the way」</h4>
+        <p>Yahoo Finance 12/13 报道，英伟达 (NVDA) 股价本周触及 <strong>2026</strong> 年新低，投资者正在大规模抛售 AI 相关股票。文章引述投资者情绪：「just getting out of the way」（先跑为敬）。NVDA 的 MACD 技术指标已于 12/8 转负，Momentum Indicator 于 12/10 跌破 0 线——技术面持续走弱。同期 SOXX 芯片 ETF 跌幅领先大盘，AI 概念股整体回调。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>英伟达从 AI 之王变成 AI 抛售的「风向标」，核心逻辑转变：① 美联储 12/9 加息后风险偏好全面收缩；② 数据中心「建设预期」转为「实际运营」的估值杀；③ 海外销售模式从「卖芯片」转为「租芯片+保留所有权」（上周已报），市场担忧收入确认节奏变化。对 lainy：这不是「AI 完了」，而是「AI 从讲故事进入验证期」——能赚钱的留下，讲故事被淘汰。</div>
+        <div class="ticker">📌 关联标的：NVDA（英伟达，技术面走弱）/ SOXX（芯片 ETF）/ SMH（半导体 ETF）— AI 板块整体承压，等待 Oracle/Micron 财报验证</div>
+        <div class="source">来源：<a href="https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html" target="_blank">Yahoo Finance</a> · <a href="https://tickeron.com/blogs/amat-vs-nvda-vs-tsm-same-ai-theme-three-very-different-risk-profiles-61831/" target="_blank">Tickeron</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">出口管制</span>
+        <h4>美国关闭 3 个对华 AI 芯片出口漏洞——H100/H200/Blackwell 全部纳入管制范围</h4>
+        <p>Stocktwits 12/13 报道，美国政府关闭了 3 个中国 AI 芯片出口漏洞，英伟达 H100、H200 和 Blackwell 级产品全部纳入「先进计算技术」出口管制范围。NVDA、AMD、AVGO 等芯片股本周受此消息影响承压。此前 12/11 已报 FY2027 NDAA 锁定全面芯片出口管制，此次是漏洞补丁的具体落地。</p>
+        <div class="why">🦞 <b>市场含义：</b>这是上周 NDAA 芯片管制的「执行端」。3 个漏洞被堵意味着：① 英伟达对华销售进一步收窄——H200/Blackwell 全部不能卖；② AMD/AVGO 的替代品同样受限；③ 国产替代逻辑（华为昇腾、寒武纪）在中长期获估值溢价。但短期市场反应是利空——因为管制升级 = 地缘风险升级 = 外资撤离。</div>
+        <div class="ticker">📌 关联标的：NVDA / AMD / AVGO（对华销售受损）/ 688256 寒武纪（国产替代受益）/ 002049 紫光国微 — 短期情绪利空，中长期国产替代利好</div>
+        <div class="source">来源：<a href="https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM" target="_blank">Stocktwits</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">台积电</span>
+        <h4>台积电董事长魏哲家：2027 年芯片供需缺口仍难预测——亚利桑那厂扩建仪式上透露无闲置产能</h4>
+        <p>台积电董事长魏哲家在亚利桑那晶圆厂扩建仪式上表示：<strong>2027</strong> 年芯片供需缺口仍难以预测，公司目前没有闲置晶圆可以分配给客户。同期外媒报道台积电 ADR 已从 10/5 的历史高点 $485.80 回落约 <strong>30%</strong>，当前 P/E 仅 <strong>14.5x</strong>——外资认为「太便宜了」。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>台积电的信号矛盾：一方面「产能紧张到没空闲晶圆」，另一方面股价跌 30%、P/E 14.5x。这反映了市场在「AI 需求 vs 美联储鹰派」之间定价分裂。对 lainy 的金融视角：P/E 14.5x 对一家垄断级代工企业来说确实偏低，但加息周期下「便宜的更便宜」是常态——要等 Fed 确认停止加息才会重估。SMIC 创始人同日称中国与台积电差距 5-6 年——差距没缩小也没加速追赶。</div>
+        <div class="ticker">📌 关联标的：TSM（台积电 ADR，P/E 14.5x 超卖信号）/ 005930.KS 三星电子（代工份额追赶）/ 688981 中芯国际（差距 5-6 年）— 台积电超卖但需 Fed 转向才会重估</div>
+        <div class="source">来源：<a href="https://www.newsminimalist.com/articles/tsmc-chairman-2027-chip-supply-demand-gap-still-hard-to-predict-89ce7e69" target="_blank">News Minimalist</a> · <a href="https://finance.biggo.com/news/017c0df4-c6e8-49a9-a666-bca2115b0104" target="_blank">BigGo Finance</a> · <a href="https://gazewire.com/technology-innovation/semiconductors/smic-co-founder-china-chip-gap-with-tsmc-widens-to-five-or-six-years" target="_blank">GazeWire</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品] → 中游 [代工 — TSMC/三星/Intel] → 下游 [AI 芯片设计 — NVDA/AVGO/AMD] → 终端 [云厂 — MSFT/GOOG/Meta] — 当前受损环节：下游 AI 芯片设计（NVDA 跌至新低 + 出口管制加严），中游代工（TSMC 超卖但产能仍紧张）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>影响油价与全球风险偏好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">俄乌</span>
+        <h4>FT 独家：特朗普与泽连斯基 50 分钟通话气氛紧张——质疑乌方和平意愿，要求赴莫斯科与普京直接谈判</h4>
+        <p>英国《金融时报》12/12 独家报道，特朗普 12/11 与泽连斯基进行了长达 <strong>50</strong> 分钟的「紧张」通话。报道称特朗普多次提高嗓音，<strong>质疑乌克兰是否真正致力于和平</strong>，并呼吁泽连斯基「前往莫斯科与普京进行直接谈判」。新华社华盛顿 12/12 电也确认了这一报道。此前普京已同意假日停火（12/31-1/2），但同日俄军袭击致 25 死、基辅汽车炸弹炸死军方指挥官。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是特朗普对乌克兰政策的「施压拐点」——从「支持和平」到「要求让步」。如果特朗普真的要求乌克兰接受不利条件换取停火，将：① 改变欧洲安全格局（北约盟友信任崩塌）；② 油价地缘溢价回落（俄乌和谈 = 制裁可能放松 = 油供应增加）；③ 中国的「调停者」角色面临尴尬——如果美国主导和谈，中国被边缘化。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（和谈利好 = 油价下行）/ SPY（地缘风险降温 = 风险偏好回暖）/ 欧洲国防股 — 和谈推进利空军工，利空油价利空能源股</div>
+        <div class="source">来源：<a href="https://k.sina.cn/article_7857201856_1d45362c001908x4tg.html" target="_blank">新浪国际</a> · <a href="https://k.sina.com.cn/article_7857201856_1d45362c001908x472.html" target="_blank">新浪</a> · <a href="https://rightfinance.substack.com/p/20261213" target="_blank">右翼齋</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">美伊</span>
+        <h4>美伊霍尔木兹 72 小时窗口协议浮出水面——伊朗暂停袭击油轮，美国简化人道援助入港手续</h4>
+        <p>新浪国际 12/13 报道，美国提出在霍尔木兹海峡设立 <strong>72 小时窗口期</strong>：期间伊朗暂停袭击所有途经霍尔木兹海峡的船只，美国则简化运载人道主义援助物资的货船进入伊朗港口的手续。此前已报伊朗石油收入料本月底耗尽、CNBC 报道美国海军封锁下伊朗出口枯竭。</p>
+        <div class="why">🦞 <b>市场含义：</b>72 小时窗口 = 短期降温信号但远非持久协议。上周已报油价已因伊朗战争溢价剥离而崩至 8 月新低，如果 72 小时窗口能延长为正式停火：Brent 有 $5-10 下行空间；如果破裂，地缘溢价回吐。对 lainy：这是油价和能源股短期波动的主要驱动变量。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（停火延长 = 进一步下行）/ 601857 中国石油 / 600028 中国石化 — 短期油价仍承压</div>
+        <div class="source">来源：<a href="https://k.sina.cn/article_7857201856_1d45362c001908x4mg.html" target="_blank">新浪国际</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油开采 — 沙特阿美/伊朗NIOC] → 中游 [航运 — 霍尔木兹海峡] → 下游 [炼化 — 中石化/ExxonMobil] — 当前关键变量：72h 窗口能否延长 = 油价方向决定因素</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>超级央行周 · PPI · 零售销售 · 三巫日</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">超级央行周</span>
+        <h4>本周超级央行周：英央行/欧央行/日央行相继利率决议 + 美国 PPI/零售销售 + 周五三巫日到期</h4>
+        <p>本周 (12/14-12/18) 是 2026 年最密集的宏观周：① <strong>周二</strong> 美国 11 月 PPI；② <strong>周三</strong> 美国 11 月零售销售 + 英央行利率决议；③ <strong>周四</strong> 欧央行利率决议；④ <strong>周五</strong> 日央行利率决议 + <strong>三巫日</strong>（期权/期货/指数期货到期）。10 年期美债收益率已降至 <strong>4.90%</strong>。上周 Fed 加息 25bp 至 4.00-4.25% 后市场抛售，SOFR 升至 4.15%。FX168 报道市场普遍预计三大央行均可能进一步加息。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>对 lainy 来说本周是「宏观验证周」——上周 Fed 加息的后续效应将在 PPI（通胀是否仍粘）和零售销售（消费是否韧性）中验证。如果 PPI 超预期 + 零售强 = Fed 2027 加息预期进一步升温 = 科技股继续承压。三巫日到期 = 季度期权到期带来的仓位调整可能放大波动。摩根士丹利已上调 Fed 路径至「一路加到 4 月、终端 4.75-5.00%」。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，PPI/零售直接驱动）/ 513130 港股科技ETF / Brent 原油 — PPI 超预期利空科技，零售超预期利空美债</div>
+        <div class="source">来源：<a href="https://www.fx168news.com/article/%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF-1125484" target="_blank">FX168</a> · <a href="https://www.babypips.com/analysis/fundies-cheat-sheet-2026-12-14-boe-ecb-boj-us-ppi-retail-sales" target="_blank">BabyPips</a> · <a href="https://www.okx.com/en-us/orbit/insight/95315284777568" target="_blank">OKX</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">FOMC 经济预测</span>
+        <h4>FRED 发布 FOMC 12 月经济预测：2026 增长从 2.3% 上调至 2.9%——但 2027 利率中值 4.625% 暗示仍有加息空间</h4>
+        <p>FRED 12/13 发布 FOMC 12 月经济预测摘要：2026 年 GDP 增长预测从 9 月的 <strong>2.3%</strong> 上调至 <strong>2.9%</strong>。但点阵图显示 2027 年末利率中值约 <strong>4.625%</strong>，18 位预测者中 9 人指向 4.50-4.75%、8 人指向 4.75-5.00%。摩根士丹利进一步上修至终端 <strong>4.75-5.00%</strong>。Janus Henderson 警告 2027 可能再加息。Fed 基金利率当前 <strong>4.14%</strong>，资产负债表 <strong>$6.74T</strong> 维持平稳。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>关键信号：增长上调是好事（衰退概率下降），但利率中值 4.625% 意味着当前加息周期还没结束。8 位委员指向 4.75-5.00% = 超半数认为明年还要加 50bp。对 lainy 的框架：高利率维持更久 = 估值承压更久 = 成长股不会快速反弹 = 看盈利比看估值更重要。</div>
+        <div class="ticker">📌 关联标的：SPY（高利率压制估值）/ GLD 黄金（利率路径决定方向）/ IEF（美债 ETF，加息周期利空长久期）— 增长上调利好，利率上调利空</div>
+        <div class="source">来源：<a href="https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026" target="_blank">FRED Blog</a> · <a href="https://news.qq.com/rain/a/20261210A0727B00" target="_blank">腾讯新闻</a> · <a href="https://k.sina.cn/article_7857201856_1d45362c001908x46t.html" target="_blank">新浪财经</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率/油价] → 中游 [风险偏好/资金流向] → 下游 [资产配置 — 股/债/金/油] — 当前关键变量：PPI/零售销售 + 三央行决议 = 2026 最后方向定调</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>金 / 银 / 铜 / 油</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">贵金属</span>
+        <h4>黄金 $3,720 周线连跌 / 白银 $43.3 创 11 月以来最大周跌幅——Fed 鹰派 + 美元走强双杀延续</h4>
+        <p>COMEX 12 月黄金期货周五收于 <strong>$3,720.60</strong>/oz，日跌 0.04%，周跌 <strong>0.95%</strong>。白银收于 <strong>$43.292</strong>/oz，周跌 <strong>4.9%</strong>，为 11 月以来最大周跌幅。铜价周跌 <strong>2.2%</strong>。本周三大央行决议可能为黄金方向定调——如果欧/英央行跟随 Fed 加息，美元指数维持强势，黄金短期承压；反之如果央行意外鸽派，黄金有反弹空间。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金连跌但未破 $3,700 支撑——这是 Fed 加息 + 美元走强的「双杀」结果，不是趋势逆转。央行购金结构性需求仍在（上周已报中国进口创 15 个月新高）。对 lainy：黄金在 $3,700-3,750 区间是「等待验证区」——PPI/零售数据如果确认通胀粘性，可能再探 $3,650；如果数据偏软，反弹至 $3,800 不是不可能。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / GLD（黄金 ETF）/ 518880 黄金ETF（A 股）/ SLV（白银 ETF）— 短期承压，$3,700 是关键支撑</div>
+        <div class="source">来源：<a href="https://thelibraryestate.com/precious-metals-daily-briefing-gold-holds-fridays-rebound-into-the-weekend-ahead-of-three-central-bank-decisions-dec-13-2026/" target="_blank">The Library</a> · <a href="https://inthemoneybyzerodha.substack.com/p/weekly-market-metrics-gold-and-silver" target="_blank">In The Money</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">原油</span>
+        <h4>原油创 8 月以来新低（周跌 ~7%）——和平希望 + 供应过剩 + 需求疲软三杀，OPEC 月报今日发布</h4>
+        <p>Gulf News 12/14 报道，原油价格触及四个月低点，周跌幅约 <strong>6-7%</strong>。三大利空叠加：① 俄乌和谈希望（特朗普施压泽连斯基）；② 美伊 72h 窗口协议降低地缘溢价；③ IEA 预计 2027 供应过剩持续。OPEC+ 维持配额至 2027 但市场不买账。<strong>OPEC 今日发布月度原油市场报告</strong>，将提供最新供需平衡展望。中国汽油出口 12 月料再创新高——国内需求疲弱，炼厂优先出口。</p>
+        <div class="why">🦞 <b>市场含义：</b>上周已报 Brent 创 8 月新低，本周延续跌势。油价下行链：地缘溢价剥离 → 供应过剩预期 → 中国需求疲弱。OPEC 月报是今日最重磅大宗商品事件——如果 OPEC 下调 2027 需求预测，油价可能再探 $80 关口。对 lainy：低油价 = 通胀下行 = Fed 加息压力减小 = 但同时意味着全球需求疲软（衰退信号）。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（$84 创新低）/ WTI 原油 / 601857 中国石油 / XOM 埃克森美孚 / CVX 雪佛龙 — 低油价利空上游，利好航空/运输</div>
+        <div class="source">来源：<a href="https://gulfnews.com/business/energy/oil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535" target="_blank">Gulf News</a> · <a href="https://thelibraryestate.com/global-commodities-market-opening-fridays-oil-lows-stand-into-sundays-reopen-as-houthi-and-hormuz-claims-add-headline-risk-dec-13-2026/" target="_blank">The Library</a> · <a href="https://wavesandpositions.substack.com/p/decoupled-december-2026-update-the" target="_blank">Waves & Positions</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">工业金属</span>
+        <h4>铜/铁矿石/工业金属普遍走弱——ABC 新闻报道大宗商品整体偏软</h4>
+        <p>ABC News 12/14 实时报道，黄金、铁矿石、铜及其他工业金属周一普遍走弱。铜价周跌 <strong>2.2%</strong>，延续 Fed 加息后的弱势。中国买家仍处观望状态，未大规模抄底。铝/镍同期走弱，LME 库存数据显示工业金属需求端未见明显改善信号。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>工业金属走弱 = 全球制造业需求疲软的实时信号。铜被称为「铜博士」（Doctor Copper）——铜价走弱 = 经济先行指标指向放缓。结合 Fed 上修 GDP 但同时加息，市场在「软着陆 vs 衰退」之间定价分裂。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / COPX（铜矿 ETF）/ 600547 山东黄金 / 600362 江西铜业 / FCX Freeport-McMoRan — 工业金属承压，等待中国刺激信号</div>
+        <div class="source">来源：<a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624" target="_blank">ABC News</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿企 — 紫金/Freeport/BHP] → 中游 [冶炼/精炼] → 下游 [制造/基建] — 当前受损环节：上游矿企（价格下行 + 美元走强），关注 OPEC 月报对中国需求预测</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>原油 / 天然气 / 电力 / 新能源</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">原油</span>
+        <h4>OPEC 今日发布月度原油市场报告——供需平衡展望为油价方向定调</h4>
+        <p><strong>今日 12/14</strong> OPEC 发布月度原油市场报告，这是本周原油市场的最重磅事件。上周已报 OPEC+ 增产 206,000 桶/天、Brent 创 8 月新低 ~$84。IEA 此前预计 2027 供应过剩持续，中国汽油出口创新高。OPEC 月报如果下调 2027 需求预测，Brent 可能进一步下探 $80 关口。NYMEX 天然气上周逆势 +10.8%——冬季 LNG 出口 feedgas 创纪录 ~20 Bcf/天。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>OPEC 月报是原油市场的「非农时刻」。关键看点：① OPEC 对 2027 需求增长的最新预测（上次报告为 +130 万桶/天）；② 中国/印度需求预测调整；③ OPEC+ 配额执行情况。如果 OPEC 下调需求 = 供应过剩确认 = 油价可能跌至 $80 以下；如果维持 = 当前 $84 可能是阶段性底部。</div>
+        <div class="ticker">📌 关联标的：Brent / WTI / 601857 中国石油 / XOM 埃克森美孚 / SHEL 壳牌 — OPEC 月报定方向</div>
+        <div class="source">来源：<a href="https://thelibraryestate.com/global-commodities-market-opening-fridays-oil-lows-stand-into-sundays-reopen-as-houthi-and-hormuz-claims-add-headline-risk-dec-13-2026/" target="_blank">The Library</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">新能源</span>
+        <h4>德国可再生能源进入新阶段——新激励+电网改革加速电气化；AMEA Power $3.26 亿埃及电池储能项目获批</h4>
+        <p>OilPrice 12/14 报道，德国引入新激励措施和电网改革以维持可再生能源投资、加速电气化。埃及方面，AMEA Power 获得 <strong>$3.26</strong> 亿融资用于埃及首个电池储能项目——储余电按需释放，改善电网稳定性。全球天然气方面，IEA 预计 2026 年天然气需求下降 ~1.5%（~65 bcm），冬季天气偏暖叠加工业需求疲软。</p>
+        <div class="why">🦞 <b>市场含义：</b>新能源板块在 Fed 加息周期中承压（高利率压制长久期资产估值），但基本面仍在改善——德国加码 + 埃及突破 = 储能/电网是下一阶段增长点。对 lainy 关注的新能源标的：隆基/通威/阳光电源在 A 股的估值已回到历史低位，但需要 Fed 加息周期结束才会重估。</div>
+        <div class="ticker">📌 关联标的：601012 隆基绿能 / 600438 通威股份 / 300274 阳光电源（储能概念）— 等待 Fed 加息周期结束信号</div>
+        <div class="source">来源：<a href="https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html" target="_blank">OilPrice</a> · <a href="https://egyptoil-gas.com/news/amea-power-secures-326m-for-egypts-first-battery-storage-projects/" target="_blank">Egypt Oil & Gas</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [油气开采 — 中石油/XOM] → 中游 [发电/储能 — 隆基/阳光电源] → 下游 [电网/售电] — 当前：传统能源承压（油价跌），新能源估值底部等待重估信号</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>A 股 / 港股 / 美股 / 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股 — 12/13（周五）收盘：沪指 +0.29% 报 ~3,640 / 深成指 -0.16% / 创业板 -1.58% / 成交 1.71 万亿</h4>
+      <p>上周三大指数分化：上证 <strong>+0.29%</strong>、深成指 <strong>-0.16%</strong>、创业板 <strong>-1.58%</strong>。海外扰动仍是主风险——美国价格压力未缓解 + 数据中心建设从「预期」转为「实际」，AI 定价逻辑转变。但 A 股韧性较好：5000+ 家上市公司中 2837 家上涨 vs 2220 家下跌，平均股价还涨了 <strong>0.17%</strong>。<b>本周关注：</b>周二 PPI/零售数据对 A 股外资流向影响 + 芯片出口管制升级对半导体板块冲击。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 — 12/13 收盘：恒指 ~22,227 / 恒生科技走弱 — 财税修订条例利好 vs Fed 鹰派利空</h4>
+      <p>恒指上周五收 <strong>-0.88%</strong> 报 22,227.41，盘中一度跌破 22,000。《2026 税务修订条例》通过利好基金/家族办公室，但被 Fed 鹰派抵消。本周超级央行周 + 三巫日到期 = 港股可能面临更大波动。<b>关注：</b>① 恒指 22,000 关口支撑；② 南向资金是否继续流入；③ 财税修订条例落地后的家族办公室增量。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股 — 12/13（周五）收盘：道指 -0.31% 报 48,993.88 / S&amp;P +0.28% 报 7,066.17 / 纳指 +1.09% 报 23,587.96 — 芯片反弹</h4>
+      <p>上周五收盘纳指领涨 <strong>+1.09%</strong>，S&amp;P <strong>+0.28%</strong>，道指 <strong>-0.31%</strong>。芯片股周五反弹但周线仍连跌。NVDA 触及 2026 新低后技术面走弱（MACD 12/8 转负）。<b>本周超级周：</b>PPI（周二）+ 零售销售（周三）+ 三央行决议 + 三巫日到期（周五）+ Oracle 周一/Micron 周四/Nike 周五财报。<b>关键问题：</b>AI 需求 vs 消费的背离将在 Oracle/Micron/Nike 财报中交叉验证。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股 — KOSPI 5,064.32（-5.36%）触发 sidecar — 三星/SK 海力士拖累，5,000 关口再受威胁</h4>
+      <p>KOSPI 上周五暴跌 <strong>-5.36%</strong> 报 5,064.32，KOSDAQ <strong>-3.84%</strong>，触发 sidecar 暂停交易。自 6 月历史高点以来累计跌超 <strong>40%</strong>，三星电子和 SK 海力士是主要拖累。Digital Today 报道 KOSPI 5,000 关口再次面临威胁——虽然市场稳定基金和半导体抄底买盘尝试反弹，但美联储鹰派 + AI 芯片股抛售压制。<b>本周关注：</b>Oracle 财报对 AI 需求的验证将直接影响三星/SK 海力士走势。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>品牌 · 食品 · 趋势</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">奢侈品</span>
+        <h4>贝恩 × Altagamma：2026 全球奢侈品消费者减少 1500 万至 3.15 亿——市场规模仍达 3670 亿欧元</h4>
+        <p>贝恩与 Altagamma 12/13 发布报告：2026 年全球个人奢侈品消费者从 <strong>3.3 亿</strong> 降至 <strong>3.15 亿</strong>，连续两年累计减少约 <strong>8500</strong> 万人。但市场规模预计达 <strong>3670</strong> 亿欧元（固定汇率计算）。消费者减少但市场规模持平 = 客单价提升 + 顶级客户留存 = 品牌两极分化加剧。此前 FT 已报中国奢侈品市场暴跌 29% 至 ~420 亿欧元，全球巨头重新审视中国门店网络。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这个数据对 lainy 的消费框架很重要：「消费者减 1500 万但市场规模不变」= 行业 K 型复苏——顶级品牌（爱马仕/香奈儿/LV）靠提价维持，中端品牌（Gucci/Kering）两头受压。中国市场的关店潮（上周已报）是这个趋势的极端体现。对投资：LVMH 和爱马仕的「品牌溢价」策略仍然有效，Kering 的「大众化」策略正在失败。</div>
+        <div class="ticker">📌 关联标的：LVMH（路易威登）/ 0119.KQ 爱马仕 / KER 开云 / 600519 贵州茅台（高端消费替代）— 顶级品牌韧性，中端品牌承压</div>
+        <div class="source">来源：<a href="https://weibo.com/2/detail/comos:nkcxsrv3888004" target="_blank">微博/贝恩</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag biz">中国消费</span>
+        <h4>江苏「苏新消费·暖冬购物季」12/10 启幕——1500 场活动 + 2 万家商企 + 绿色家电以旧换新</h4>
+        <p>光明网 12/13 报道，江苏「苏新消费·暖冬购物季」12/10 启幕，<strong>1500</strong> 场活动、超 <strong>2 万</strong> 家商企同步展开，绿色家电与智能家居以旧换新集中亮相。广东东莞同步启动第二轮「广东优品购」暨「乐购东莞」消费促进活动。年底各地消费刺激政策密集落地。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>年底各地集中发力消费刺激——以旧换新是核心抓手。对 A 股消费板块：家电以旧换新直接利好美的/海尔/格力（短期），但「消费降级 vs 刺激」的拉锯仍在——政策刺激能稳住下限，但很难提升上限。上周已报中国消费「服务 > 商品」的结构转变仍在延续。</div>
+        <div class="ticker">📌 关联标的：000333 美的集团 / 600660 格力电器 / 002508 老板电器 — 家电以旧换新受益，但力度有限</div>
+        <div class="source">来源：<a href="https://politics.gmw.cn/2026-12/13/content_39151174.htm" target="_blank">光明网</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原材料/零部件] → 中游 [品牌/制造 — LVMH/美的] → 下游 [渠道/零售 — 以旧换新/门店] — 当前：高端消费韧性，中端承压，家电以旧换新短期利好</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>聊天也能用上</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">电影</span>
+        <h4>Avengers: Doomsday 今日好莱坞首映——Kai Cenat 在记者会上叫「复联」阵容闭嘴引发争议</h4>
+        <p>《Avengers: Doomsday》将于今日 (12/14) 在好莱坞举行首映。此前 LA 记者会上 streamer Kai Cenat 在记者会上叫《复联》阵容「shut up」引发网络争议——但更多是营销热度。同期 SRK 儿子 Aryan Khan 有望在宝莱坞大片《King》中客串，预告片今日发布（电影 12/24 上映）。Lee Majors（《六百万美元人》/《特技人》）周六去世享年 <strong>87</strong> 岁，Lindsay Wagner 和 William Shatner 致哀。</p>
+        <div class="why">🦞 <b>花边点评：</b>Avengers: Doomsday 是 2026 年最重磅漫威电影（上周已报预售破 $1.5 亿），今日首映后口碑将决定假期票房。lainy 如果周末去电影院，这是首选。Lee Majors 去世是怀旧时刻——《六百万美元人》是 70 年代科幻经典，影响了一代科幻影视。SRK 儿子继续宝莱坞传承，印度电影市场热度不减。</div>
+        <div class="source">来源：<a href="https://www.yahoo.com/entertainment/movies/articles/kai-cenat-faces-criticism-telling-174537207.html" target="_blank">Yahoo</a> · <a href="https://www.timesnownews.com/entertainment-news/bollywood/king-trailer-releasing-tomorrow-will-it-feature-shah-rukh-khans-son-aryan-khan-in-cameo-article-156667311" target="_blank">Times Now</a> · <a href="https://www.yahoo.com/entertainment/celebrity/article/lee-majors-dies-six-million-dollar-man-fall-guy-star-87-154628493.html" target="_blank">Yahoo Entertainment</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">体育</span>
+        <h4>Army vs Navy 橄榄球传统对决 + Eminem 在 Ford Field 打造专属观赛包厢</h4>
+        <p>ABC News 报道，Army vs Navy 橄榄球比赛——美国军校百年传统——本周末举行。同日 Eminem 在底特律 Ford Field 看台打造了一个充满个人风格的观赛包厢——其中有一块溅了黄色油漆的绿色路牌，致敬他 2002 年的半自传电影《8 Mile》。Detroit 的标志在体育和音乐文化中再次交汇。</p>
+        <div class="why">🦞 <b>轻松一下：</b>Army-Navy 是美国大学橄榄球最古老的对决之一（始于 1890 年），超越体育本身的文化符号。Eminem 在 Detroit 打造的包厢是个人品牌+城市文化+体育的完美交叉——lainy 如果刷到这个新闻，这就是为什么 Detroit 人在为本地儿子自豪。</div>
+        <div class="source">来源：<a href="https://abcnews.com/entertainment" target="_blank">ABC News</a> · <a href="https://www.yahoo.com/entertainment/celebrity/articles/inside-eminems-over-top-game-175000841.html" target="_blank">Yahoo Entertainment</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技花边 <small>一条就好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">科技</span>
+        <h4>OpenAI 发布 GPT-6.3 Astra——可理解音频和视频内容；超光谱成像进入视频帧率</h4>
+        <p>OpenAI 宣布最新模型 GPT-6.3 Astra，现在可以理解音频内容并在视频中分析视觉信息。同期 ScienceDaily 报道，研究人员创建了一种微型芯片，可将单一颜色激光转换为三种全新颜色——光通信/量子计算的基础突破。Hypervision 项目将超光谱成像提升至视频帧率——实时多光谱分析从实验室走向实际应用。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>GPT-6.3 Astra 的音频+视频理解能力 = AI 从「文字助手」进入「多模态助手」时代。对 lainy：这意味着 AI 使用的场景从「聊天」扩展到「看视频分析」「听音频总结」——日常工作流可能被重构。超光谱成像到视频帧率 = 工业/医疗检测技术的飞跃，虽然离消费市场还远。</div>
+        <div class="source">来源：<a href="https://tech.yahoo.com/deals/articles/2026-holiday-gift-ideas-techno-151347517.html" target="_blank">Yahoo Tech</a> · <a href="https://www.sciencedaily.com/news/matter_energy/technology/" target="_blank">ScienceDaily</a> · <a href="https://science.report/discover/hypervision-brings-hyperspectral-imaging-to-video-rates-131321/" target="_blank">Science Report</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
