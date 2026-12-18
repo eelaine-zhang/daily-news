@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-18</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+    --commodity: #B8A07E; --energy: #C4A77D; --stock: #D4A64A; --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 4px solid var(--macro); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74,70,64,0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none; padding-bottom: 4px; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; font-size: 13px; color: var(--text-dim); }
+  .card .why::before { content: "💡 "; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.commodity { background: #B8A07E18; color: var(--commodity); }
+  .tag.energy { background: #C4A77D18; color: var(--energy); }
+  .tag.stock { background: #D4A64A18; color: var(--stock); }
+  .tag.tech { background: #B8B0D518; color: var(--tech); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--stock); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #F0EDE5; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 18 日</h1>
+    <div class="subtitle">周五 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>美光财报炸裂：</b>Q1 FY2027 营收 <strong>$636.1</strong> 亿创纪录（同比 <strong>+366%</strong>），EPS $41.19 超预期，Q2 指引 <strong>$680</strong> 亿——HBM 驱动存储超级周期。</li>
+      <li><b>美股芯片狂欢：</b>S&P +3.19% / Nasdaq +4.14% / NVDA +11.75%，KOSPI +2.26% 联动；Lutnick 参议院质询两党联手逼问 Nvidia 出口管制。</li>
+      <li><b>Dunesday 来临：</b>Avengers: Doomsday 今日开画瞄准 <strong>$4.25</strong> 亿北美 + Dune: Part Three <strong>$1</strong> 亿，全球合计 <strong>$11</strong> 亿；G20 迈阿密收官，圣诞停火 12/24-26 确认。</li>
+    </ul>
+  </div>
+
+  <!-- 💾 AI & 芯片 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>HBM 超级周期</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">美光财报</span>
+        <h4>美光 Q1 FY2027 营收 $636.1 亿创纪录（+366% YoY），EPS $41.19 超预期，Q2 指引 $680 亿——HBM 供不应求</h4>
+        <p>美光 12/17 盘后发布 FY2027 Q1 财报（截至 12/3）：营收 <strong>$63.61</strong> 亿，环比 +17.5%（上季 $54.23B），同比 <strong>+366%</strong>（去年同期 $13.64B）；GAAP 净利 <strong>$47.21</strong> 亿。调整后 EPS <strong>$41.19</strong>，超 LSEG 共识 $38.34。Q2 指引营收 <strong>$68</strong> 亿（超共识）。HBM 供不应求是核心驱动——美光 HBM 产能被英伟达 + Broadcom 等客户锁定，定价权大幅提升。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是 AI 芯片产业链的「第三只鞋」落地——英伟达（GPU）、台积电（代工）、美光（HBM 存储）三家轮流报炸裂财报，验证 AI capex 不是泡沫而是真金白银。美光 Q2 指引 $680 亿意味着 HBM 超级周期至少延续到 2027 Q2（明年 3 月）。对 lainy 的框架：① HBM 三巨头（三星/SK Hynix/美光）全都在赚钱，但美光此前是「老三」，这次财报证明它没掉队；② $680 亿指引 = 给市场注入「2027 景气延续」信心；③ 但要注意：如果 Fed 继续加息（当前 4.00-4.25%），高估值科技股可能波动加大。</div>
+        <div class="ticker">📌 关联标的：MU（美光，核心受益）/ NVDA（英伟达，HBM 需求驱动方）/ 000660.KS SK Hynix / 005930.KS 三星 / SMH（半导体 ETF）— HBM 三巨头全受益</div>
+        <div class="source">🔗 Source: <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" target="_blank">Micron IR</a> · <a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" target="_blank">CNBC</a> · <a href="https://www.gurufocus.com/news/9262520/micron-technology-mu-q1-revenue-6361b-eps-4119-beat" target="_blank">GuruFocus</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">Lutnick 质询</span>
+        <h4>Lutnick 参议院银行委员会质询：两党联手逼问 Nvidia 出口管制，「先替黄仁勋辩护再说该查他」</h4>
+        <p>商务部长 Howard Lutnick 12/17 出席参议院银行委员会听证，两党议员联合质询：① Nvidia 合规芯片（L20/RTX Pro 5000/5500）经东南亚转口中国是否违反出口管制精神；② Lutnick 与 Nvidia CEO 黄仁勋的关系是否构成利益冲突；③ 商务部为何在 12/15 前未拦截英伟达对华出货。Lutnick 先替黄仁勋辩护称「他遵守了法律」，随后被逼到表态「如果他违法就该被调查」。同日，Nvidia 已暂停对华所有合规 AI 芯片出货（H100/H200/Blackwell/RTX Pro 全线）。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>这个听证会的戏剧性在于——Lutnick 一边是 Trump 内阁的商务部长，一边被两党同时施压。核心争议：合规芯片出口 ≠ 安全出口，如果参院认定「经东南亚转口」违规，Nvidia 可能面临：① 罚款 / 出口许可被吊销；② 更严格的合规芯片白名单。对 lainy：这直接影响 Nvidia 的中国收入（约 15-20%），也影响中国 AI 企业（字节/阿里/腾讯已订购 300 万+ RTX Pro 5500 卡）的算力供给。</div>
+        <div class="ticker">📌 关联标的：NVDA（英伟达，出口风险）/ 9988.HK 阿里巴巴 / 0700.HK 腾讯（算力供给端影响）— 短期不确定性上升</div>
+        <div class="source">🔗 Source: <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html" target="_blank">CNBC</a> · <a href="https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia" target="_blank">NPR</a> · <a href="https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57" target="_blank">AP News</a> · <a href="https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/" target="_blank">Washington Post</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">英伟达对华暂停出货</span>
+        <h4>英伟达暂停对华所有合规 AI 芯片出货——H100/H200/Blackwell/RTX Pro 全线停发</h4>
+        <p>Nvidia 已通知中国客户暂停出货多款此前合规的 AI 和工作站芯片，包括 L20、RTX Pro 5000、RTX Pro 5500 Server 等。ByteDance、阿里巴巴和腾讯此前已订购超过 <strong>300</strong> 万张 RTX Pro 5500 卡。此次暂停发生在 Lutnick 参院质询前夕，市场解读为 Nvidia 主动「踩刹车」以避免更大监管风险。Just Security 报道揭示 Trump 政府内部对 Nvidia 出口的时间线知情且存在分歧。</p>
+        <div class="why">🦞 <b>市场含义：</b>这是「合规芯片也不合规了」的信号——此前 Nvidia 通过设计降频版（H20/L20）来绕过出口管制，但现在连这些都被叫停。对中国 AI 企业的影响：短期算力短缺（尤其推理侧），长期可能加速国产替代（寒武纪/华为昇腾）。对 Nvidia：中国收入约占 15-20%，暂停期间这部分收入归零。但美股昨日 NVDA +11.75% 说明市场认为这是「短痛不如长痛」——主动暂停比被罚好。</div>
+        <div class="ticker">📌 关联标的：NVDA（短期承压但已反弹）/ 688256 寒武纪（国产替代情绪利好）/ 002236 大华股份（边缘 AI 受益）— 国产替代长期受益</div>
+        <div class="source">🔗 Source: <a href="https://chinadailystar.com/news/nvidia-china-chip-shipments-suspended" target="_blank">China Daily Star</a> · <a href="https://runtimewire.com/article/nvidia-halts-china-shipments-export-compliant-ai-chips" target="_blank">RuntimeWire</a> · <a href="https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/" target="_blank">Just Security</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [HBM 内存 — 美光/三星/SK Hynix] → 中游 [GPU 设计 — 英伟达] → 下游 [云厂 — MSFT/GOOG/阿里巴巴/腾讯] — 当前受益环节：HBM 内存（美光财报验证）+ 国产替代（Nvidia 暂停利好国产芯片）</div>
+  </section>
+
+  <!-- 🌍 国际局势 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>G20 收官 · 圣诞停火</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">G20 收官</span>
+        <h4>G20 迈阿密峰会收官：Trump 宣称 $6250 亿投资承诺，Doral Declaration 发布——乌克兰问题未入公报</h4>
+        <p>G20 迈阿密峰会 12/17 收官。Trump 闭幕宣称期间达成 <strong>$6250</strong> 亿新投资和贸易承诺。Doral Declaration 发布，聚焦经济增长、监管改革、能源供给和技术创新。但公报未提及乌克兰——欧洲方面对此失望。Trump 称「Putin 想达成协议但 Zelensky 不想」，G20 领导人与 Trump 在乌克兰问题上存在分歧。参议院同日通过禁止中国汽车进口法案；中美贸易休战将于 1/10 到期。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Doral Declaration 没提乌克兰 = 欧洲外交挫败 + G20 格局正在重组。Trump 宣称的 $6250 亿投资承诺需要观察落地率——G20 峰会的承诺历史上兑现率约 30-40%。对 lainy 的关键变量：① 1/10 中美贸易休战到期——如果续期，港股/韩股 AI 芯片板块继续受益；如果不续，全球供应链再震荡；② 中国汽车禁入美国 = 比亚迪/蔚来欧洲扩张更紧迫。</div>
+        <div class="ticker">📌 关联标的：SPY（美股，G20 risk-on 受益）/ Brent 原油（地缘降温但供应仍紧）/ 0700.HK 腾讯 / BABA（贸易休战续期敏感）— 1/10 到期是下一个关键节点</div>
+        <div class="source">🔗 Source: <a href="https://en.wikipedia.org/wiki/2026_G20_Miami_summit" target="_blank">Wikipedia</a> · <a href="https://www.cfr.org/articles/an-expert-breakdown-of-the-2026-g20-summit-in-miami" target="_blank">CFR</a> · <a href="https://newslantern.com/news/28511/2026-12-17/trump-closes-g20-miami-summit-declaring-america-undisputed-leader-of" target="_blank">NewsLantern</a> · <a href="https://www.euinsider.eu/news/g20-miami-outcome-trump-zelensky-putin-europe-2026" target="_blank">EU Insider</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">圣诞停火</span>
+        <h4>俄罗斯确认圣诞停火 12/24-26 + 新年停火 12/31-1/2 + 东正教圣诞 1/6-8——Zelensky 支持，黑海未列入</h4>
+        <p>克里姆林宫确认俄乌将在 12/24-26（天主教圣诞）、12/31-1/2（新年）、1/6-8（东正教圣诞）三段停火。Trump 在 G20 开幕日宣布了 12/24-26 停火。Zelensky 表示支持 Trump 的节日停火计划，并表示如果有助于结束战争愿辞职。但 TASS 报道称停火协议中未提及黑海。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>三段停火是 G20 的外交成果，但实质意义有限——冬季是东欧战场泥泞期，双方本就难有大动作。真正值得看的是停火后续：如果 1/8 后双方回到交战，说明只是「喘息停火」；如果 1 月出现谈判突破，那 Doral Declaration 可能成为转折点。对市场：短期地缘风险降温 → 油价回落空间 → 通胀压力减轻 → Fed 加息预期降温。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（停火 = 短期回落风险）/ XLE（能源股，承压）/ GLD 黄金（避险需求降温但 Fed 在前）— 地缘降温利空油价利好风险资产</div>
+        <div class="source">🔗 Source: <a href="https://tass.com/politics/2236809" target="_blank">TASS</a> · <a href="https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/" target="_blank">Kyiv Independent</a> · <a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-14-2026/" target="_blank">ISW</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [地缘风险] → 中游 [能源价格/避险情绪] → 下游 [股债商品配置] — 当前变量：1/10 中美贸易休战到期 + 停火后续走向</div>
+  </section>
+
+  <!-- 📈 宏观 & 市场 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>Fed 鹰派 · 全球央行分化</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">Fed 鹰派</span>
+        <h4>Fed 官员齐声鹰派：Hammack 称「还需加息几次」，BoE 暂停 vs ECB 加息——全球央行政策分化</h4>
+        <p>Reuters 12/17 报道，Fed 理事 Hammack 表示「还需要再加几次息」才能控制通胀，延续上周 FOMC 加息 25bp 至 <strong>4.00-4.25%</strong> 后的鹰派定调。同日 BoE（英国央行）暂停加息，ECB 加息，全球央行政策出现分化。Fed 担忧「持续的能源冲击 + 强劲需求」推升通胀。核心 CPI <strong>2.9%</strong>，仍高于 2% 目标。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Fed 鹰派 + 全球央行分化 = 美元走强 + 美债收益率上升 → 新兴市场资金外流压力。港股恒指已连跌三天至 21,872（21 个月低位附近），韩股 KOSPI 在 5,000 关口反复。对 lainy：如果 Fed 2027 Q1 再加息（市场预期中值 4.625%），港股和韩股面临「美元强势 + 利率上升」双重压力。但好消息是：圣诞停火 → 油价回落 → 通胀可能见顶。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，鹰派短期承压但昨日反弹）/ ^HSI 港股恒指（美元走强压力）/ KOSPI — 关注 1 月 FOMC 会议信号</div>
+        <div class="source">🔗 Source: <a href="https://www.reuters.com/markets/us/feds-hammack-says-a-few-more-rate-hikes-needed-2026-12-17/" target="_blank">Reuters</a> · <a href="https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/" target="_blank">Reuters - BoE/ECB</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [Fed 利率/油价] → 中游 [美元/美债] → 下游 [全球资产配置] — 当前关键变量：1 月 FOMC + 圣诞停火后油价走向</div>
+  </section>
+
+  <!-- 🪙 大宗商品 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>黄金 · 铜 · 原油</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag commodity">贵金属</span>
+        <h4>黄金反弹至 $3,708（+1.41%），白银同步走强 +3.14%——Fed 鹰派 vs 避险需求拉锡</h4>
+        <p>黄金 12/17 反弹至 <strong>$3,708.27</strong>/oz（<strong>+1.41%</strong>），收回 $3,700 关口。白银同步上涨 <strong>+3.14%</strong>。TradingEconomics 数据显示黄金在 $3,660-3,710 区间震荡。美元走强（Fed 鹰派）压制定价，但圣诞停火带来的地缘降温被市场解读为「卖出黄金买股票」信号——不过反弹说明避险需求仍在。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金在 $3,700 反复拉锡，本质是 Fed 鹰派（卖）vs 地缘/衰退避险（买）对撞。短期方向取决于：① 1 月 FOMC — 加息则黄金回调至 $3,600；暂停则反弹至 $3,800+；② 圣诞停火后油价 — 油价回落 = 通胀降温 = Fed 鸽派空间 = 利好黄金。对 lainy：当前 $3,700 是中间位，不建议追涨也不建议杀跌，等 1 月 FOMC 信号。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / 518880 黄金ETF（A 股）/ GLD（美股黄金 ETF）/ SLV（白银 ETF）— 中性震荡，等方向</div>
+        <div class="source">🔗 Source: <a href="https://tradingeconomics.com/commodity/gold" target="_blank">TradingEconomics</a> · <a href="https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-extends-gains-on-supply-concerns-gold-price-steadies-14105554.html" target="_blank">Moneycontrol</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag commodity">工业金属</span>
+        <h4>铜价上涨 1.42% 至 $5.49，铝/锌/钯金走强——美国天然气暴跌 7.44%</h4>
+        <p>铜（HGUSD）上涨 <strong>+1.42%</strong> 至 <strong>$5.49</strong>，交易在 $5.33-5.49 区间上沿。铝、锌、钯金同步走强——钯金因供应担忧大涨。印度市场铜价 <strong>+2.27%</strong>。但美国天然气 1 月合约暴跌 <strong>-7.44%</strong>（暖冬预期 + 风电充足减少燃气发电需求），欧洲气价跌至两个月低位。农产品方面，可可和钯金因供应担忧走强。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>铜价走强 = AI 数据中心 + 电网投资需求在支撑工业金属。天然气暴跌 = 暖冬 + 风电 = 短期能源通胀压力减轻。这个分化对 lainy 的意义：① 铜价强 = 电网/新能源/AI 基建需求不差；② 天然气弱 = 能源板块短期承压但有利于通胀降温。钯金大涨值得关注（俄罗斯供应风险）。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / 600547 山东黄金 / FCX Freeport-McMoRan / UNG 天然气 ETF / 601857 中国石油 — 铜受益，天然气承压</div>
+        <div class="source">🔗 Source: <a href="https://api.finexus.net/api/news/earnings/139365/html" target="_blank">Finexus</a> · <a href="https://edgeconsultancykw.com/commodities-wrap-17-december-2026/" target="_blank">The Edge</a> · <a href="https://univest.in/blogs/commodity-market-prediction-for-tomorrow-18-december-2026" target="_blank">Univest</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿企 — 紫金/Freeport/必和必拓] → 中游 [冶炼/精炼] → 下游 [电网/新能源/AI 数据中心] — 当前受益环节：铜（AI + 电网需求支撑）+ 钯金（供应担忧）</div>
+  </section>
+
+  <!-- ⚡ 能源 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>原油反弹 · 天然气分化</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag energy">原油</span>
+        <h4>Brent 反弹至 $88.05（+1.8%），中东油轮遇袭推升地缘溢价——天然气暴跌 7.44%</h4>
+        <p>中东油轮遇袭推升 Brent <strong>+1.8%</strong> 至 <strong>$88.05</strong>/桶，WTI 同步反弹约 <strong>+1.59%</strong> 至 ~$78。Capital Street FX 技术分析：Brent 站上 $89.23 则打开 $92.78；跌破 $83.80 则回到 $82.61。天然气 1 月合约暴跌 <strong>-7.44%</strong>——暖冬预期 + 风电充足减少燃气发电需求。美国 NYMEX 天然气在 $3.94/MMBtu 附近（近 10 月高位），与欧洲气价 €69.90/MWh 创两个月新低形成分化。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>原油和天然气分化加剧——原油受中东地缘溢价支撑（油轮遇袭），天然气受暖冬 + 风电压制。对 lainy 的能源股框架：① 原油股（中石油/中海油/埃克森美孚）短期受益于油价反弹；② 天然气股（新奥股份/广汇能源）承压于暖冬；③ 但圣诞停火如果落地 → 原油地缘溢价可能快速回吐 → $83-85 区间。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / WTI 原油 / 601857 中国石油 / 600028 中国石化 / 600938 中海油 / XOM 埃克森美孚 / UNG 天然气 ETF — 原油短期受益，天然气承压</div>
+        <div class="source">🔗 Source: <a href="https://www.capitalstreetfx.com/market-analysis/daily-commoidty-report-17-dec-2026/" target="_blank">Capital Street FX</a> · <a href="https://thereader.ai/news/business/commodity-corner-oil-extends-gains-on-supply-concerns-gold-price-steadies-6b234a5eb25e6a3110943cc7" target="_blank">TheReader</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [油气开采 — 中石油/中海油/沙特阿美] → 中游 [炼化/运输] → 下游 [化工/电力] — 当前变量：圣诞停火后油价走向 + 暖冬压天然气</div>
+  </section>
+
+  <!-- 🏦 股市行情 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>美股 · 港股 · A 股 · 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/17 收盘）— 芯片领衔暴涨，NVDA +11.75%</h4>
+      <p>道指 <strong>+2.21%</strong> 至 48,974 / S&amp;P <strong>+3.19%</strong> 至 7,196.60 / Nasdaq <strong>+4.14%</strong> 至 24,420.18 / Russell 2000 <strong>+2.8%</strong>。芯片板块全线暴涨：NVDA <strong>+11.75%</strong>（美光财报前抢跑 + Lutnick 听证不确定性消化），MU 盘前 <strong>+5.55%</strong>。S&amp;P 2026 年涨幅在连续回吐后昨日反弹。今早期货延续涨势（Schwab 报道 stocks build on gains ahead of Lutnick, Micron）。本周关键：美光盘后财报已出（超预期），Lutnick 听证已结束。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股 &amp; 🇨🇳 A 股（12/17 收盘）— 恒指三连跌至 21,872，A 股微跌</h4>
+      <p>恒指 <strong>-0.38%</strong> 至 21,872.67（21 个月低位附近），三连跌。Fed 鹰派 + 美元走强压新兴市场。A 股微跌，但 AI/大模型概念股逆势走强——Meig Smart (03268) 涨 <strong>+7.96%</strong>，A 股触及涨停。今日关注：G20 后中美贸易休战 1/10 到期前的市场情绪 + 美光财报对港股科技板块的传导。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/17 收盘）— KOSPI +2.26%，三星 +2.87% / SK Hynix +4.08%</h4>
+      <p>KOSPI 涨 <strong>+2.26%</strong> 收 5,039.69（V 型反转，盘中最深至 4,862）。三星电子 <strong>+2.87%</strong> 至 179,000 韩元，SK Hynix <strong>+4.08%</strong> 至 1,224,000 韩元——美股芯片暴涨直接传导。外资净卖出 508.9 亿韩元。特朗普 G20 晚宴后释放「芯片合作」信号拉升三星/SK Hynix。今日关注：美光财报 + Nvidia 出口管制对韩股存储/代工板块的后续传导。</p>
+    </div>
+  </section>
+
+  <!-- 🛍️ 消费 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>奢侈品 · 零售</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">奢侈品</span>
+        <h4>FT：欧洲奢侈品百货面对中国大客终结时代——高消费中国游客剧减，商业模式被迫重构</h4>
+        <p>FT 12/17 深度报道：欧洲最大奢侈品百货因中国高消费游客剧减而被迫重构商业模式。巴黎老佛爷、伦敦 Harrods、米兰 Rinascente 等依赖中国游客的奢侈品销售大幅下滑。CICC 2027 年度展望援引 Altagamma 11 月共识：中国个人奢侈品市场预计 2027 年才有望回到增长。Jing Daily 报道 Forevermark 在深圳办高级珠宝展，Tanboer 港股 IPO 募 5.51 亿 HK$。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这个趋势跟 lainy 之前关注的「中国消费换轨」一致——从商品转向服务、从炫耀式奢侈品转向体验式消费。欧洲奢侈品百货的困境 = 中国高净值人群消费模式转型。对 lainy 的投资框架：① LVMH/Kering/爱马仕短期承压但高端韧性在；② 中国本土消费（餐饮/文娱/本土品牌）是受益方；③ 消费税 31 号公告 2027/1/1 起执行——珠宝/游艇/豪车零售环节征税将进一步压高端商品消费。</div>
+        <div class="ticker">📌 关联标的：LVMH.PA / KER.PA / RMS.PA（欧洲奢侈品，承压）/ 600519 贵州茅台（高端消费本土韧性）/ 09633.HK 农夫山泉（大众消费）— 奢侈品承压，本土大众消费中性</div>
+        <div class="source">🔗 Source: <a href="https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81" target="_blank">Financial Times</a> · <a href="https://jingdaily.com/intels/2026-12/17" target="_blank">Jing Daily</a> · <a href="https://news.futunn.com/en/post/1007615885/cicc-2027-annual-outlook-retail-beauty-focusing-on-the-emotional" target="_blank">CICC via Futunn</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [品牌方 — LVMH/Kering/本土品牌] → 中游 [百货/渠道 — 老佛爷/Harrods/天猫] → 下游 [消费者 — 高净值/中产/大众] — 当前受损环节：欧洲奢侈品百货（中国大客减少 + 消费税后移）</div>
+  </section>
+
+  <!-- ✨ 娱乐花边 -->
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>Dunesday 来了！</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">Dunesday</span>
+        <h4>Avengers: Doomsday 今日开画瞄准 $4.25 亿北美 + Dune: Part Three $1 亿——全球合计 $11 亿或破影史记录</h4>
+        <p>Avengers: Doomsday 今日（12/18）北美上映，Box Office Mojo 确认同期开画。最新追踪：Doomsday 北美开画瞄准 <strong>$4.25</strong> 亿，Dune: Part Three 瞄准 <strong>$1</strong> 亿。全球合计开画预计 <strong>$11</strong> 亿（含北美 $5.25 亿 + 海外 $5.8 亿）。Deadline 报道预售票已超 <strong>$6.12</strong> 亿，指向影史最大开画周末。Hollywood Reporter 分析：Marvel 通过 Doomsday 打破了「超级英雄疲劳」叙事。2026 北美总票房有望破 <strong>$100</strong> 亿（2019 后首次）。</p>
+        <div class="why">🦞 <b>花边点评：</b>「Dunesday」这个造词名不虚传——两部超级大片同日开画，全球 $11 亿开画是影史级。lainy 周末如果去看电影，这两部是首选。对消费股的间接含义：2026 电影票房破 $100 亿 = 线下消费回归 = 服务消费 > 商品消费的义又一个验证。</div>
+        <div class="ticker">📌 关联标的：DIS（迪士尼/Marvel 母公司）/ WBD（Warner Bros/Dune）— 票房利好短期情绪</div>
+        <div class="source">🔗 Source: <a href="https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/" target="_blank">Hollywood Reporter</a> · <a href="https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/" target="_blank">Deadline</a> · <a href="https://www.boxofficemojo.com/calendar/2026-12-18/" target="_blank">Box Office Mojo</a> · <a href="https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/" target="_blank">Screen Rant</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">2026 回顾</span>
+        <h4>Reuters 年终盘点：2026 北美票房重回 $100 亿+，媒体行业经历转型——GTA VI 24 小时 $37.9 亿创纪录</h4>
+        <p>Reuters 12/17 年终报道：2026 北美票房预计破 <strong>$100</strong> 亿，为 2019 年以来首次。亮点：Spider-Man 全球 $25.4 亿破纪录，Avengers: Doomsday + Dune 3 本周末合计 $11 亿，Backrooms 以 $1000 万成本赚 $4 亿。GTA VI 24 小时销售 <strong>$37.9</strong> 亿创游戏史记录。NFL 成为美国最受观看内容，流媒体与院线开始共存。</p>
+        <div class="why">🦞 <b>轻松一下：</b>2026 是好莱坞「回来」的一年——超级大片 + 游戏大作 + 流媒体共存。lainy 如果对娱乐股感兴趣，关键趋势：① 院线回归（AMC/Cinemark）；② 游戏 > 电影的收入比在拉大（GTA VI $37.9 亿 > 任何一部电影开画）；③ 流媒体没有杀死院线，但改变了窗口期。</div>
+        <div class="source">🔗 Source: <a href="https://www.reuters.com/business/media-telecom/2026-box-office-roared-back-media-underwent-transformation-2026-12-17/" target="_blank">Reuters</a> · <a href="https://www.yahoo.com/entertainment/movies/box-office-results/articles/2026-box-office-roared-back-111515622.html" target="_blank">Yahoo Entertainment</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
