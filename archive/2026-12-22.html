@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦞 龙虾老师 · 每日不错过新闻 — 2026年12月22日</title>
+<style>
+:root {
+  --bg: #F8F6EE;
+  --card-bg: #FFFDF7;
+  --text: #3A3631;
+  --text-light: #6B655C;
+  --border: #E8E2D5;
+  --accent-ai: #D5A0A2;
+  --accent-world: #A9BACB;
+  --accent-macro: #B7C0A3;
+  --accent-commodity: #B8A07E;
+  --accent-energy: #C4A77D;
+  --accent-stock: #D4A64A;
+  --accent-consumer: #C9A0B6;
+  --accent-fun: #D4B79C;
+  --accent-tech: #B8B0D5;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Helvetica Neue', sans-serif;
+  line-height: 1.7;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center;
+  padding: 30px 20px;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #FFFDF7, #F5F0E5);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+.header h1 { font-size: 1.6em; color: var(--text); margin-bottom: 6px; }
+.header .date { color: var(--text-light); font-size: 1.05em; }
+.header .emoji { font-size: 2.2em; margin-bottom: 8px; }
+.tldr {
+  background: var(--card-bg);
+  border-left: 4px solid var(--accent-ai);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  font-size: 0.96em;
+}
+.tldr h3 { color: var(--text); margin-bottom: 10px; font-size: 1.1em; }
+.tldr ul { list-style: none; padding: 0; }
+.tldr li { padding: 4px 0; color: var(--text-light); }
+.tldr li::before { content: "▸ "; color: var(--accent-ai); font-weight: bold; }
+.tldr li strong { color: var(--text); }
+.section {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid;
+}
+.section-ai .section-header { border-color: var(--accent-ai); }
+.section-world .section-header { border-color: var(--accent-world); }
+.section-macro .section-header { border-color: var(--accent-macro); }
+.section-commodity .section-header { border-color: var(--accent-commodity); }
+.section-energy .section-header { border-color: var(--accent-energy); }
+.section-stock .section-header { border-color: var(--accent-stock); }
+.section-consumer .section-header { border-color: var(--accent-consumer); }
+.section-fun .section-header { border-color: var(--accent-fun); }
+.section-tech .section-header { border-color: var(--accent-tech); }
+.section-header h2 { font-size: 1.25em; color: var(--text); }
+.news-item { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.news-item:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.news-item h4 { font-size: 1.05em; color: var(--text); margin-bottom: 8px; line-height: 1.4; }
+.news-item p { font-size: 0.92em; color: var(--text); margin-bottom: 8px; }
+.news-item .why {
+  font-size: 0.88em;
+  color: var(--text-light);
+  background: #F5F0E5;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 8px 0;
+}
+.news-item .why strong { color: var(--text); }
+.news-item .source { font-size: 0.82em; color: var(--text-light); margin-top: 6px; }
+.news-item .source a { color: var(--accent-macro); text-decoration: none; }
+.news-item .source a:hover { text-decoration: underline; }
+.news-item .tag {
+  display: inline-block;
+  font-size: 0.8em;
+  color: var(--text);
+  background: #EDE8DC;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin-top: 6px;
+}
+.subsection { margin: 16px 0 8px; padding: 12px 16px; background: #FAF7EE; border-radius: 8px; }
+.subsection h5 { font-size: 0.95em; color: var(--text); margin-bottom: 6px; }
+.subsection p { font-size: 0.9em; color: var(--text-light); }
+.chain { font-size: 0.85em; color: var(--text-light); padding: 8px 12px; background: #F0EDE5; border-radius: 6px; margin-top: 8px; }
+.chain strong { color: var(--text); }
+.back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: 0.95em;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+.back-link:hover { background: var(--border); color: var(--text); }
+.back-link .arrow { font-size: 1.1em; margin-right: 6px; }
+footer { text-align: center; padding: 20px; color: var(--text-light); font-size: 0.85em; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="emoji">🦞</div>
+  <h1>龙虾老师 · 每日不错过新闻</h1>
+  <div class="date">2026年12月22日 · 星期二</div>
+</div>
+
+<div class="tldr">
+  <h3>⚡ 三句话速览</h3>
+  <ul>
+    <li><strong>TSMC 宣布德州 $226 亿建 2nm 晶圆厂</strong>，加上亚利桑那 $2,650 亿总承诺，美国半导体产能扩张再加速——同时国会通过禁止使用中国设备法案</li>
+    <li><strong>Anthropic 承担 TeraWulf $52.5 亿债券部分利息</strong>，锁定肯塔基 AI 数据中心 20 年 $190 亿租约——AI 基建融资模式进入「租户担保」新阶段</li>
+    <li><strong>霍尔木兹海峡再有两艘商船被袭</strong>，伊朗战争进入 2027 无停火迹象；OPEC+ 减产延长叠加地缘溢价，Brent 维持 $84+</li>
+  </ul>
+</div>
+
+<!-- 💾 AI & 芯片 -->
+<div class="section section-ai">
+  <div class="section-header"><h2>💾 AI & 芯片产业链</h2></div>
+
+  <div class="news-item">
+    <h4>TSMC 宣布德州 $226 亿建 2nm 晶圆厂，亚利桑那总承诺升至 $2,650 亿——美国史上最大外商直接投资</h4>
+    <p>TSMC 周日宣布将在德州建造可制 2nm 芯片的晶圆厂园区，投资约 <strong>$226 亿</strong>，预计创造 2,099 个就业岗位。这是继亚利桑那凤凰城 $2,650 亿（原 $1,650 亿 + 12 月初追加 $1,000 亿）之后的第二美国据点。TSMC 亚利桑那 Campus 已被称为美国历史上最大的外商直接投资项目。同日，亚利桑那州参议员 Kelly 的法案——禁止芯片制造商使用中国设备——在国会通过。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>TSMC 在美产能从单点（亚利桑那）扩展到双州布局，意味着美国先进制程本土化战略从「试点」转为「规模化」。2nm 是 Apple 最新 MacBook/iPhone 使用的制程，德州工厂将直接服务 Apple 等客户。加上 Kelly 法案禁止中国设备，TSMC 在美工厂的中国供应链替代需求将进一步推高美国本土设备商订单。对 lainy 来说：TSMC 在美扩产 = 美国半导体设备商（AMAT/Lam Research/KLA）订单增加；但也会分薄台湾本地产能分配，对台积电 ADR 溢价有结构性影响。</div>
+    <div class="chain"><strong>🔗 产业链：</strong>上游 [ASML 光刻机 / AMAT/Lam 设备] → 中游 [TSMC 晶圆代工] → 下游 [Apple/NVIDIA/AMD 设计] — 当前受益环节：美国半导体设备商 + TSMC ADR (TSM)</div>
+    <div class="source">🔗 Source: <a href="https://www.kjzz.org/business/2026-12-21/tsmc-announces-plans-to-build-factory-in-texas-in-addition-to-265-billion-phoenix-campus">KJZZ</a> · <a href="https://finance.yahoo.com/technology/articles/texas-lands-tsmc-22-6-190000732.html">Yahoo Finance</a> · <a href="https://www.kjzz.org/politics/2026-12-21/arizona-sen-kellys-bill-to-stop-chip-manufacturers-from-using-chinese-equipment-passes-congress">KJZZ (Kelly bill)</a></div>
+    <span class="tag">📌 关联标的：TSM, ASML, AMAT, LRCX, KLA, SMH — 受益方向</span>
+  </div>
+
+  <div class="news-item">
+    <h4>Citadel Securities 六个月来首次转看多 AI——预测 AI Agent 将驱动 2027 新一轮商业化增长</h4>
+    <p>Citadel Securities 自夏季以来首次上调 AI 股票评级至「建设性」，认为 AI 行业的核心指标——token 价格已自上月低点反弹 <strong>60%</strong>，四大关键指标（token 量价、企业嵌入率、模型发布频率、收入转化）均出现反转。Citadel 特别指出 <strong>AI Agent</strong>（自主执行任务的 AI 系统）将是 2027 年增量需求来源，企业开始大规模部署 agentic AI 进入日常工作流程。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>Citadel 是全球最大做市商之一，其 AI 拐点判断对市场情绪有指标意义。关键信号是「AI agent → 2027 商业化第二波」——如果企业真的开始为 AI agent 付费（而非只是 chatbot 调用），意味着 SaaS / cloud / GPU 三层收入都将受益。对 lainy：这是 sell-side 从「AI 泡沫见顶」转为「AI 第二波」的重要拐点信号。</div>
+    <div class="chain"><strong>🔗 产业链：</strong>上游 [NVIDIA GPU / TSMC 代工] → 中游 [Azure/AWS/GCP 算力] → 下游 [Salesforce/ServiceNow AI Agent 产品] — 当前受益环节：全链，但中游云算力弹性最大</div>
+    <div class="source">🔗 Source: <a href="https://finance.yahoo.com/technology/ai/articles/citadel-turns-bull-ai-sh-022048724.html">Yahoo Finance</a> · <a href="https://hedgeweek.com/news/citadel-securities-turns-more-constructive-on-ai-outlook-heading-into-2027">HedgeWeek</a></div>
+    <span class="tag">📌 关联标的：NVDA, MSFT, GOOGL, AMZN, CRM, NOW, SMH — 受益方向</span>
+  </div>
+
+  <div class="news-item">
+    <h4>Anthropic 承担 TeraWulf $52.5 亿债券部分利息，锁定肯塔基 AI 数据中心 20 年 $190 亿租约——AI 基建融资新模式</h4>
+    <p>TeraWulf Inc. 旗下子公司定价 <strong>$52.5 亿</strong>高级债券（2031 年到期），用于建设肯塔基州 AI 数据中心 Campus。Anthropic 签署 <strong>20 年、$190 亿</strong>租约承租 3 座数据中心，并承担 TeraWulf 高收益债每年 <strong>1.6875 个百分点</strong>的利息补贴——这在数据中心行业极为罕见，显示 AI 公司为确保算力供应愿意为开发商的融资成本兜底。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>这是 AI 基建融资的结构性创新：以前是「AI 公司租算力」，现在变成「AI 公司担保债券」。Anthropic 付利息补贴 = 为 TeraWulf 降低了融资成本，本质上是用自己的信用替代了开发商的信用。这意味着：① AI 算力需求之紧迫，已到愿意承担基础设施融资风险的地步；② 未来更多 AI 数据中心项目可能采用类似「anchor tenant + debt service guarantee」模式；③ 对传统数据中心 REIT（Equinix/Digital Realty）意味着竞争加剧——AI 公司可能更偏好专用而非通用 DC。</div>
+    <div class="chain"><strong>🔗 产业链：</strong>上游 [电力/冷却设备] → 中游 [TeraWulf 数据中心建设] → 下游 [Anthropic Claude 算力] — 当前受益环节：TeraWulf (WULF) + 电力设备供应商</div>
+    <div class="source">🔗 Source: <a href="https://www.tokenpost.com/news/business/79297">TokenPost</a> · <a href="https://investingnews.com/top-tech-news/">Investing News</a> · <a href="https://adalytica.com/news/anthropic-terawulf-kentucky-data-center-debt-674d9b02">Adalytica</a></div>
+    <span class="tag">📌 关联标的：WULF, ANTHROPIC(私有), EQIX, DLR, VRT — WULF 受益 / EQIX DLR 竞争加剧</span>
+  </div>
+</div>
+
+<!-- 🌍 国际局势 -->
+<div class="section section-world">
+  <div class="section-header"><h2>🌍 国际局势</h2></div>
+
+  <div class="news-item">
+    <h4>霍尔木兹海峡再有两艘商船被袭——伊朗战争进入 2027 无停火迹象，Rubio 承认「离结束还很远」</h4>
+    <p>周日（12/21）晚间，两艘商船在霍尔木兹海峡被不明弹丸击中起火，UKMTO 确认。这是自 2 月 28 日伊朗战争开始以来第 297-298 次 UKMTO 航行警告。美国国务卿 Rubio 同日表示「霍尔木兹航运已基本恢复，但新袭击仍在继续」，Forbes 年终文章标题为「2026 年伊朗战争改变了中东，但没有结束它」。伊朗方面声称有地区国家协助其攻击美军基地。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>伊朗战争自 2 月开打已近 10 个月，霍尔木兹海峡通行仍未正常化——这是全球 <strong>20%</strong> 石油运输的咽喉。袭击频率从 10 月高峰（一周 12 次）降至当前每天 1-2 次，但「无停火」本身已成为 2027 年地缘基准情景。对 lainy：Brent 维持 $84+ 的新常态 = 通胀粘性 + Fed 降息空间收窄 + 亚洲进口成本上升。这条线的增量正在减少，但「无停火」本身仍是 2027 年宏观背景的核心假设之一。</div>
+    <div class="source">🔗 Source: <a href="https://www.iranintl.com/en/202612212278">Iran International</a> · <a href="https://www.forbes.com/sites/guneyyildiz/2026/12/21/2026-was-the-year-the-iran-war-changed-the-middle-east-without-settling-it/">Forbes</a> · <a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/">ABC News</a></div>
+    <span class="tag">📌 关联标的：Brent 原油, XOM, CVX, 601857 中国石油, 600028 中国石化 — 油价地缘溢价持续</span>
+  </div>
+
+  <div class="news-item">
+    <h4>特朗普关税动态：加拿大 1/1 前面临 50% 汽车关税威胁；中国恢复对美镓出口</h4>
+    <p>特朗普继续对加拿大施压，威胁 1 月 1 日起对加拿大进口汽车征收 <strong>50%</strong> 关税。与此同时，中国恢复了对美镓出口——这是自 12 月初英伟达暂停对华芯片出货后的首个缓和信号。韩国方面面临军事和贸易双重压力。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>加拿大汽车关税 50% 如果落地，直接冲击底特律三大车厂（GM/Ford/Stellantis）的北美供应链——虽然 GM 周一涨了 <strong>7.44%</strong>（Goldman Sachs 利润预测），但关税风险是悬在头顶的。中国恢复镓出口 = 中美科技博弈有阶段性缓和迹象，但英伟达对华出货暂停仍未恢复。</div>
+    <div class="source">🔗 Source: 前日搜索汇总，非今日新事件 — 持续关注</div>
+    <span class="tag">📌 关联标的：GM, F, STLA, NVDA — GM 短多长不确定</span>
+  </div>
+</div>
+
+<!-- 📈 宏观 & 市场 -->
+<div class="section section-macro">
+  <div class="section-header"><h2>📈 宏观 & 市场（含 💰 财税/财富监管）</h2></div>
+
+  <div class="news-item">
+    <h4>S&P 500 四连涨至 7,349（+0.66%），10 年期美债收益率重回 5% 以上——AI 担忧未消但科技股继续反弹</h4>
+    <p>周一（12/21）美股收盘：S&P 500 <strong>+0.66%</strong> 至 <strong>7,349.16</strong>，Nasdaq <strong>+0.52%</strong> 至 <strong>25,017.28</strong>，Dow <strong>+0.45%</strong> 至 <strong>49,799.83</strong>，Russell 2000 +0.32% 至 2,695.66。VIX 降至 17.00（-2.24%）。10 年期美债收益率重回 5% 以上。Alphabet 涨 <strong>2.7%</strong> 领涨 megacaps，芯片股微跌。四日累计涨幅 6.6%。Goldman Sachs 预测汽车行业利润增长推动 GM 涨 <strong>7.44%</strong>。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>四连涨 + VIX 17 = 圣诞行情正在展开，但 10Y 回到 5% 以上意味着市场在「AI 拐点 vs Fed 鹰派」之间拉锯。Alphabet 领涨 = 市场开始消化 AI agent 变现预期（与 Citadel 看多逻辑一致）。lainy 关注：本周 PCE 数据将定方向——如果 PCE 超预期，Fed 1 月加息概率 84% 将进一步上升，四连涨可能中止。</div>
+    <div class="source">🔗 Source: <a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html">CNBC</a> · <a href="https://stockmarketwatch.com/digest/2026-12-21">StockMarketWatch</a> · <a href="https://swingfolio.com/daily/us/2026-12-21/afternoon">Swingfolio</a></div>
+    <span class="tag">📌 关联标的：SPY, QQQ, GOOGL, GM, VIX — 短期偏多但 PCE 是关键变量</span>
+  </div>
+
+  <div class="news-item">
+    <h4>人民币创近半年最差周表现；PBoC 公布 LPR 维持不变；IPO 终止数创年内新高</h4>
+    <p>人民币上周创近半年最差周表现，离岸 USD/CNH 一度触及 <strong>7.35</strong>。PBoC 周一公布 LPR 维持不变——1 年期 3.10%，5 年期 3.60%。A 股 IPO 终止数创年内新高，监管对上市质量的严审持续。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>人民币 7.35 = 接近 2025 年 9 月低点。LPR 不动 = 货币政策空间受汇率和资本流出约束。IPO 终止增加 = A 股供给端收缩，长期利好存量上市公司估值。对 lainy：港股恒指周一收 22,214（+0.95%）但夜期只报 22,243，ADR 跌 0.22%——短期港股仍受汇率和流动性压制。</div>
+    <div class="source">🔗 Source: <a href="https://cn.investing.com/news/stock-market-news/article-3723639">智通财经</a> · <a href="https://longbridge.com/en/news/309419333">Longbridge</a></div>
+    <span class="tag">📌 关联标的：USDCNH, HK 00700, A 股 600519 — 人民币弱 = 港股承压</span>
+  </div>
+
+  <div class="news-item">
+    <h4>💰 财税/财富监管：香港基金与家办税制再修订——退休基金、捐款基金纳入免税范围（持续关注线）</h4>
+    <p>12 月 16 日，21 财经报道香港基金与家办税制再次修订，退休基金、捐款基金纳入免税适用范围。这是继 7 月离岸信托 20% 个税公告后，香港家办/基金行业的又一税制调整。财政部 12 月 14 日联合公告（31 号）宣布自 2027/1/1 起将小汽车、摩托车、游艇、贵重首饰珠宝的消费税从生产环节移至零售环节征收——惠誉已发布分析报告评估其对地方财政的影响。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>这两条线 lainy 应持续跟踪：① 香港家办税制 = 直接影响高净值客户的资产配置架构；② 消费税 31 号公告 1/1 起执行 = 珠宝/游艇/豪车零售商面临税务合规重构。但 31 号公告已在上周报过，本周无新增执行细则或首批案例，不展开。</div>
+    <div class="source">🔗 Source: <a href="https://m.21jingji.com/article/20261216/herald/83aed29d2fb7954b303d81e533db7308.html">21财经</a> · <a href="https://www.fitchratings.com/research/zh-cn/international-public-finance/china-tax-reform-signals-shift-toward-consumption-led-local-finances-20-12-2026">Fitch Ratings</a></div>
+    <span class="tag">📌 关联标的：HK 家办概念, 珠宝零售 (HK 01929 周大福 / 01923 六福) — 税改增加合规成本</span>
+  </div>
+</div>
+
+<!-- 🪙 大宗商品 -->
+<div class="section section-commodity">
+  <div class="section-header"><h2>🪙 大宗商品</h2></div>
+
+  <div class="news-item">
+    <h4>黄金 $3,634.80 周线连跌——Fed 鹰派 + 美元走强双重压制；白银 $42 区域企稳</h4>
+    <p>黄金周一报 <strong>$3,634.80</strong>，周线已连续两周下跌约 <strong>2%</strong>。Fed 12 月加息至 4.00-4.25% 后市场对 2027 年再加息两次的预期升温，美元指数走强，实际利率上升压制贵金属。白银在 $42 附近企稳，黄金/白银比价约 86.6。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>黄金从 $3,800 高位回落至 $3,635 = 跌幅约 4.3%，但仍处历史高位区间。Fed 鹰派 + 美元走强 = 贵金属短期逆风，但伊朗战争 + 全球央行购金需求 = 结构性支撑仍在。对 lainy：黄金回调 ≠ 趋势反转，但短期可能继续在 $3,600-3,700 区间震荡。</div>
+    <div class="source">🔗 Source: <a href="https://stockmarketwatch.com/digest/2026-12-21">StockMarketWatch</a></div>
+    <span class="tag">📌 关联标的：COMEX 黄金, GLD, SLV, 600547 山东黄金, 600916 中国黄金 — 短期承压但结构支撑</span>
+  </div>
+
+  <div class="news-item">
+    <h4>Brent 原油 $84.60（+6.2%）/ WTI $79.35——OPEC+ 减产延长至 2027/3 + 霍尔木兹地缘溢价双支撑</h4>
+    <p>Brent 上周跳涨 <strong>6.2%</strong> 至 $84.60，WTI $79.35。OPEC+ 维也纳会议确认 220 万桶/日减产延长至 2027 年 3 月。叠加霍尔木兹油轮持续遇袭，地缘溢价未消。Reuters 12/21 报道：美国页岩并购未来 12-18 个月可能超 <strong>$1,000 亿</strong>——AI 数据中心电力需求和 LNG 出口推升天然气前景，驱动页岩生产商整合以争夺有限钻井库存。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>原油 $84+ 已成新常态——OPEC+ 减产延长 + 地缘风险 = 供给端紧；AI 数据中心电力需求 = 天然气/LNG 长期增量。页岩并购 $1,000 亿 = 美国能源行业整合加速，对中型页岩商（Diamondback/Endeavor/Pioneer 已被 Exxon 收购后的剩余标的）是潜在受益方。对 lainy：油价 $84+ → 中石油/中海油/中石化收入端受益，但中国作为净进口国，高油价对宏观不利。</div>
+    <div class="chain"><strong>🔗 产业链：</strong>上游 [页岩勘探 Diamondback/Endeavor] → 中游 [管道/储存] → 下游 [炼化 中石化/Valero] — 当前受益环节：上游 E&P + 中游管道</div>
+    <div class="source">🔗 Source: <a href="https://www.investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681">Reuters (Investing.com)</a> · <a href="https://boereport.com/2026/12/21/us-shale-deals-to-top-100-billion-in-12-18-months-as-ai-and-lng-spur-bets/">BOE Report</a></div>
+    <span class="tag">📌 关联标的：Brent, WTI, FANG, XOM, CVX, 601857 中国石油, 02883 中海油 — 上游受益</span>
+  </div>
+
+  <div class="news-item">
+    <h4>LME 铜微跌；铁矿石跌破 $90 至 12 月新低；锂碳酸锂周涨 +7.3%</h4>
+    <p>LME 铜报 $11,930/t 微跌。铁矿石跌破 $90/dmt 至 12 月新低——中国地产需求疲软压制。锂碳酸锂周涨 <strong>+7.3%</strong>，电池需求预期改善。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>铜稳在 $11,900 = AI 数据中心 + 新能源需求支撑；铁矿石跌 = 中国地产仍在探底。锂反弹 = 电池/电动车产业链可能有阶段性回暖。</div>
+    <div class="source">🔗 Source: 前日汇总数据</div>
+    <span class="tag">📌 关联标的：LME 铜, 600362 江西铜, 锂矿 002460 赣锋锂业 — 铜稳/锂弹/铁弱</span>
+  </div>
+</div>
+
+<!-- ⚡ 能源 -->
+<div class="section section-energy">
+  <div class="section-header"><h2>⚡ 能源</h2></div>
+
+  <div class="news-item">
+    <h4>美国页岩并购 12-18 个月或超 $1,000 亿——AI 数据中心电力 + LNG 出口双驱动</h4>
+    <p>Reuters 12/21 报道，美国页岩行业并购在未来 12-18 个月可能超过 <strong>$1,000 亿</strong>。核心驱动：① AI 数据中心对电力的爆发式需求；② 美国巩固全球最大 LNG 出口国地位（2026 出口 ~19.2 Bcf/d）。生产商在争夺有限的优质钻井库存，同时天然气需求长期看好。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>AI 数据中心 → 电力 → 天然气 → 页岩并购，这条链在 2026 年已成型，2027 年将加速。对 lainy：这意味着美国能源股（XOM/CVV/Diamondback）有并购溢价；中国 LNG 进口成本将受美国出口量影响。</div>
+    <div class="chain"><strong>🔗 产业链：</strong>上游 [页岩 E&P FANG/XOM] → 中游 [管道 ET/WMB] → 下游 [LNG 出口 CQP/cheniere] → 终端 [AI 数据中心电力] — 受益：中游管道 + LNG 出口</div>
+    <div class="source">🔗 Source: <a href="https://www.investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681">Reuters (Investing.com)</a></div>
+    <span class="tag">📌 关联标的：XOM, FANG, ET, WMB, CQP, LNG 钱尼尔能源 — 上游+中游受益</span>
+  </div>
+
+  <div class="news-item">
+    <h4>OPEC+ 减产 220 万桶/日延长至 2027/3——Brent $84+ 成为新常态</h4>
+    <p>OPEC+ 维也纳会议确认减产延长至 2027 年 3 月。Brent 跳涨 6.2% 至 $84.60 后企稳。EIA 预测 2027 年油价回落至 $85 均值——但霍尔木兹地缘风险加码。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>OPEC+ 延长减产 = 供给端刻意维持紧平衡。$84 Brent → 中国进口成本上升，但对中海油/中石油上游收入端是利好。</div>
+    <div class="source">🔗 Source: 前日汇总</div>
+    <span class="tag">📌 关联标的：Brent, 601857 中国石油, 02883 中海油, XOM, CVX — 上游受益</span>
+  </div>
+</div>
+
+<!-- 🏦 股市行情 -->
+<div class="section section-stock">
+  <div class="section-header"><h2>🏦 股市行情</h2></div>
+
+  <div class="subsection">
+    <h5>🇺🇸 美股（12/21 收盘）— 四连涨，S&P 7,349（+0.66%）</h5>
+    <p>S&P 500 <strong>+0.66%</strong> 至 <strong>7,349.16</strong>，Nasdaq <strong>+0.52%</strong> 至 <strong>25,017.28</strong>，Dow <strong>+0.45%</strong> 至 <strong>49,799.83</strong>，Russell 2000 +0.32% 至 2,695.66，VIX 17.00（-2.24%）。10Y 美债收益率重回 5%+。四日累计涨幅 6.6%。<br>• 涨幅 TOP：Alphabet <strong>+2.7%</strong>（AI agent 变现预期）、GM <strong>+7.44%</strong>（Goldman 利润预测）<br>• 芯片股微跌：NVIDIA/AMD 小幅回调<br>• 本周关注：PCE 数据将决定 Fed 1 月加息路径</p>
+    <div class="source">🔗 Source: <a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html">CNBC</a></div>
+  </div>
+
+  <div class="subsection">
+    <h5>🇭🇰 港股 & 🇨🇳 A 股（12/22 收盘）— 恒指 22,214（+0.95%），A 股微涨</h5>
+    <p><strong>港股：</strong>恒生指数收 <strong>22,214</strong>（+208 点/+0.95%），恒生科技指数涨。全日成交 HK$1,796 亿。AI 概念股强势——智谱 AI 涨 10.78%、MINIMAX 涨 13.71%、快手涨 12%（新模型发布驱动）。但夜期只报 22,243，ADR 跌 0.22%，短期缺乏方向。<br><strong>A 股：</strong>上证综指 +0.12%，深成指 +1.03%，创业板指 +1.15%/+1.65%（盘中）。LPR 维持不变。网络安全/量子技术板块领涨，芯片股偏弱。超 4,600 只个股上涨。<br>• A 股重点异动：网络安全板块涨停潮、生物科技反弹<br>• 港股重点异动：AI 大模型概念全面强势（智谱/MINIMAX/快手）</p>
+    <div class="source">🔗 Source: <a href="https://longbridge.com/en/news/309354132">Longbridge</a> · <a href="https://longbridge.com/en/news/309344776">Longbridge A 股</a> · <a href="https://www.thestandard.com.hk/finance/article/351956/Hong-Kong-shares-close-higher-Kuaishou-surges-12pc">The Standard</a></div>
+  </div>
+
+  <div class="subsection">
+    <h5>🇰🇷 韩股（12/22 收盘）— KOSPI +2.72% 至近 5,300，三星 +4.21%，现代汽车 +15.23%</h5>
+    <p>KOSPI 跳涨 <strong>2.72%</strong>，收于 12 月 10 日以来最高，逼近 <strong>5,300</strong>。KOSDAQ +1.61%。<br>• 三星电子 <strong>+4.21%</strong> 至 185,600 韩元（半导体出口强劲 + AI 担忧缓和）<br>• SK Hynix <strong>+1.80%</strong> 至 1,247,000 韩元<br>• 现代汽车 <strong>+15.23%</strong>（Goldman 利润预测 + 韩美贸易紧张缓和预期）<br>• 机构净买入约 $10 亿</p>
+    <div class="source">🔗 Source: <a href="https://www.ibtimes.com.au/south-korea-kospi-rises-semiconductor-exports-1881361">IBTimes</a> · <a href="https://www.digitaltoday.co.kr/en/view/142050/kospi-jumps-272-percent-on-chipmakers-strength-hyundai-motor-surges-15-percent">DigitalToday</a></div>
+  </div>
+</div>
+
+<!-- 🛍️ 消费 -->
+<div class="section section-consumer">
+  <div class="section-header"><h2>🛍️ 消费</h2></div>
+
+  <div class="news-item">
+    <h4>中国本土奢侈品牌攻占上海高端商场——Songmont/Icicle 替代欧洲大牌位置</h4>
+    <p>Reuters/Jing Daily 报道：中国本土品牌正在上海顶级商场（如恒隆、K11、IFC）获得核心铺位。Songmont（山系皮具）、Icicle（之禾，羊绒/丝麻）等品牌客单价 $300-400，正在填补欧洲大牌退出的空间。同时，欧洲奢侈品巨头 2026 年市值合计蒸发 <strong>$3,750 亿</strong>——LVMH/Kering/Hermès 均大幅回撤。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>这是 lainy 关注的消费结构变化：中国消费者从「为欧洲品牌买单」转向「为本土品质买单」，叠加消费税 31 号公告将珠宝/游艇/豪车税移至零售环节——本土品牌成本结构更灵活。欧洲奢侈品 2026 年 $3,750 亿市值蒸发 = 中国消费疲软 + 地缘脱钩 + 代际转变三重打击。</div>
+    <div class="source">🔗 Source: <a href="https://jingdaily.com/intels/2026-12/21">Jing Daily</a> · <a href="https://global1.news/top-european-luxury-giants-lose-375b-in-value-in-bruising-2026">Global1 News</a> · <a href="https://www.reuters.com/world/china/">Reuters</a></div>
+    <span class="tag">📌 关联标的：LVMH.PA, KER.PA, RMS.PA — 欧洲奢侈品受损；中国本土消费 600827 友谊股份 — 本土品牌受益</span>
+  </div>
+
+  <div class="news-item">
+    <h4>消费税 31 号公告 1/1 起：珠宝/游艇/豪车零售环节征税——Fitch 发布影响分析</h4>
+    <p>12/14 公告后，Fitch 发布报告评估：消费税从生产/进口环节移至零售环节，将增加零售商税务合规成本，但为地方政府提供新税源——这是「土地财政 → 消费财政」转型的一部分。Caixin 评论也指出：这是审慎的改革蓝图。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>对 lainy 的高净值客户而言：珠宝首饰零售税 = 购买成本上升；对家办/私银而言：这是 2027 年中国税改的第一枪，后续可能有更多品类加入。但上周已报过公告本身，今天只有 Fitch 分析报告作为增量——地方财政转型的影响值得关注。</div>
+    <div class="source">🔗 Source: <a href="https://www.fitchratings.com/research/zh-cn/international-public-finance/china-tax-reform-signals-shift-toward-consumption-led-local-finances-20-12-2026">Fitch Ratings</a> · <a href="https://www.caixinglobal.com/2026-12-21/opinion-china-has-a-prudent-blueprint-for-consumption-tax-reform-102517497.html">Caixin</a></div>
+    <span class="tag">📌 关联标的：HK 01929 周大福, 01923 六福集团, 0880 CTF 珠宝 — 零售环节合规成本上升</span>
+  </div>
+</div>
+
+<!-- ✨ 娱乐花边 -->
+<div class="section section-fun">
+  <div class="section-header"><h2>✨ 娱乐花边</h2></div>
+
+  <div class="news-item">
+    <h4>「Dunesday」创影史：Avengers: Doomsday $3.65 亿 + Dune: Part Three $7,800 万 = 北美影史最大周末 $4.622 亿</h4>
+    <p>周末实际票房出炉：Avengers: Doomsday 以 <strong>$3.65 亿</strong> 创下北美单片首映影史纪录（超越此前 Spider-Man: Brand New Day 夏季的 $3.28 亿），Dune: Part Three 以 <strong>$7,800 万</strong> 开画。两片合计推动 12/18-20 北美总票房达 <strong>$4.622 亿</strong>，打破影史周末总票房纪录。Florence Pugh 同时出演两片，成为「首映周末票房最高的演员」——社交媒体戏称为「Pughsday」。北美 2026 年总票房预计 48 小时内突破 <strong>$100 亿</strong> 里程碑。</p>
+    <div class="why"><strong>🦞 为什么值得看：</strong>上周末的预映数据已报过，但今天出来的是周末实际数据——$3.65 亿 vs 预估 $3.77-4.77 亿的下沿，略低于预期但仍是影史纪录。Dune 3 的 $7,800 万也低于此前 $1 亿+ 预期。对中国市场：Dune 3 因达赖喇嘛相关内容面临审查风险（Fortune 报道），可能影响在华上映。</div>
+    <div class="source">🔗 Source: <a href="https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/">Deadline</a> · <a href="https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office">The Guardian</a> · <a href="https://fortune.com/2026/12/21/dunesday-box-office-record-avengers-doomsday-dune-part-three/">Fortune (中国审查)</a></div>
+    <span class="tag">📌 关联标的：DIS (Marvel/Disney), WBD (Dune/Warner) — 票房利好已定价</span>
+  </div>
+
+  <div class="news-item">
+    <h4>Shah Rukh Khan 新片 King 预售票房逼近 ₹26 crore——印度影市持续火爆</h4>
+    <p>Shah Rukh Khan 新片 King 预售票房已达 ₹25.97 crore（约 $3,100 万），7 万张票已售。Avengers: Doomsday 在印度市场第 6 天预售也达 ₹7.37 crore。</p>
+    <div class="source">🔗 Source: <a href="https://english.bombaysamachar.com/entertainment/king-movie-tickets/">Bombay Samachar</a></div>
+  </div>
+</div>
+
+<!-- 🎨 科技花边 -->
+<div class="section section-tech">
+  <div class="section-header"><h2>🎨 科技/科学花边</h2></div>
+
+  <div class="news-item">
+    <h4>2026 北美票房 48 小时内突破 $100 亿——电影行业宣告「流媒体杀手」叙事终结</h4>
+    <p>北美 2026 年度票房预计在未来 48 小时内突破 <strong>$100 亿</strong>，这是自 2019 年以来首次。$462.2M 周末打破纪录功不可没。行业分析认为：流媒体对院线的冲击已被「大片+短窗口」模式消化，IMAX/Premium 格式票价上涨也是重要驱动。</p>
+    <div class="source">🔗 Source: <a href="https://tldrdailynews.com/briefing/2026-12-21">TLDR Daily News</a> · <a href="https://www.boxofficemojo.com/">Box Office Mojo</a></div>
+  </div>
+</div>
+
+<div style="text-align:center; margin: 40px 0 20px;">
+  <a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a>
+</div>
+
+<footer>
+  🦞 龙虾老师 · 每日不错过新闻 · 2026年12月22日<br>
+  本报告由 AI 自动生成，信息来源已在每条新闻末尾标注，不构成投资建议。
+</footer>
+
+</body>
+</html>
