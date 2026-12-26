@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-26</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74,70,64,0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; font-size: 13px; color: var(--text-dim); }
+  .card .why::before { content: "💡 "; font-style: normal; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 26 日</h1>
+    <div class="subtitle">周六 · 圣诞节次日 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>Cerebras 集体诉讼：</b>投资者指控 CS-3 晶圆级芯片实际寿命仅 1.5-2.5 年（IPO 时宣称 4+ 年），空闲功耗达标称功率 80%——AI 芯片新星信任危机。</li>
+      <li><b>中俄反制升级：</b>北京据报正权衡稀土出口禁令，回应特朗普即将签署的《出口管制现代化法案》；俄乌 48 小时圣诞停火已结束，未延长。</li>
+      <li><b>伊朗油轮战外溢：</b>12/24 阿曼湾 5+ 艘船只遇袭（3 人受伤、2 人失踪），船东开始拒绝 Fujairah 靠泊——圣诞假期航运安全恶化。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>出口管制 · Cerebras 诉讼</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">Cerebras 诉讼</span>
+        <h4>Cerebras 遭集体诉讼：CS-3 晶圆级芯片实际寿命仅 1.5-2.5 年，空闲功耗达标称 80%——IPO 信息披露涉嫌误导</h4>
+        <p>12/22 在美国加州北区联邦法院提起的证券集体诉讼（Rendeiro v. Cerebras Systems Inc.）指控：Cerebras 在 IPO 招股说明书中夸大 CS-3 晶圆级引擎（WSE）的可靠性和寿命。做空机构调研显示：<strong>实际寿命仅 1.5-2.5 年</strong>（vs IPO 宣称的 4+ 年）；系统空闲时功耗达标称功率的 <strong>80%</strong>（vs 英伟达 GPU 的 20%），原因是 Cerebras 需要「持续运行 dummy 操作」防止芯片开裂，而这些 dummy 操作反而加速了芯片老化。Cerebras 于 2026 年以 <strong>$185</strong> IPO 价格上市，目前股价已较发行价大幅下跌。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Cerebras 是 AI 芯片赛道最大的「非英伟达」玩家，主打用整片晶圆做单一超大芯片（Wafer-Scale Engine）绕开 HBM/先进封装瓶颈。如果诉讼指控属实，意味着其核心技术路线存在根本性可靠性缺陷——对投资者是「下一个 Theranos？」级别的风险。对 lainy 的产业链框架：① 晶圆级芯片路线被质疑 = 英伟达 GPU+HBM 方案的护城河更稳固；② Cerebras 上市后股价承压 = 资本市场对「非主流 AI 芯片」的耐心正在耗尽；③ 做空报告可能引发 SEC 调查，后续发酵空间大。</div>
+        <div class="ticker">📌 关联标的：CBRS（Cerebras，做空压力）/ NVDA（英伟达，竞争对手受挫=利好）/ SMH（半导体 ETF）— Cerebras 受损，英伟达路线验证增强</div>
+        <div class="source">来源：<a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus" target="_blank">Tom's Hardware</a> · <a href="https://superpowerdaily.com/posts/investor-sues-cerebras-over-chip-lifespan-claims-in-its-ipo-disclosures" target="_blank">Superpower Daily</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">稀土反制</span>
+        <h4>北京据报正权衡稀土出口禁令——回应特朗普即将签署的《出口管制现代化法案》</h4>
+        <p>Reuters 12/25 报道，中国商务部正考虑对稀土出口实施广泛限制甚至全面禁令，以回应美国众议院 <strong>331:0</strong> 全票通过、特朗普宣布将签署的《出口管制现代化法案》。该法案将<strong>延长 18 个月</strong>对华 AI 芯片出口禁令，并扩大对芯片制造设备的管制。中国驻美大使馆声明「再次呼吁美方停止将经贸科技问题政治化和武器化」，否则「中国将采取坚决反制措施」。《人民日报》社论称外部压力将「成为突破和创新的垫脚石」。此外，北京也被报道在考虑管制外国芯片制造设备——作为对美方的对等反制。</p>
+        <div class="why">🦞 <b>市场含义：</b>这是 12/23-25 芯片管制线的重大升级。之前几天的报道只是「中国表示反对」，今天的增量是「正在制定具体反制工具清单」。稀土是中国手里最硬的牌——全球 <strong>~85%</strong> 稀土加工产能在中国。如果禁令落地：① 美国 F-35、电动车电机、风电涡轮、芯片制造全链受冲击；② 涉事中国稀土股（北方稀土、盛和资源）短期暴涨；③ 美股国防/半导体股承压。对 lainy：这是「芯片战从单向制裁变成双向博弈」的拐点信号。</div>
+        <div class="ticker">📌 关联标的：600111 北方稀土 / 600392 盛和资源（受益）/ SMH（半导体 ETF，供应链风险）— 稀土板块受益，美半导体承压</div>
+        <div class="source">来源：<a href="https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095" target="_blank">Taipei Times / Reuters</a> · <a href="https://ceoeconomy.com/article/china-weighs-rare-earth-export-ban-as-trump-prepares-to-sign-ai-chip-e" target="_blank">CEO Economy</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html" target="_blank">Yahoo Finance</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [稀土/硅片 — 北方稀土/SUMCO] → 中游 [代工 — TSMC/三星/Intel] → 下游 [AI 芯片 — NVDA/AVGO/Cerebras] → 终端 [云厂 — MSFT/GOOG/Meta] — 当前受冲击环节：Cerebras（技术路线受质疑）+ 美对华出口（双向反制风险上升）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>俄乌停火结束 · 伊朗油轮战 · 古巴危机</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">俄乌停火结束</span>
+        <h4>俄乌 48 小时圣诞停火结束——未延长，双方互相指责违约</h4>
+        <p>俄罗斯与乌克兰的 <strong>48 小时</strong>圣诞停火于格林尼治时间 12/25 21:01 结束，双方未同意延长。Guardian 报道称停火期间未报告重大军事打击，但双方互相指控对方违反停火协议。NBC 新闻报道称乌克兰和欧洲多国领导人曾呼吁延长停火，但遭俄方拒绝。TASS 确认普京宣布的天主教圣诞停火已正式结束。此前（停火生效前），俄方空袭造成 <strong>16 人死亡</strong>。</p>
+        <div class="why">🦞 <b>市场含义：</b>停火结束符合预期——俄方只是做姿态，没有实质让步意图。但「停火期间没有大规模打击」是一个微弱的积极信号，说明双方仍有沟通渠道。对市场影响有限（战争已常态化），但欧洲天然气和乌克兰相关资产短期波动。</div>
+        <div class="ticker">📌 关联标的：TTF 天然气期货 / DAX（德国股市）— 短期小幅波动，长期影响有限</div>
+        <div class="source">来源：<a href="https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations" target="_blank">The Guardian</a> · <a href="https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385" target="_blank">NBC News</a> · <a href="https://tass.com/defense/2241419" target="_blank">TASS</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">伊朗油轮战</span>
+        <h4>伊朗油轮战升级：阿曼湾 12/24 至少 5 艘船只遇袭，船东开始拒绝 Fujairah 靠泊</h4>
+        <p>12/24 阿曼湾发生密集袭击事件，至少 <strong>5 艘</strong>船只被击中：① 油轮 Al Tarf 在 Sohar 以北 22 海里被击中，<strong>3 名海员受伤、2 人失踪</strong>；② 散货轮 Senegal Prosperity 在 Shinas 附近被击中；③ 两艘 VLCC（分别挂巴拿马旗和安提瓜旗帜）被击中；④ UAE 拥有的 Golden Eagle II 在 Basra 附近被击中。UKMTO 另报道一艘油轮在沙特海岸附近被抛射物击中起火。据 Orbital Risk 统计，自 12/4 以来已有 <strong>14 艘</strong>船只在阿曼湾锚地和 STS 过驳区域被袭击——超过此前 9 个月的总和。IMO 统计该地区累计 <strong>183 起</strong>确认事件、<strong>30 名</strong>海员死亡。船东现已开始拒绝租家指令前往 Fujairah 靠泊。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>这是 12/23-25 报道的持续升级中真正的新增量——之前报了 IRGC 水雷和 Al Shamal LNG 船被击中，今天的核心新增信息是：① 袭击范围从霍尔木兹扩展到阿曼湾的 STS 过驳锚地（之前几乎没被打过）；② 船东开始拒绝 Fujairah——意味着保险费率会飙升，中东原油出口的可用航运运力在收缩；③ IMO 累计 183 起事件 + 30 人死亡，这是一个系统性海运安全危机。对 lainy 的油价传导链：航运可用率下降 → 运费涨 → 到岸成本涨 → 即使 WTI 在跌，到岸价格可能不跌反涨。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / WTI 原油 / 600028 中国石化 / TNK（Teekay Tankers）/ FRO（Frontline）— 航运供给收缩利好 VLCC 运价</div>
+        <div class="source">来源：<a href="https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599" target="_blank">Gulf News</a> · <a href="https://no1sdailydigest.substack.com/p/daily-digest-2026-12-25" target="_blank">No1's Daily Digest</a> · <a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063" target="_blank">ABC News</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">古巴危机</span>
+        <h4>WSJ：特朗普正权衡对古巴军事行动——目标可能包括政权更迭，关塔那摩增兵</h4>
+        <p>WSJ 12/25 报道，特朗普政府正考虑对古巴的军事选项，包括针对古巴领导层及周围官员的精准打击以「迫使政权更迭」。报道引述消息人士称<strong>数百名</strong>海军陆战队员和特种作战部队「未来几天」将被派往关塔那摩湾。BBC 同日报道称特朗普 12/18 曾暗示「未来两年内古巴可能发生非常积极的事」。Telegraph 分析指出，军事行动可能在 2026 年底前实施。古巴共产党领导人警告「真正的地狱」即将到来。国务卿 Rubio 表示古巴政权终结将是「过程」而非「事件」。</p>
+        <div class="why">🦞 <b>市场含义：</b>这是继伊朗之后特朗普可能开辟的第二个地缘热点。古巴对全球油气供应链无直接影响，但：① 距佛罗里达仅 145km——美国本土安全/移民流是直接议题；② 墨西哥湾是美国主要油气产区之一，冲突若波及湾域可能影响美国能源安全；③ 风险偏好短期承压（VIX 可能脉冲）。目前仍处于「权衡选项」阶段，非确定行动。lainy 关注：如果实际行动开始，黄金和 VIX 会脉冲上升。</div>
+        <div class="ticker">📌 关联标的：GLD 黄金（避险）/ VIX（波动率上升）/ USO（美股能源 ETF，墨西哥湾暴露风险）— 酝酿阶段影响有限，行动开始则避险情绪飙升</div>
+        <div class="source">来源：<a href="https://www.telegraph.co.uk/world-news/2026/12/25/how-trump-could-topple-cuban-regime/" target="_blank">Telegraph</a> · <a href="https://www.washingtonpost.com/national-security/2026/12/25/trump-has-spent-two-years-weakening-cubas-government-now-what/" target="_blank">Washington Post</a> · <a href="https://www.bbc.com/news/articles/c6vggln8l99do" target="_blank">BBC</a> · <a href="https://www.zerohedge.com/geopolitical/cubas-communist-boss-warns-true-hell-trump-weighs-strike-options" target="_blank">ZeroHedge</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油/航运安全] → 中游 [航运 — VLCC/油轮] → 下游 [炼化/到岸能源供给] — 当前受损环节：中游航运（阿曼湾 STS 锚地袭击升级，船东拒绝 Fujairah）+ 地缘风险溢价（古巴危机酝酿中）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>圣诞清淡 · PCE 余波 · 节后展望</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">节后展望</span>
+        <h4>圣诞假期市场静默：美欧港股休市，PCE 余波待 1 月发酵——FedWatch 加息概率 85%</h4>
+        <p>12/25 圣诞节全球主要市场休市，12/26 多数市场继续休市或半日交易。<strong>上周关键数据回顾：</strong>① 11 月核心 PCE 同比 <strong>+3.4%</strong> 创三年新高（12/23 发布）；② 10 年期美债收益率 <strong>5.03%</strong>；③ FedWatch 显示 1 月 FOMC 加息概率飙至 <strong>85%</strong>。美股 12/24 半日收盘维持 Santa Rally：S&amp;P 500 <strong>+0.71%</strong> 至 <strong>7,430.93</strong>，Nasdaq <strong>+0.63%</strong> 至 <strong>25,187.15</strong>，道指 <strong>+0.86%</strong> 至 <strong>50,539.15</strong>。日本 12/25 正常交易，Nikkei <strong>-0.61%</strong> 至 <strong>60,245.04</strong>（东京通胀加速）。<strong>下周关注：</strong>全年最后一个交易周（12/29-31），低流动性环境下任何地缘突发事件可能放大波动。1 月 FOMC 为下一个关键节点。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>假期市场清淡 = 表面平静但暗流涌动。PCE +3.4% 的冲击在 12/24 被 Santa Rally 暂时掩盖，但 1 月 FOMC 会真正消化。当前利率市场定价：85% 概率 1 月加息 → 如果成真，将是本轮周期首次「通胀反弹」加息。lainy 关注：① 1 月 FOMC 前美股可能高位震荡（不太可能创新高）；② 港股受中美贸易摩擦 + 加息预期双杀，可能继续承压；③ 黄金在 $3,600-3,650 区间如果守住，说明避险需求仍有支撑。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，1 月 FOMC 前谨慎）/ 513130 港股通科技ETF（承压）/ GLD 黄金（$3,600 支撑测试）— 节后流动性薄，地缘事件易放大波动</div>
+        <div class="source">来源：<a href="https://www.dimsumdaily.hk/us-stocks-close-higher-in-shortened-christmas-eve-session-on-santa-claus-rally-hopes/" target="_blank">Dim Sum Daily</a> · <a href="https://ca.headtopics.com/news/asian-markets-slip-in-quiet-christmas-trading-as-us-stocks-91030755" target="_blank">HeadTopics / AP</a> · <a href="https://mlq.ai/news/shenzhen-falls-15-and-nikkei-06-as-china-and-japan-trade-on-christmas/" target="_blank">MLQ.ai</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：利率预期 [FedWatch 85% 加息] → 风险偏好 [VIX 14.82 低位但暗流] → 资产配置 [股/债/金/油再平衡] — 关键变量：1 月 FOMC 结果 + 地缘事件（古巴/伊朗/稀土）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>假期清淡报价</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">贵金属</span>
+        <h4>黄金 $3,636.52（+0.40%）/ 白银 $42.45（+1.00%）——假期低流动性，守 $3,600 关口</h4>
+        <p>12/25 最新报价：黄金 <strong>$3,636.52</strong>/oz（+0.40%），白银 <strong>$42.45</strong>/oz（+1.00%）。黄金在 $3,600-3,650 区间窄幅整理，PCE 高位被消化后美元走强压制上行空间，但地缘避险（伊朗油轮战 + 古巴危机酝酿）给底部支撑。白银跑赢黄金，金银比 <strong>~85.7</strong>。</p>
+        <div class="why">🦞 <b>市场含义：</b>黄金 $3,600 是多空分水岭——守住则 1 月 FOMC 前维持 $3,600-3,700 震荡；跌破则可能下探 $3,550。白银 $42 跑赢说明工业金属属性仍在（铜也企稳 $11,900 附近），不只是避险驱动。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / 518880 黄金ETF（A 股）/ GLD（美股）/ SLV（白银 ETF）— 黄金 $3,600 守住则维持震荡格局</div>
+        <div class="source">来源：<a href="https://www.chaincatcher.com/en/article/2315383" target="_blank">ChainCatcher</a> · <a href="https://www.kitco.com/charts/historical/gold" target="_blank">Kitco</a></div>
+      </div>
+      <div class="card">
+        <span class="tag macro">能源/工业金属</span>
+        <h4>WTI $80.93（-0.44%）/ Brent ~$90.65 / LME 铜 ~$11,900——特朗普缓和伊朗担忧打压油价，航运风险溢价上升</h4>
+        <p>12/24 WTI 原油 <strong>$80.93</strong>/Bbl（-0.44%），Brent 约 <strong>$90.65</strong>/Bbl。油价延续 12/24 以来的回落——特朗普暂停对伊朗的军事行动表态 + API 库存意外增加 = 短期供给担忧降温。但阿曼湾油轮袭击升级 + 船东拒绝 Fujairah = 航运供给端风险溢价在上升。LME 铜 ~<strong>$11,900</strong>/t 承压，受美国芯片管制压制科技金属需求预期。欧洲天然气创 8 月以来新低（周跌 11%），Qatar LNG 出口中断延至 2027。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>油价在两股力量间拉锯：地缘缓和（跌）vs 航运受限（涨）。目前市场定价的是「特朗普不想打伊朗」的乐观情景，但如果稀土禁令导致中国反制升级、或古巴危机真的爆发，风险溢价可能迅速回来。LME 铜 $11,900 在 $12,000 关口下方整理，芯片管制 = 科技金属需求预期下修，铜价短期承压。</div>
+        <div class="ticker">📌 关联标的：Brent / WTI / 601857 中国石油 / 600028 中国石化 / XOM 埃克森美孚 / LME 铜 / GLD — 油价短期偏弱但航运风险溢价上升，铜承压</div>
+        <div class="source">来源：<a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank">Trading Economics</a> · <a href="https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-25-12-2026" target="_blank">Report.az</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿业/油田 — 紫金/Freeport/沙特阿美] → 中游 [冶炼/LNG 贸易 — 嘉能可/Qatar Energy] → 下游 [制造/消费 — 电池/汽车/电子] — 当前格局：油价偏弱但航运溢价上升，铜受芯片管制间接承压</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>航运安全 · LNG 供给</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">LNG/天然气</span>
+        <h4>欧洲天然气创 8 月新低（周跌 11%）/ Qatar LNG 出口中断延至 2027——供需双看</h4>
+        <p>欧洲 TTF 天然气期货本周跌 <strong>11%</strong>，创 8 月以来新低——温和冬季天气 + 高库存 = 季节性需求弱于预期。但 Qatar LNG 出口中断延至 2027 年，推翻了全球 LNG「过剩年」预期。美国天然气 <strong>$3.581</strong>/MMBtu（+2.34%）。中东航运不安全（阿曼湾袭击升级）增加了 LNG 运输的保险成本，可能在 2027 年 Q1 传导至到岸价格。</p>
+        <div class="why">🦞 <b>市场含义：</b>短期欧洲天然气跌是天气因素（暖冬），但 Qatar 出口中断 + 中东航运风险 = 2027 年 Q1 LNG 供给可能收紧。对 lainy：天然气「过剩→紧缺」的叙事切换可能在 1 月发生，关注新奥股份/广汇能源等 LNG 进口商的套利窗口。</div>
+        <div class="ticker">📌 关联标的：TTF 天然气期货 / 600803 新奥股份 / LNG 钱尼尔能源（Cheniere）— 欧洲短期偏弱，2027 Q1 可能反转</div>
+        <div class="source">来源：<a href="https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-25-12-2026" target="_blank">Report.az</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [气田 — Qatar/美国页岩] → 中游 [LNG 液化/航运 — Qatar Energy/Cheniere] → 下游 [欧洲/亚洲进口 — 新奥/广汇] — 当前受损环节：中游航运（中东安全风险）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>圣诞假期 · 最后可用收盘</small></h2>
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/24 半日收盘）— Santa Rally 延续，S&amp;P 500 +0.71% 至 7,430.93</h4>
+      <p>12/24 半日交易收盘：道指 <strong>+0.86%</strong> 至 <strong>50,539.15</strong>，S&amp;P 500 <strong>+0.71%</strong> 至 <strong>7,430.93</strong>（11/13 以来最高），Nasdaq <strong>+0.63%</strong> 至 <strong>25,187.15</strong>。VIX <strong>14.82</strong>（持平）。连续两周上涨，Santa Rally 情绪延续。但 PCE +3.4% 的冲击尚未被充分消化——1 月 FOMC 是关键验证点。<b>12/25-26 休市。</b></p>
+    </div>
+    <div class="market-block">
+      <h4>🇭🇰 港股（12/24 收盘）— 恒指 +0.46% 至 22,697.41，中美休战利好延续</h4>
+      <p>12/24 恒指 <strong>+0.46%</strong> 至 <strong>22,697.41</strong>，受中美贸易休战延长 6 个月利好提振。但后续承压因素：① 芯片管制法案签署在即；② 中国稀土反制可能引发贸易摩擦再升级；③ 1 月 FOMC 加息预期。恒指 <strong>22,500-23,000</strong> 区间短期可能维持震荡。<b>12/25-26 休市。</b></p>
+    </div>
+    <div class="market-block">
+      <h4>🇨🇳 A 股（12/24 收盘）— 沪指 +0.14%，深成指 +0.39%，创业板 +0.48%，窄幅震荡</h4>
+      <p>12/24 沪指 <strong>+0.14%</strong>，深成指 <strong>+0.39%</strong>，创业板 <strong>+0.48%</strong>，窄幅震荡。稀土板块 12/25 受稀土反制预期提振，中国稀土类股拉升（北方稀土、盛和资源）。消费税 31 号公告 2027/1/1 起生效剩 5 天，珠宝/游艇/豪车零售环节征税。<b>12/25-26 休市。</b></p>
+    </div>
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/24 收盘）— KOSPI +0.44% 至 5,246.43，三星 +1.06% / SK Hynix -0.42%</h4>
+      <p>12/24 KOSPI <strong>+0.44%</strong> 至 <strong>5,246.43</strong>，三星 +1.06%，SK Hynix -0.42%。前日 SK Hynix 宣布 $100 亿 AI/半导体基金带来情绪提振。但芯片管制法案对中国出口的影响可能间接冲击韩国半导体产业链（三星、SK Hynix 在华产能）。<b>12/25-26 休市。</b></p>
+    </div>
+    <div class="market-block">
+      <h4>🇯🇵 日本（12/25 收盘）— Nikkei -0.61% 至 60,245.04，东京通胀加速</h4>
+      <p>12/25 Nikkei <strong>-0.61%</strong> 至 <strong>60,245.04</strong>（多数亚洲市场休市，日本照常交易）。东京通胀加速 = 日央行加息预期升温 = 日股承压。<b>12/26 休市。</b></p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>圣诞票房</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">圣诞票房</span>
+        <h4>圣诞前夜票房：Avengers: Doomsday $24.2M 领跑（累计 $5.19 亿），Jumanji: Open World $5.6M 预览</h4>
+        <p>12/24 北美票房数据：<strong>Avengers: Doomsday</strong> 单日 $24.2M（4,020 块银幕），累计达 <strong>$5.19 亿</strong>，匹配历史级节奏（与《Avengers: Endgame》同期对比仅低 ~8%）。新片 <strong>Jumanji: Open World</strong>（Jumanji 3）首日预览 $5.6M。另一部新片 <strong>Werwulf</strong> 和 <strong>Mr. Irrelevant</strong> 同日上映。2026 年北美票房此前已突破 <strong>$100 亿</strong>（2019 年以来首次）。</p>
+        <div class="why">🦞 <b>花边点评：</b>Avengers: Doomsday 基本锁定 2026 年度冠军。$5.19 亿北美 + 全球票房更高——漫威 Phase 6 的票房号召力回来了。Jumanji 3 $5.6M 预览属于中规中矩，圣诞-元旦档期会有长尾。lainy 圣诞假期如果看电影，Doomsday 是安全牌。</div>
+        <div class="ticker">📌 关联标的：DIS（迪士尼，漫威母公司）/ SONY（Jumanji 发行方）— DIS 受益于 Doomsday 强势表现</div>
+        <div class="source">来源：<a href="https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/" target="_blank">Variety</a> · <a href="https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/" target="_blank">Hollywood Reporter</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 科技花边 <small>2026 年终盘点</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">2026 回顾</span>
+        <h4>2026 年终全球回顾：伊朗战争 · 芯片战 · 俄乌持久化——特朗普权力衰退下的世界格局</h4>
+        <p>SMH/The Age 12/26 发布 2026 年度世界回顾，列出今年塑造全球格局的头条事件：① 伊朗战争（美国直接军事介入）；② 英伟达出口管制丑闻（芯片战升级）；③ 俄乌战争持久化（圣诞停火未能延长）；④ 特朗普-内塔尼亚胡轴心重塑中东格局；⑤ 欧洲极右翼势力崛起；⑥ 中国在地缘秩序中的地位上升。综述指出，特朗普的权力在 2026 年呈现衰退态势，而中国正借势提升全球影响力。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>年终回顾值得一看——2026 年的主线是「美国收缩（但乱打）+ 中国借势上升 + 欧洲内乱」。对 lainy 的投资框架：地缘碎片化 = 黄金和防御性资产的长期支撑；AI 军备竞赛不会因管制而减速，只会让两条平行供应链加速形成。</div>
+        <div class="source">来源：<a href="https://www.smh.com.au/world/north-america/wars-trump-s-declining-power-and-europe-s-discontent-the-world-in-2026-20261226-p61khh.html" target="_blank">SMH</a> · <a href="https://www.theage.com.au/world/north-america/wars-trump-s-declining-power-and-europe-s-discontent-the-world-in-2026-20261226-p61khh.html" target="_blank">The Age</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
