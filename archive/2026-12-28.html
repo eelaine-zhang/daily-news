@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-28</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C; --tech: #B8B0D5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  section { margin-bottom: 40px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px dashed var(--border); }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; transition: background 0.15s, transform 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 16px; line-height: 1.4; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14px; }
+  .card .why { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); color: var(--text-dim); font-size: 13px; font-style: italic; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); font-style: normal; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .tag.tech { background: #B8B0D518; color: var(--tech); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { border-left: 4px solid var(--accent); padding-left: 12px; border-bottom: none !important; padding-bottom: 4px !important; margin-bottom: 20px !important; }
+  .card { padding: 22px 24px; }
+  .card h4 { font-size: 17px; line-height: 1.5; }
+  .card p { font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; }
+  .card .why::before { content: "💡 "; font-style: normal; }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .tldr { box-shadow: 0 2px 8px rgba(74, 70, 64, 0.04); border-left: 4px solid var(--macro); }
+  .tldr h3 { color: var(--macro); }
+  .tldr li b { color: var(--accent); }
+  .market-block { padding: 18px 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 28 日</h1>
+    <div class="subtitle">周一 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>特朗普拒签 AI 芯片出口管制法案：</b>《出口管制现代化法案》获参众两院全票通过后，特朗普在 Truth Social 表示不会签署但将允许其自动生效成律，他称该法案「对中国关系造成严重损害」，同时指责中国终止采购美国农产品承诺。</li>
+      <li><b>霍尔木兹海峡危机升级：</b>JMIC 报告自 12 月 1 日以来已有 16 艘船只遭袭、累计 251 起海事事件；一艘油轮在阿曼 Khasab 附近被不明弹体击中，IMO 统计已有 32 名船员丧生，阿曼沿海出现油污扩散。</li>
+      <li><b>FOMC 会议纪要将公布：</b>美联储 12/8-9 会议纪要将于周三（12/30）发布，市场已定价 1 月再加息 25bp 概率较高；当前利率区间 4.00%–4.25%，10 年期国债收益率维持 5% 以上。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>你最近在学的那条线</small></h2>
+    <div class="cards">
+      <div class="card">
+        <h4>特朗普拒签《出口管制现代化法案》，但允许其自动生效</h4>
+        <p>12 月 27 日（美东），特朗普在 Truth Social 发长文表示不会签署国会两院全票通过的《出口管制现代化法案 2026》（Export Controls Modernization Act of 2026），但将允许其在无签名情况下自动成为法律。众议院 12/21 以 331-0 通过、参议院此前全票通过。特朗普同时指责该法案导致中国终止了购买美国农产品的承诺。</p>
+        <div class="why">这是 2026 年最重要的 AI 芯片监管立法——强化对先进 AI 芯片出口中国的限制。特朗普「拒签但放行」的姿态意味着法案如期生效、但白宫预留了行政裁量空间（后续可能发布执行指引缩小适用范围）。市场影响：NVDA/AMD/SMH 短期承压，中国 AI 厂商可能加速囤货或转向国产替代。
+        <br>📌 关联标的：NVDA / AMD / SMH（半导体 ETF） — 短期承压
+        <br>🔗 产业链：上游 EDA（SNPS/CDNS） → 中游 代工（TSM） → 下游 AI 加速器（NVDA/AMD） — 当前受压环节：下游对华出口</div>
+        <div class="source">🔗 Source: <a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC</a> · <a href="https://www.bbc.com/news/articles/cr4ggw79p2qvo">BBC</a> · <a href="https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d">AP News</a></div>
+      </div>
+      <div class="card">
+        <h4>黄仁勋宣布英伟达将成为「前沿 AI 模型公司」，同时推出芯片租赁模式</h4>
+        <p>英伟达 CEO 黄仁勋在 No Priors 播客（12/22 发布）的首次正式媒体采访中表示，英伟达将转型为「前沿 AI 模型公司」（frontier AI model company），与 OpenAI、Anthropic、Google 同场竞争。同时宣布将保留 AI 硬件所有权并以租赁方式提供给客户，而非直接出售——这意味着英伟达将长期监控芯片使用并获取经常性收入。Frontier Model Forum 同日宣布英伟达与 SpaceXSI 已加入。</p>
+        <div class="why">英伟达的战略定位从「卖芯片」扩展到「卖算力+卖模型」，直接与最大客户（OpenAI、Google 等）竞争。芯片租赁模式解决出口管制下的「终端用途审计」难题——对有合规争议的地区可能以租赁而非出售方式提供。这是英伟达 2026 年最重要的战略转向。
+        <br>📌 关联标的：NVDA — 长期利好（经常性收入+出口管制对冲）
+        <br>🔗 产业链：上游 设备（ASML/AMAT） → 中游 代工（TSM） → 下游 AI 模型（NVDA/Nemotron） — 当前转型环节：下游模型+硬件即服务</div>
+        <div class="source">🔗 Source: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers">Tom's Hardware</a> · <a href="https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html">Yahoo Finance</a> · <a href="https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html">TechSpot</a></div>
+      </div>
+      <div class="card">
+        <h4>TSMC 计划 2027 Q1 先进制程涨价 5-10%，产能利用率 97%</h4>
+        <p>据 Chip Dispatch 报道，台积电计划从 2027 年 Q1 起对先进制程代工服务提价 5-10%，2nm 和 3nm 产能利用率预估达 97%。IDC 预测：受 NVIDIA Rubin 和 Google TPU 需求拉动，TSMC 3nm 产能将满载至 2028 年，2nm 将在新竹和高雄扩产。VLSI Research 预估 2027 年代工市场 $303B，TSMC 3nm 市占 77%。</p>
+        <div class="why">AI 需求（而非手机需求）决定先进晶圆价格——这对台积电是定价权利好，但对下游 fabless（NVDA/AMD/苹果）是成本压力。2nm 扩产意味着 2027-2028 年 AI 芯片供给端不再是瓶颈，竞争焦点转向模型和生态。
+        <br>📌 关联标的：TSM（台积电 ADR）— 毛利率受益；NVDA / AMD / AVGO — 成本端承压
+        <br>🔗 产业链：上游 设备（ASML） → 中游 代工（TSM 涨价） → 下游 AI 芯片（NVDA/AMD） — 当前受益环节：中游代工</div>
+        <div class="source">🔗 Source: <a href="https://chipdispatch.com/articles/chipmakers-face-510-tsmc-price-hikes-on-advanced-nodes">Chip Dispatch</a> · <a href="https://www.vlsi.kr/en/foundry-market-303b-2027-tsmc-share-en/">VLSI Research</a> · <a href="https://www.emsnow.com/idc-releases-2027-global-semiconductor-industry-predictions/">IDC/EMSNow</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>霍尔木兹海峡危机持续升级：251 起海事事件、32 名船员丧生</h4>
+        <p>JMIC（联合海事信息中心）12 月 28 日警告：自 12 月 1 日以来已有 16 艘船只在霍尔木兹海峡遭袭击，累计 251 起海事事件。最新一起：一艘油轮在阿曼 Khasab 东北 18 海里处被不明弹体击中。IMO 统计已有 32 名船员丧生，Al Tarf 号被损导致 2 死 3 伤。阿曼沿海出现油污扩散，阿曼已执行 90 余次救援、疏散超 1000 名船员。印度和巴基斯坦已派遣驱逐舰在阿曼湾为油轮护航。</p>
+        <div class="why">霍尔木兹海峡是全球约 20% 石油的运输通道。251 起事件意味着保险费飙升 → 运费上涨 → 到岸油价上行。这是 Brent 维持 $90+ 的核心地缘溢价因素。
+        <br>📌 关联标的：Brent 原油 / WTI — 地缘溢价上行；XOM / CVX / 600028 — 油价受益
+        <br>🔗 产业链：上游 油运保险 → 中油 海运 → 下游 炼化 — 当前受损环节：海运+保险端</div>
+        <div class="source">🔗 Source: <a href="https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724">Gulf News</a> · <a href="https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/">gCaptain</a> · <a href="https://www.arabnews.com/world/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985">Arab News</a></div>
+      </div>
+      <div class="card">
+        <h4>俄乌圣诞停火结束后双方恢复打击，泽连斯基警告年前或遭大规模袭击</h4>
+        <p>为期 48 小时的俄乌圣诞停火在 12 月 25 日结束后，俄军「几乎立即」向基辅发射导弹和无人机，造成部分地区断水、3000 栋公寓楼断暖。乌方称俄军在停火期间违反 7383 次。乌克兰首次使用国产导弹打击俄境内目标。泽连斯基 12/27 警告俄方可能在新年前发动「大规模」袭击。停火期间双方各执一词，实际交火从未完全停止。</p>
+        <div class="why">俄乌冲突进入第 5 个冬天，停火协议名存实亡。乌克兰首次使用国产导弹打击俄境内标志着战争形态升级——从防御性向进攻性转变。对市场影响：欧洲天然气价格承压上行风险、粮食安全担忧持续。
+        <br>📌 关联标的：欧洲天然气 TTF — 供给风险溢价；USO（乌克兰相关 ETF） — 波动加大
+        <br>🔗 产业链：天然气供给 → 欧洲工业用气 → 化工/化肥 — 风险环节：上游供给中断</div>
+        <div class="source">🔗 Source: <a href="https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks">The Guardian</a> · <a href="https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/">CBS News</a> · <a href="https://www.business-standard.com/amp/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html">Business Standard</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>含 💰 财税/财富监管</small></h2>
+    <div class="cards">
+      <div class="card">
+        <h4>FOMC 12 月会议纪要周三发布，1 月加息预期升温</h4>
+        <p>美联储 FOMC 12 月 8-9 日会议纪要将于 12 月 30 日（周三）美东 14:00 发布。该次会议以 12-0 全票通过加息 25bp 至 4.00%–4.25% 区间。市场已部分定价 1 月再加息 25bp 的概率。10 年期国债收益率维持 5% 以上。本周为 2026 年最后一周完整交易日，流动性薄、波动可能放大。</p>
+        <div class="why">会议纪要是窥探美联储内部对通胀走势和未来路径分歧的最佳窗口。当前利率已回到 2024 年中水平，市场关心的是：1）委员会对 2027 年终值的指引；2）住房数据和薪资增长的权重变化。年末薄流动性 + 高利率 = 风险资产承压。
+        <br>📌 关联标的：TLT（长期国债 ETF）/ SPY / QQQ — 利率敏感
+        <br>🔗 产业链：美债收益率 → 美元汇率 → 新兴市场资金流 — 当前关注环节：美元回流</div>
+        <div class="source">🔗 Source: <a href="https://theinference.org/article/fed-minutes-land-wednesday-december-30-and-they-decide-whether-the-january-hike-is-a-done-deal">The Inference</a> · <a href="https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html">LiveMint</a> · <a href="https://traderfactor.com/outlook-this-week-fomc-minutes-year-end-trading/">TraderFactor</a></div>
+      </div>
+      <div class="card">
+        <h4>💰 张欣离岸信托追税案持续发酵：传张欣抗辩书流出</h4>
+        <p>12 月 23 日北京税务部门向潘石屹妻子张欣等 5 人公告送达《税务事项通知书》，要求就离岸信托历史收益申报个税。张欣被指通过离岸信托取得 SOHO 中国分红约 134 亿元，需补税约 26.8 亿元。税务部门多次致电张欣未接、潘石屹称无法提供其有效地址、SOHO 高管均称不知情，最终通过官网公告送达。12 月 28 日，海外媒体流出一份据称为张欣起草的六项抗辩书，核心争议点包括：税法创设权（21 号公告是在解释旧法还是创设新义务）、美国已纳税抵扣、管辖权问题等。</p>
+        <div class="why">这是离岸信托 20% 个税（第 21 号公告）落地以来最高-profile 的个案，也是「高净值财富监管」的标志性事件。抗辩书的核心法律争议——财政部/税务总局的公告是否在创设新的纳税义务而非解释旧法——可能影响未来追税的范围和力度。对高净值/家族办公室领域：CRS + 国内追税双轨制下的合规压力进一步上升。
+        <br>📌 关联标的：无直接上市标的 — 但影响港股架构 / 私银行 / 家族信托行业
+        <br>🔗 产业链：CRS 信息交换 → 税务稽查 → 个税追缴 → 信托架构重构 — 当前环节：个案执法+法律抗辩阶段</div>
+        <div class="source">🔗 Source: <a href="https://www.toutiao.com/article/7722673303361454611/">今日头条</a> · <a href="https://www.36kr.com/p/4127128021279240">36氪</a> · <a href="https://www.aboluowang.com/2026/1228/2475668.html">阿波罗新闻</a></div>
+      </div>
+      <div class="card">
+        <h4>💰 财政部等三部委：2027 年起取消插混/增程/节能车船税优惠</h4>
+        <p>财政部、税务总局、工业和信息化部发布公告：自 2027 年 1 月 1 日起，取消节能汽车减半征收车船税政策；取消纯电动商用车、插电式（含增程式）混合动力汽车、燃料电池商用车免征车船税政策。改为按发动机排量分档计税。纯电私家车继续免征，普通燃油车维持原状。新老车辆一视同仁，无「老车老办法」过渡。</p>
+        <div class="why">这是新能源补贴退坡的又一刀——插混和增程从免税名单退出，按排量全额征车船税。影响面：1）插混/增程车主用车成本上升；2）对纯电私家车无影响（继续免税）；3）商用新能源车成本上升，物流/网约车运营费用增加。对车企：比亚迪 DM-i、理想增程式短期内可能有抢购潮（12 月最后一周），但 Q1 后需求可能受抑。
+        <br>📌 关联标的：002594 比亚迪 / 02015 理想汽车 — 短期抢购 / Q1 后承压
+        <br>🔗 产业链：财政部新规 → 整车成本 → 消费终端 — 当前受压环节：插混/增程整车</div>
+        <div class="source">🔗 Source: <a href="https://www.sina.cn/weibo/detail/5380670075701087.html">新浪财经</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34798193">澎湃新闻</a> · <a href="https://m.36kr.com/p/418154459248514">36氪</a></div>
+      </div>
+      <div class="card">
+        <h4>💰 个税 APP 更名为「个人税费」，税务总局 12/27 回应</h4>
+        <p>国家税务总局 12 月 27 日就「个人所得税」APP 更名为「个人税费」做出回应：统一推广应用 12366 税费标识，APP 功能从单一个税扩展到多项税费的一站式办税。2027 年 1 月 1 日起专项附加扣除信息确认截止、年度经营所得申报同步开始。</p>
+        <div class="why">APP 更名看似技术调整，但反映了税务系统从「个税单一管理」向「综合税费管理」的平台化转型——与 CRS 全球税务追缴、离岸信托追税等形成体系化合力。对高净值人群：未来所有涉税信息可能在同一平台归集。
+        <br>📌 关联标的：无直接 — 但反映税务征管数字化趋势</div>
+        <div class="source">🔗 Source: <a href="https://www.163.com/dy/article/LF6H15S5051481US.html">网易/国家税务总局</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>黄金年末收于 $3,630 附近，2026 全年跌幅约 15%</h4>
+        <p>黄金 12/24 收于 $3,636/盎司（-0.6%）。2026 全年金价从年初高点回落约 15%，FT 调查显示华尔街对 2027 年末金价中位预测为 $4,500。白银收于 $42.74/盎司。Citi 预计 2027 年 1 月指数基金可能有数十亿美元级买入。Aries 预测市场数据显示 Gold Closes Dec 28 在 $3,725 有 96% 概率。</p>
+        <div class="why">2026 年是黄金「回调年」——从 2025 年高点 $4,200+ 回落至 $3,600 区间。但华尔街对 2027 年仍偏多（中位 $4,500），逻辑：央行购金持续 + 美联储降息周期预期 + 地缘溢价。当前 $3,600 是多空拉锯区。
+        <br>📌 关联标的：GLD（黄金 ETF）/ SLV（白银 ETF）/ 600547 山东黄金 / 600988 中金黄金 — 2027 年偏多
+        <br>🔗 产业链：央行购金 → 矿企产出 → ETF 资金流 — 当前环节：年末仓位调整</div>
+        <div class="source">🔗 Source: <a href="https://aktiencheck.de/en/artikel/goldpreis-silberpreis-oelpreis-prognose-naechste-woche">AktienCheck</a> · <a href="https://www.fxbrokertrust.com/insights/gold-falls-15-in-2026-2027-median-forecast-4500">FXBrokerTrust/FT</a> · <a href="https://www.aries.com/markets/metlg/gold-price/metlg-123126">Aries</a></div>
+      </div>
+      <div class="card">
+        <h4>Brent 原油维持 $90+，霍尔木兹溢价+OPEC+减产支撑</h4>
+        <p>Brent 原油 12/24 收于 $90.80/桶（+0.87%），WTI 约 $80.63。霍尔木兹海峡 251 起海事事件持续推高地缘溢价。OPEC+ 维持减产纪律，供给端偏紧。Citi 预计 2027 年 1 月指数基金可能买入大宗商品。台湾炼油商连续 15 周维持燃油价格不变。</p>
+        <div class="why">油价在 $90+ 维持意味着：1）全球通胀回落进程受阻——能源分项对 CPI 仍有正贡献；2）美联储降息节奏可能更慢；3）油运保险费飙升 → 运费上行。这是「滞胀」风险的传导链。
+        <br>📌 关联标的：Brent / WTI — 多头；XOM 埃克森美孚 / CVX 雪佛龙 / 600028 中国石化 / 601857 中国石油 — 油价受益
+        <br>🔗 产业链：OPEC+ 减产 → 地缘溢价 → 炼化毛利 — 当前受益环节：上游+运输</div>
+        <div class="source">🔗 Source: <a href="https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/">GlobalOilShock</a> · <a href="https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870185">Taipei Times</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>霍尔木兹油污扩散至阿曼沿海，海上保险费飙升</h4>
+        <p>霍尔木兹海峡持续袭击导致阿曼沿海出现油污扩散，IMO 已统计 32 名船员丧生。海上战争保险费率已从此前的 0.05% 跃升至 0.5%+，10 倍增长。部分保险公司已暂停霍尔木兹航线承保。印度和巴基斯坦派遣军舰护航油轮。</p>
+        <div class="why">保险费率 10 倍跳升意味着：即使油价本身不大涨，到岸成本也会因保险+运费大幅上升。欧洲和亚洲 LNG 运输约 30% 经过霍尔木兹，保险成本飙升将传导到天然气和电力价格。
+        <br>📌 关联标的：LNG 钱尼尔能源 / 600028 中国石化 / XOM — 运输成本上行
+        <br>🔗 产业链：海上保险 → 运费 → 到岸能源成本 — 当前受损环节：下游用能企业</div>
+        <div class="source">🔗 Source: <a href="https://unbiasedheadlines.com/article/imo-counts-32-seafarers-killed-in-hormuz-attacks-as-oil-spills-are-tracked-along">IMO/UnbiasedHeadlines</a> · <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">Wikipedia</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情</h2>
+    <div class="market-block">
+      <h4>🇨🇳 A 股（12/25 周收）</h4>
+      <p>上证指数收于 <strong>3,557.74</strong>（-1.71%）；本周无重大结构性变化。年末流动性偏紧，市场关注 2027 年政策预期。重庆钢铁 A 股跌破 1 元面值（0.97 元），重新启动 20 日连续低于面值退市倒计时，董事长提议加大回购。
+      <br>📌 关联标的：000625 重庆钢铁 — 退市风险
+      <br>资金面：北向资金本周小幅净流入，南向资金继续买入港股。</p>
+    </div>
+    <div class="market-block">
+      <h4>🇭🇰 港股（12/25 周收）</h4>
+      <p>恒生指数收于 <strong>22,697.41</strong>（+3.14%），显著跑赢 A 股。H 股相对 A 股折价收窄，但北向资金仍有小幅流入。市场预期 2027 年 H 股可能受南向资金和估值修复双重驱动。重庆钢铁退市倒计时也反映 A+H 股差异。
+      <br>📌 关联标的：00700 腾讯 / 01810 小米 — 关注南向资金流入方向</p>
+    </div>
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/26 周五收）</h4>
+      <p>S&amp;P 500 报 <strong>740.23</strong>（+0.8%），SPY 上行趋势 intact。本周为 2026 年最后一周完整交易日（12/28-12/31），FOMC 会议纪要 12/30 发布、Tesla Q4 交付数据可能创纪录（需 >483,900 辆才能打破 2023 年全年纪录，Goldman 预估 Q4 约 479,600 辆）。
+      <br>📌 关联标的：TSLA — Q4 交付/全年纪录；SPY/QQQ — 年末再平衡
+      <br>关注：年末薄流动性 + FOMC 纪要 = 波动放大窗口</p>
+    </div>
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/28 周一开盘）</h4>
+      <p>KOSPI 开盘报 <strong>5,246</strong> 区域，机构买入推升。三星电子 <strong>183,700 韩元</strong>（+2,900 / +1.6%）。本周为 2026 年最后三个交易日（12/28-12/30），除息日 + FOMC 纪要将决定方向。2026 全年外资净卖出 232 万亿韩元，主要减持三星电子和 SK 海力士（电子电气板块外资减持 9.9 万亿韩元）。KOSPI 年内从高点回落后 11 月 23 日盘中低 4,586.80，12 月回升至 5,000+。排除三星和 SK 海力士的 KOSPI 全年涨 9.7%。Hyundai Motor Securities 将 2027 年 KOSPI 目标从 7,500 下调。
+      <br>📌 关联标的：005930.KS 三星电子 / 000660.KS SK 海力士 — 外资流出+除息日关注
+      <br>三星和 SK 海力士启动大规模库存股回购，2027 年回购规模可能成 KOSPI 需求增量</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>Tesla Q4 交付冲刺：能否打破 2023 年全年纪录？</h4>
+        <p>Tesla 需要在 Q4 交付超过 483,900 辆才能打破 2023 年全年 1,808,600 辆的纪录。Goldman Sachs 预估 Q4 约 479,600 辆——略低于纪录。Model Y 被马斯克称为「全球最畅销车型」，欧洲销量 Q4 强劲。Cybercab 私人销售已启动。Tesla 前 9 个月营收 $78.7B，市场共识全年 $107B 需要 Q4 约 $28B。</p>
+        <div class="why">Tesla 交付数据通常在 1 月 2-3 日发布。如果 Q4 超预期 → TSLA 1 月可能有一波 rally；低于纪录 → 市场可能聚焦 2027 年 Cybercab 和 Robotaxi 叙事。
+        <br>📌 关联标的：TSLA — Q4 交付数据 1/2-1/3 发布
+        <br>🔗 产业链：锂电材料 → 整车交付 → 终端零售 — 当前关注环节：交付数据</div>
+        <div class="source">🔗 Source: <a href="https://www.hkmoneyclub.com/en/2026/12/27/the-week-ahead-fed-december-minutes-due-tesla-deliveries-poised-for-record-as-us-stocks-wrap-up-year/">HK MoneyClub</a> · <a href="https://fourweekmba.com/tesla-record-year-2026-deliveries-cars-short/">FourWeekMBA</a> · <a href="https://www.tikr.com/blog/musk-model-y-is-the-best-selling-car-in-the-world-europe-now-agrees-and-q4-deliveries-should-show-it">TIKR</a></div>
+      </div>
+      <div class="card">
+        <h4>2027 年起插混/增程车船税取消免征，新能源消费政策分化</h4>
+        <p>财政部等三部委确认 2027/1/1 起取消插混和增程式乘用车车船税免征、节能汽车减半优惠。纯电私家车继续免征。这意味着「绿牌」内部出现政策分化：纯电 = 继续优惠，插混/增程 = 回归燃油车待遇。存量车和新车一视同仁。</p>
+        <div class="why">消费层面：12 月最后一周可能出现插混/增程车型的「抢购潮」（赶在 1/1 前上牌免车船税）。Q1 2027 后插混/增程可能面临需求放缓——对理想、比亚迪 DM-i 系列的 2027Q1 销量有压制。纯电不受影响，可能加速消费者从插混向纯电切换。
+        <br>📌 关联标的：002594 比亚迪 / 02015 理想汽车 — Q1 承压；NIO / XPEV — 纯电不受影响
+        <br>🔗 产业链：政策 → 整车定价 → 消费选择 — 当前环节：政策切换窗口期</div>
+        <div class="source">🔗 Source: <a href="https://www.sina.cn/weibo/detail/5380606621646905.html">新浪/央视财经</a> · <a href="https://post.smzdm.com/p/a2662plq/">什么值得买</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>《复仇者联盟：末日》全球票房破 $15 亿，圣诞周末称霸</h4>
+        <p>漫威新作《Avengers: Doomsday》第二个周末再收 $1.18 亿（北美），全球累计 $15.45 亿。同时多部新片在圣诞周末齐发力：《Jumanji: Open World》、《Werwulf》、《Artificial》、《The Debut》均有不错表现。《饥饿游戏：日出收割》第六周收 $466 万，累计 $3.127 亿。迪士尼成为 2026 年首个全球票房破 $60 亿的制片厂。中国赛车电影《飞驰人生 3》成为史上最高票房纯体育电影，系列累计破 $10 亿。</p>
+        <div class="why">迪士尼 $60 亿 = 2026 年最强院线赢家。《复仇者联盟：末日》虽然口碑一般但票房机器依然运转——MCU 疲劳 vs 票房惯性的对决继续。中国电影《飞驰人生 3》破体育片纪录也值得一看。
+        <br>📌 关联标的：DIS 迪士尼 — 全球票房第一
+        <br>🔗 产业链：IP → 院线 → 流媒体 — 当前受益环节：院线+IP 持有方</div>
+        <div class="source">🔗 Source: <a href="https://411mania.com/movies/box-office-avengers-doomsday-jumanji-open-world-12-27-26/">411Mania</a> · <a href="https://theplaylist.net/avengers-doomsday-hits-1-5-billion-global-werwulf-the-debut-artificial-christmas-box-office-20261227/">The Playlist</a> · <a href="https://www.yahoo.com/entertainment/movies/box-office-results/articles/disney-becomes-first-studio-2026-153618525.html">Yahoo/DIS</a></div>
+      </div>
+      <div class="card">
+        <h4>🎮 HBO Max 本周新片：Ana de Armas &amp; Robert De Niro NSFW 新片上线</h4>
+        <p>HBO Max 12 月 28 日至 1 月 3 日新片包括 Ana de Armas 与 Robert De Niro 主演的 NSFW 新片《Hands of Stone》等。年末流媒体平台竞争激烈，各家推新片争夺假日观看时长。</p>
+        <div class="why">年末流媒体大战 = 各平台争夺用户观看时长 → 2027 年订阅续约率。WBD（Warner Bros Discovery）股价压力下，HBO Max 内容投入是关键变量。
+        <br>📌 关联标的：WBD — 流媒体竞争</div>
+        <div class="source">🔗 Source: <a href="https://www.yahoo.com/entertainment/movies/articles/ana-armas-robert-niro-nsfw-150000710.html">Yahoo Entertainment</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技/花边</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>TSMC CoPoS 面板级封装供应链成型，2027 年设备投资启动</h4>
+        <p>台积电 CoPoS（Chip-on-Panel-on-Substrate）面板级封装供应链正在成型，设备产业来源称实质性设备需求可能在 2027 年出现，量产约在 2028 年。这是继 CoWoS 之后的下一代先进封装技术路径。</p>
+        <div class="why">CoPoS = 面板级封装 = 更大面积、更多芯片集成、更低单位成本。2027 设备投资启动 → 2028 量产 → 2029+ 产能释放。对 AI 芯片产业链：封装产能瓶颈可能在 2028 后缓解，利好下游 AI 加速器规模化。
+        <br>📌 关联标的：TSM / ASML / AMAT — 封装设备需求
+        <br>🔗 产业链：CoPoS 设备 → 先进封装 → AI 芯片量产 — 当前环节：设备投资启动期</div>
+        <div class="source">🔗 Source: <a href="https://finance.biggo.com/news/e3041d715-538e-4cce-b844-231415fe1ff9b">BigGo Finance</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    <div>🦞 龙虾老师 · 每日不错过新闻</div>
+    <div class="footer-note">给 lainy 的私人简报 · 2026 年 12 月 28 日 · 信息来源见各条 Source 链接</div>
+  </footer>
+</div>
+</body>
+</html>
