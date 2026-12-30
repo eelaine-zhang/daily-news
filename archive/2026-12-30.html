@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2026-12-30</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  section { margin-bottom: 40px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px dashed var(--border); }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; transition: background 0.15s, transform 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 16px; line-height: 1.4; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14px; }
+  .card .why { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); color: var(--text-dim); font-size: 13px; font-style: italic; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); font-style: normal; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { border-left: 4px solid var(--accent); padding-left: 12px; border-bottom: none !important; padding-bottom: 4px !important; margin-bottom: 20px !important; }
+  .card { padding: 22px 24px; }
+  .card h4 { font-size: 17px; line-height: 1.5; }
+  .card p { font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; }
+  .card .why::before { content: "💡 "; font-style: normal; }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .tldr { box-shadow: 0 2px 8px rgba(74, 70, 64, 0.04); border-left: 4px solid var(--macro); }
+  .tldr h3 { color: var(--macro); }
+  .tldr li b { color: var(--accent); }
+  .market-block { padding: 18px 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2026 年 12 月 30 日</h1>
+    <div class="subtitle">周三 · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>古巴断交：</b>古巴正式宣布与美国断绝外交关系并驱逐美外交官，系美军空袭哈瓦那造船厂后的事态升级；特朗普同时声称已控制霍尔木兹海峡，称对伊朗战争「进入最后阶段」。</li>
+      <li><b>英伟达松动：</b>Reuters 报道英伟达客户开始讨论 AMD/Google 作为替代方案，NVDA 收于 $141.85 较高点回撤 40%，P/E 仅 15x（纳指 27x）；FOMC 12 月会议纪要今日发布，10 年期美债收益率破 5.1%。</li>
+      <li><b>霍尔木兹再出事：</b>印度船员在霍尔木兹海峡无人机袭击中遇难，卡塔尔 LNG 船受损；铜价跌破 $12,000/吨；特斯拉 Q4 交付共识 48.19 万辆，差几千辆即可追平 2023 年全年纪录。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>你最近在学的那条线</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">英伟达</span>
+        <h4>Reuters：英伟达客户开始讨论 AMD/Google 作为替代方案——黄仁勋的「麻烦」持续</h4>
+        <p>Reuters 12/29 深度报道：英伟达对 AI 芯片市场的控制力正在松动。多位客户和合作伙伴高管透露，芯片买家越来越愿意讨论 <strong>Google</strong>（TPU）和 <strong>AMD</strong> 作为替代方案。NVDA 12/28 收于 <strong>$141.85</strong>，较高点回撤约 <strong>40%</strong>，过去一年跌 <strong>24%</strong>。当前 P/E 仅 <strong>15x</strong>，远低于纳指 100 的 <strong>27x</strong>。Q3 营收 $1158 亿（<strong>+103%</strong> YoY），利润 $653 亿，中国大陆仅占 5.2%（$29.7 亿），台湾占 24%。管理层指引 1 月季度营收约 $1300 亿（已假设中国大陆零数据中心计算销售），并警告毛利率将降至 71-72%（内存成本上升）。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是「英伟达叙事」的关键转折信号——不是财务数据变差（Q3 仍然 +103%），而是「客户心态变了」。当买家开始公开讨论替代方案，意味着垄断溢价在消退。但也要注意：NVDA P/E 15x vs 纳指 27x，说明市场已经 price in 了相当多的悲观预期。Motley Fool 同时发文称 NVDA 是「跌 40% 后最值得买的 AI 股」。关键催化剂：1/5 CES + 1/14 TSMC 财报。</div>
+        <div class="ticker">📌 关联标的：NVDA（英伟达，P/E 15x 估值低位）/ AMD（替代受益，+122% YTD）/ SMH（半导体 ETF）— NVDA 短期承压但估值已反映悲观预期</div>
+        <div class="source">来源：<a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/" target="_blank">Reuters</a> · <a href="https://finance.biggo.com/news/d3bd13f1-5aca-40ee-8128-75f31749bf42" target="_blank">BigGo Finance</a> · <a href="https://www.fool.com/investing/2026/12/29/nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-for-the-stock-in-2027/" target="_blank">Motley Fool</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">HBM</span>
+        <h4>AJP Factbox：定制 AI 芯片带动 HBM 需求将激增 35 倍；英伟达将占全球 EUV 产能 8-9%</h4>
+        <p>Aju Press 12/29 发布 Factbox：定制 AI 芯片对 HBM 的需求预计将激增 <strong>35 倍</strong>，HBM、服务器 DRAM 和大容量 SSD 已成为 AI 数据中心建设的必需品。同时 VOCO FM 报道，英伟达 AI 芯片到 2027 Q2 将占全球 EUV 光刻产能的 <strong>8-9%</strong>，其中超过一半来自 HBM 制造需求。这意味着 TSMC 的 EUV 设备产能很大一部分将被英伟达生态链锁定。</p>
+        <div class="why">🦞 <b>商业含义：</b>35 倍需求增长 = HBM 寡头（三星 + SK Hynix）的定价权将进一步强化。而 EUV 产能 8-9% 被英伟达锁定 = TSMC 对 ASML 光刻机的议价权也在上升，但同时也意味着其他芯片厂商（Intel、德州仪器）能分到的 EUV 产能更少。对 lainy 的框架：AI 算力的「军备竞赛」正在从 GPU 扩展到整个半导体供应链——光刻机、HBM、封装、服务器 DRAM，每个环节都在被英伟达的需求「吸走」。</div>
+        <div class="ticker">📌 关联标的：000660.KS（SK Hynix）/ 005930.KS（三星）/ TSM（TSMC）/ ASML（EUV 设备）— HBM 需求 35 倍增长，全链受益</div>
+        <div class="source">来源：<a href="https://www.ajupress.com/view/20261229105918075" target="_blank">Aju Press</a> · <a href="https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/227275/" target="_blank">VOCO FM</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [EUV 光刻 — ASML] → 中游 [代工 — TSMC/三星] → 中游 [HBM — SK Hynix/三星] → 下游 [AI 芯片 — NVDA/AMD/Google TPU] — 当前关键变量：客户替代意愿上升 + HBM 需求 35 倍增长同时发生</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>影响油价与全球风险偏好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">古巴</span>
+        <h4>古巴正式宣布与美国断绝外交关系——美军空袭哈瓦那造船厂后事态升级</h4>
+        <p>古巴外长宣布，古巴正式与美国断绝外交关系，并命令美国外交官离开该国。此举系对 12/28 美军空袭哈瓦那港军事设施的直接回应。古巴外长声明：「我代表古巴共和国政府，宣布与美国断绝外交关系。」同时驱逐美国驻古巴外交人员。Wikipedia 已建立「2026 United States attack on Cuba」词条记录事件。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是继 12/29 早报报道美军空袭古巴后的重大后续——从军事打击升级到外交断交。对市场的含义：① 加勒比海地缘风险溢价上升（虽然古巴本身经济体量小，但象征意义重大——冷战结束以来首次美古断交）；② 特朗普可能在「古巴模式」上对其他拉美国家施压；③ 古巴裔美国人群（尤其佛罗里达）的政治反应可能影响 2028 美国中期选举格局。</div>
+        <div class="ticker">📌 关联标的：SPY（美股，地缘风险溢价上升）/ EMM（新兴市场 ETF，拉美风险）— 短期风险偏好承压，但古巴经济体量小，影响有限</div>
+        <div class="source">来源：<a href="https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/" target="_blank">NBC Miami</a> · <a href="https://thedefensepost.com/2026/12/29/cuba-breaks-ties-us/" target="_blank">The Defense Post</a> · <a href="https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba" target="_blank">Wikipedia</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">霍尔木兹</span>
+        <h4>霍尔木兹海峡再出事：印度船员遇难 + 卡塔尔 LNG 船受损 + 美军摧毁伊朗水雷无人机</h4>
+        <p>印度外交部确认一名印度船员因 <strong>Ocean Freedom</strong> 号商船在霍尔木兹海峡遭无人机袭击身亡。同时卡塔尔 Nakilat 旗下的 LNG 船 <strong>Bu Samra</strong> 在海峡中被不明物体撞击受损（无人员伤亡）。美军中央司令部确认美国战机摧毁了一架被怀疑正在霍尔木兹海峡布设水雷的伊朗海上无人机。特朗普声称美国已控制霍尔木兹海峡，称对伊朗战争「进入最后阶段」。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>霍尔木兹的事态在从「偶发骚扰」升级为「常态化袭击」。一个印度船员死亡 = 保险费率又要涨。卡塔尔 LNG 船受损 = 全球天然气供应链的直接威胁。特朗普「已控制海峡」的说法如果属实，意味着美伊冲突可能已接近某个临界点。但油价今天不涨反跌（假期薄量交易），说明市场还在「消化期」。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / WTI 原油 / LNG / 600028 中国石化 / SHEL 壳牌 — 霍尔木兹 LNG 船遇袭直接影响全球天然气供应链</div>
+        <div class="source">来源：<a href="https://fontesablaze.substack.com/p/geopolitics-daily-tuesday-dec-29" target="_blank">Geopolitics Daily</a> · <a href="https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/" target="_blank">Reuters</a> · <a href="https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns" target="_blank">Business Recorder</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">俄芬</span>
+        <h4>普京罕见承认俄导弹进入芬兰领空，称「技术故障」——冷战后首次</h4>
+        <p>普京致电芬兰总统 Stubb，承认一枚俄罗斯巡航导弹进入了芬兰领空，归因于「技术故障」。这是冷战结束以来俄罗斯首次公开承认导弹进入北约国家领空。普京随后接待斯洛伐克总理 Fico。Guardian 分析：虽然普京以「技术故障」解释，但事件暴露了俄罗斯对北约东扩的军事压力姿态。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>一枚导弹进入北约国家领空 + 普京「道歉」+ 同时接待斯洛伐克 Fico——这是一个微妙的外交信号包。对市场的含义：① 北约东翼安全焦虑上升 = 欧洲防务股受益；② 普京选择「道歉」而非升级，说明俄罗斯目前无意与北约直接冲突；③ 但「技术故障」这个借口的可信度有限——更像是双方都在找台阶下。</div>
+        <div class="ticker">📌 关联标的：欧洲防务股（Rheinmetall / Thales / BAE Systems）/ Brent 原油（地缘风险溢价）— 北约东翼安全焦虑推升防务股</div>
+        <div class="source">来源：<a href="https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia" target="_blank">The Guardian</a> · <a href="https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/" target="_blank">Reuters</a> · <a href="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654" target="_blank">DW</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [地缘风险] → 中游 [能源供应链 — 霍尔木兹/天然气/LNG] → 下游 [市场风险偏好/通胀预期] — 当前关键变量：霍尔木兹常态化袭击 + 北约东翼导弹事件</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>FOMC 会议纪要日</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">FOMC</span>
+        <h4>FOMC 12 月会议纪要今日发布：10 年期美债收益率破 5.1%，市场押注 1 月再加息</h4>
+        <p>FOMC 12 月会议纪要将于今日（12/30 周三）发布。12/8-9 美联储议息会议以 <strong>12-0</strong> 全票通过加息 <strong>25bp</strong> 至 <strong>4-4.25%</strong>，为今年第二次加息。10 年期美债收益率已升至 <strong>5.10%</strong>，EUR/USD 在 <strong>1.067</strong> 附近。市场正在押注 2027 年至少再加息两次。E8 Markets 指出，美联储在 12 月会议上承认通胀仍然偏高，但重申将通胀回归 2% 目标的承诺。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>今天是 2026 年最后一个重磅宏观事件日。FOMC 纪要的措辞将决定市场对 1 月加息的预期——如果纪要显示更多官员倾向进一步收紧，美股可能年底收低。关键看点：① 纪要中对通胀「仍然偏高」的表述是否更强硬；② 对中国经济放缓的讨论；③ 对 AI 投资驱动通胀的评估。lainy 关注：如果 1 月再加息，港股首当其冲（联系汇率 + 资金外流）。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ（美股，FOMC 纪要直接驱动）/ TLT（美债 ETF，收益率 5.1%）/ 513130 港股通科技ETF — 鹰派纪要利空港股</div>
+        <div class="source">来源：<a href="https://financefeeds.com/eur-usd-hovers-near-1-067-ahead-of-fed-minutes-as-us-treasury-yields-rise-above-5/" target="_blank">FinanceFeeds</a> · <a href="https://blog.e8markets.com/article/december-fomc-minutes-what-traders-should-watch-for-in-2027" target="_blank">E8 Markets</a> · <a href="https://www.fxbrokertrust.com/insights/fed-minutes-preview-markets-bet-on-january-rate-rise" target="_blank">FXBrokerTrust</a> · <a href="https://finance.biggo.com/news/23a09ca2-1b0d-4e22-9251-926ab5c15a27" target="_blank">BigGo Finance</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率 4-4.25%] → 中游 [美债收益率 5.1%] → 下游 [风险资产估值/汇率/资金流向] — 当前关键变量：FOMC 纪要措辞将决定 1 月加息预期</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>年末价格</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">贵金属</span>
+        <h4>黄金 $3,587（-0.2%）/ 白银 $41.20——年末获利了结继续，中国央行连买 25 个月</h4>
+        <p>黄金 12/29 早盘冲高后回落，交投于 <strong>$3,587.25</strong>/盎司，抹去早间涨幅。白银约 <strong>$41.20</strong>/盎司。中国央行连续第 <strong>25</strong> 个月增持黄金，持仓升至 7894 万盎司。年末假期薄量交易，获利了结持续。2026 全年黄金从高点回撤约 <strong>15%</strong>。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>年末黄金在 $3,600 下方震荡，市场等待今天 FOMC 纪要。中国央行 25 个月连续购金 = 结构性买盘不变。对 lainy：如果 FOMC 纪要偏鹰派（暗示 1 月再加息），黄金可能短暂跌破 $3,550 但那会是配置机会——央行买盘 + 地缘风险 + 通胀粘性三重支撑中长期金价。</div>
+        <div class="ticker">📌 关联标的：COMEX 黄金 / 518880 黄金ETF（A 股）/ GLD（美股黄金 ETF）/ 600547 山东黄金 — 央行 25 个月连买，中长期支撑不变</div>
+        <div class="source">来源：<a href="https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/" target="_blank">ProfileNews</a> · <a href="https://www.admis.com/copper-gold-rangebound-overnight/" target="_blank">ADM Investor Services</a> · <a href="https://www.goldenstatemint.com/blog/on-the-spot-with-gsm-precious-metals-market-report-for-12-29-2026/" target="_blank">Golden State Mint</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">工业金属</span>
+        <h4>铜价跌破 $12,000/吨——$11,996/吨，中国供给紧张仍在但年末获利了结</h4>
+        <p>铜价 12/29 跌至 <strong>$11,996</strong>/吨，跌破 $12,000 关口（前值 $12,052/吨）。尽管中国供给侧紧张持续（库存低位），但年末薄量交易中的获利了结把铜价拉回了 $12,000 下方。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>铜价跌破 $12,000 = 短期技术面信号，但基本面（中国供给紧张）没变。对 lainy：铜是「绿色转型 + AI 数据中心」的 proxy——电动车、电网、数据中心都需要铜。如果 2027 年 AI capex 继续涨 + 中国基建刺激，铜可能在 Q1 重新站上 $12,500。</div>
+        <div class="ticker">📌 关联标的：LME 铜 / 600362 江西铜业 / FCX Freeport-McMoRan / COPX 铜矿 ETF — 短期跌破 $12K，基本面仍支撑</div>
+        <div class="source">来源：<a href="https://www.share-talk.com/sp-angel-todays-market-view-tuesday-29th-december-2026/" target="_blank">Share Talk / SP Angel</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">原油</span>
+        <h4>WTI $81（+1.05%）——霍尔木兹袭击未能推涨油价，假期薄量交易主导</h4>
+        <p>WTI 原油 12/29 收于约 <strong>$81</strong>/桶（<strong>+1.05%</strong>），Brent 维持在 <strong>$90</strong> 区间。尽管霍尔木兹海峡发生无人机袭击致船员死亡 + 卡塔尔 LNG 船受损，油价不涨反跌——假期薄量交易 + 年末获利了结主导。Reuters 报道称 oil prices eased despite the attacks。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>霍尔木兹出事但油价不涨，说明市场已经把地缘溢价 price in 了。Brent $90+ 已包含霍尔木兹风险。要油价再大涨，需要实际供应中断（而不只是袭击事件）。反过来说，如果美伊谈判取得突破，油价可能有 $10-15 的回落空间。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / WTI 原油 / 600028 中国石化 / 601857 中国石油 / XLE 能源 ETF — 地缘溢价已 price in，需实际供应中断才能再推涨</div>
+        <div class="source">来源：<a href="https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/" target="_blank">Reuters</a> · <a href="https://pluang.com/en/daily-digest/2026-12-29" target="_blank">Pluang</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿企 — 紫金/Freeport/山东黄金] → 中游 [精炼/贸易] → 下游 [制造业/能源/投资] — 当前：黄金央行买盘 25 个月 + 铜跌破 $12K + 油价地缘溢价已 price in</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>天然气 / LNG / 电力</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">天然气</span>
+        <h4>美国天然气发电需求超 LNG 增长 + J.P. Morgan 看多 Henry Hub + 以色列审查 AI 驱动天然气出口配额</h4>
+        <p>Natural Gas Intelligence 报道：12 月 1-27 日美国天然气发电需求（power burn）增长 <strong>3.9 Bcf/d</strong>，超过 LNG 进料气增长的 <strong>2.3 Bcf/d</strong>——AI 数据中心驱动的电力需求正在成为天然气消费新主力。J.P. Morgan 同日启动美国天然气研究覆盖，看多 Henry Hub 价格。土耳其向西班牙转口 LNG（在欧盟俄 LNG 禁令生效前）。以色列新政府正在审查天然气出口配额，因 AI 中心推动电力需求上升。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是「AI → 能源」传导链的新数据点：AI 数据中心驱动电力 → 电力需求推升天然气 → 天然气出口国（以色列/美国）面临「出口 vs 国内用」的分配抉择。对 lainy：J.P. Morgan 看多 Henry Hub = 天然气股可能在 2027 Q1 有表现。以色列审查出口配额 = 全球 LNG 供应可能更紧。</div>
+        <div class="ticker">📌 关联标的：NYMEX 天然气 / 601139 深圳燃气 / LNG 钱尼尔能源 / 600256 广汇能源 — AI 驱动天然气需求，JPM 看多</div>
+        <div class="source">来源：<a href="https://naturalgasintel.com/news/natural-gas-power-burn-outpaces-lng-demand-growth-in-winter-surprise/" target="_blank">Natural Gas Intelligence</a> · <a href="https://gazewire.com/energy-climate/oil-gas-petrochemicals/j-p-morgan-starts-u-s-natural-gas-research-coverage-with-bullish-outlook" target="_blank">GazeWire</a> · <a href="https://www.energyintel.com/000001a2-c2ab-dcf7-a1ff-e3bfee930000" target="_blank">Energy Intelligence</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [天然气开采 — 美国页岩/以色列气田] → 中游 [LNG 贸易/管道] → 下游 [发电 — AI 数据中心驱动] — 当前受益环节：上游天然气（JPM 看多 + AI 驱动电力需求）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>A 股 / 港股 / 美股 / 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/29 收盘）— S&amp;P 500 -0.34% 至 7,393.40 / Nasdaq -0.61% 至 24,936.33 / 道指 -0.1%</h4>
+      <p>年末最后一个交易周，美股小幅收跌。科技股承压（中国紧张局势 + 古巴事件 + FOMC 纪要前观望）。NVDA 收 $141.85（-1.23%），市值 $3.38 万亿。S&amp;P 期货 -0.43%，纳指期货 -0.7%——盘后继续走低。<b>年度表现：</b>Nasdaq 全年跌约 6%，S&amp;P 500 接近持平。BNN Bloomberg 指出全球股市上涨但美股科技股因古巴事件下跌。今日关注 FOMC 纪要发布后市场反应。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股（12/29 收盘）— 恒指 +0.58%</h4>
+      <p>恒指小幅回升 <strong>+0.58%</strong>，上周下跌后企稳。年末薄量交易，方向感不强。今日 FOMC 纪要若偏鹰派，港元联系汇率下港股承压；若偏鸽派，恒指可能收复 22,500。关注 2027 年开年资金流向。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股（12/29 收盘）— 沪指 +0.25%</h4>
+      <p>沪指小涨 <strong>+0.25%</strong>，年末交投清淡。无重大政策变化。12/28 收盘沪指 3,553.67，深成指 -0.34%，创业板 +0.23%。年底前无新增 IPO 冲击，市场进入「年报季」预热阶段。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/29 收盘）— KOSPI +1.93% / 从 2% 跌幅反弹</h4>
+      <p>KOSPI 从 12/28 的 <strong>-2.05%</strong>（5,139.09）反弹 <strong>+1.93%</strong>。此前 KOSPI 因政治紧张和中国关系忧虑一度跌至 5,139。三星电子、SK Hynix 在前期超跌后有买盘回归。韩国芯片巨头 2026 年股东回报创纪录 ₩204.24 万亿，支撑市场信心。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>特斯拉 · 零售</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">特斯拉</span>
+        <h4>特斯拉 Q4 交付共识 48.19 万辆：全年 182 万在望，差几千辆追平 2023 年纪录</h4>
+        <p>特斯拉 12/29 发布公司编制的 Q4 交付共识：卖方分析师预期 <strong>481,871</strong> 辆 + <strong>16.8 GWh</strong> 储能。Visible Alpha 共识为 <strong>479,600</strong> 辆。要追平 2023 年全年纪录（483,900 辆 Q4），特斯拉还需最后冲刺。欧盟 2026 年注册量 <strong>+140.7%</strong>，全年预测超 <strong>182 万辆</strong>。Cybercab 已在 Austin 街头测试，FSD 订阅用户翻倍。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>Q4 交付数据（1/2-1/5 前后公布）将是特斯拉 2027 年走势的关键催化剂。如果超 48.39 万辆 = 追平纪录 = 市场情绪利好；如果低于共识 = 股价可能进一步承压（TSLA 2026 年已跌）。欧盟 +140.7% 是亮点——欧洲市场对特斯拉的接受度在回升。Cybercab 上路测试 = Robotaxi 叙事开始有实质进展。</div>
+        <div class="ticker">📌 关联标的：TSLA（特斯拉，Q4 交付数据 1 月初公布）/ 002594 比亚迪（竞争对标）— Q4 交付追平纪录 = 关键情绪催化剂</div>
+        <div class="source">来源：<a href="https://gsmglobalnews.com/article/d20261229-mail-teslaconsensus1.html" target="_blank">GSM Global</a> · <a href="https://startupfortune.com/teslas-delivery-record-could-come-down-to-a-few-thousand-cars/" target="_blank">Startup Fortune</a> · <a href="https://shattered.io/tesla-q4-deliveries-preview-eu-registrations-140-7-percent-1-82-million-dec-28/" target="_blank">Shattered.io</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [电池/锂 — 宁德/赣锋] → 中游 [整车制造 — Tesla/比亚迪] → 下游 [销售/注册 — EU +140.7%] — 当前关注：Q4 交付数据 1 月初公布</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>聊天也能用上</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">票房</span>
+        <h4>《Avengers: Doomsday》圣诞周末 $117.6M 连霸 + Jumanji $55.6M 开画——迪士尼 2026 票房里程碑</h4>
+        <p>圣诞周末票房实际数字出炉：《Avengers: Doomsday》以 <strong>$117.6</strong> 百万连续第二周称霸北美（<strong>-68%</strong>），北美累计 <strong>$637.1</strong> 百万，4020 家影院。《Jumanji: Open World》以 <strong>$55.6</strong> 百万开画排第二。Disney 2026 年全球票房突破里程碑。《Avengers: Doomsday》12/28 周一收 $21.38 百万（较圣诞周一纪录 -55%），但仍是周一票房历史第二高。</p>
+        <div class="why">🦞 <b>花边点评：</b>《Doomsday》北美 $637M + 国际票房，迪士尼 2026 年靠漫威翻身了。但 -68% 的次周跌幅说明首周粉丝已经「抢看」完毕，接下来要看长尾。Jumanji $55.6M 开画不算炸裂但也不差——家庭向圣诞档的标配表现。lainy 如果圣诞假期还没看电影，Doomsday 是安全选择。</div>
+        <div class="source">来源：<a href="https://gsmglobalnews.com/article/d20261229-bfre16.html" target="_blank">GSM Global</a> · <a href="https://www.theglobalspy.com/2026/12/avengers-doomsday-holds-christmas-box.html" target="_blank">The Global Spy</a> · <a href="https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/" target="_blank">Deadline</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">热搜</span>
+        <h4>2026 年度回顾：名人声誉崩塌、Taylor Swift 婚礼、$38 亿游戏首发定义年度</h4>
+        <p>年末媒体回顾 2026：Yahoo 列出「19 位 2026 年声誉受损的名人」；Evoke 回顾年度大事件——Taylor Swift-Travis Kelce 婚礼、$38 亿游戏首发、Michael Flatley 妻子 Niamh 去世；Celebrity Storm 报道 Nick Cannon 税务留置、The Wire 演员在 Harlem 聚会、streaming 整合等话题。</p>
+        <div class="why">🦞 <b>轻松一下：</b>年末是八卦回顾季。Taylor Swift 婚礼和 $38 亿游戏首发是 2026 年的两个最大流行文化事件——如果你跟 lainy 聊天时她提到 Swift-Kelce 婚礼，这就是 2026 年的「世纪婚礼」。</div>
+        <div class="source">来源：<a href="https://www.yahoo.com/entertainment/celebrity/articles/19-celebs-whose-reputations-took-020102100.html" target="_blank">Yahoo</a> · <a href="https://evoke.ie/2026/12/29/entertainment/biggest-stories-of-2026" target="_blank">Evoke</a> · <a href="https://celebritystorm.net/storm-pulse-for-december-29-2026/" target="_blank">Celebrity Storm</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技花边 <small>一条就好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">消费</span>
+        <h4>2026 年回顾：「垃圾食品变健康」——better-for-you 零食从利基走向 Target/Walmart 货架</h4>
+        <p>Modern Retail 年度回顾：2026 年是「垃圾食品变不垃圾」的一年——better-for-you 零食和零食从利基零售走向 Target、Walmart 等主流连锁。消费者在寻找更干净的成分表、更低糖、更高蛋白的零食替代品。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>这个趋势跟 lainy 关注的消费线吻合——服务消费 > 商品消费的背景下，商品消费内部也在分化：「健康溢价」成为新增长点。对消费股投资：关注 better-for-you 品牌背后的公司（如 Hershey 收购的 Lily's、Pepsi 的 Off The Eaten），以及中国市场的对标（如元气森林、BuffX）。</div>
+        <div class="source">来源：<a href="https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/" target="_blank">Modern Retail</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
