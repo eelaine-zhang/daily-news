@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2027-01-01</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 4px solid var(--macro); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; box-shadow: 0 2px 8px rgba(74,70,64,0.04); }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--macro); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  .tldr li b { color: var(--accent); }
+  section { margin-bottom: 56px; }
+  section + section { padding-top: 8px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-left: 12px; border-left: 4px solid var(--accent); border-bottom: none !important; padding-bottom: 4px !important; margin-bottom: 20px !important; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s, transform 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; border-top: none; font-style: normal; color: var(--text-dim); font-size: 13px; }
+  .card .why::before { content: "💡 "; font-style: normal; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; transition: all 0.15s; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2027 年 1 月 1 日</h1>
+    <div class="subtitle">周五 · New Year's Day · Asia/Hong_Kong · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>新年新规双管齐下：</b>Trump AI 芯片出口管制法案今日自动生效（Trump 拒签但 veto-proof 多数通过）；15% 精炼铜进口关税同日生效——全球铜价飙超 9-15%，COMEX 对 LME 溢价达 6.9%。</li>
+      <li><b>2026 年终收官：</b>美股 S&P 500 全年 +6%、纳指 +5.4%；港股恒指 -11%、恒科 -36%；A 股沪指 -9%、创业板 -30%；韩股 KOSPI +22.9%（上半年破 9000 后回撤 43%）；黄金全年 -17.13% 至 $3,585；比特币 -42% 至 $50,858。</li>
+      <li><b>AI 军备竞赛不停：</b>SK Hynix 率先量产 HBM4E（8 层 32GB），Samsung 质疑；NVIDIA 投 $67.5 亿扩三星电机基板产能；CES 2027（1/6-9）Jensen Huang、Lisa Su、Intel Lip-Bu Tan 将同台。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>2027 第一天就在卷</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">SK Hynix HBM4E</span>
+        <h4>SK Hynix 率先宣布 HBM4E 量产：8 层 32GB、能效 +20%，Samsung 直接质疑</h4>
+        <p>12/27 SK Hynix 宣布完成 HBM4E 开发并启动量产——8 层堆叠、32GB 容量、功耗效率较上代提升 <strong>20%</strong>，原计划 2027 年放量。Samsung 随即公开质疑 SK Hynix 的量产声明，称 HBM4E 尚未到量产阶段。两家韩国存储巨头的 HBM 竞争进入白热化：SK Hynix 此前已锁定 NVIDIA + Microsoft 的 HBM4 供应，Samsung 则绑定 Broadcom（$2000 亿合作）。Chosun 报道指出，2027 年 HBM 趋势将从标准化产品转向「Custom HBM」——按客户定制的 HBM 方案。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>HBM4E 是下一代 AI 内存标准，谁先量产谁就锁定下一代 AI 芯片供应。SK Hynix 先手宣布 = 占位施压；Samsung 质疑 = 试图让客户犹豫。对 lainy 的映射：① HBM 双寡头格局在 2027 年进一步强化，定价权远超传统 DRAM 周期；② Custom HBM 趋势意味着代工+内存绑定更深——TSMC 做 logic die、SK Hynix/Samsung 做 memory die，合体卖给 NVIDIA/MSFT；③ MU 美光被边缘化风险继续上升。</div>
+        <div class="ticker">📌 关联标的：000660.KS（SK Hynix）/ 005930.KS（Samsung）/ TSM（TSMC）/ MU（Micron，边缘化风险）— HBM 双寡头受益，美光承压</div>
+        <div class="source">来源：<a href="https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion" target="_blank">TechRadar</a> · <a href="https://nerranetwork.com/blog/ai_chips/ep097.html" target="_blank">AI Chips Daily</a> · <a href="https://www.chosun.com/english/industry-en/2027/01/01/WCQCPMLOIZELTC3A5BATPVEIPU/" target="_blank">Chosun</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">NVIDIA × SEMCO</span>
+        <h4>NVIDIA 押注 $67.5 亿扩三星电机（SEMCO）基板产能——锁定 2029 年 AI 芯片 substrate 供应</h4>
+        <p>12/31 据韩媒报道，NVIDIA 计划向 Samsung Electro-Mechanics（SEMCO）投资约 <strong>$67.5</strong> 亿（约 9 万亿韩元），用于扩产 AI 芯片封装基板（flip-chip BGA）产能，目标锁定 2029 年供应。这是 NVIDIA 继向 SK Hynix 采购 HBM 之后的又一条供应链纵向整合——从 GPU 设计 → 代工 → 基板 → HBM → 封装，NVIDIA 正在用资本锁定每一个瓶颈环节。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>AI 芯片的竞争不只是「谁设计得好」，而是「谁能造出来」。NVIDIA 用 $67.5 亿锁定基板 = 提前 3 年预订产能。substrate（基板）是 AI 芯片封装中最容易被忽视的瓶颈——先进制程芯片需要 ABF 载板，而全球 ABF 载板产能高度集中在 SEMCO 和 Ibiden（日本）。NVIDIA 押注 SEMCO = 确保 2029 年前基板不断供。对 lainy：AI capex 不是一波就完，而是 2025-2030 的 5 年超级周期。</div>
+        <div class="ticker">📌 关联标的：NVDA（NVIDIA）/ SEMCO（三星电机）/ IBIDEN（日本 Ibiden，ABF 载板竞争对手）— NVIDIA 纵向整合受益</div>
+        <div class="source">来源：<a href="https://primexbt.com/news/nvidia-plans-roughly-6-75-billion-investment-in-samsung-electro-mechanics-substrate-capacity-reports-say" target="_blank">PrimeXBT</a> · <a href="https://coingape.com/nvidia-plans-6-75b-investment-in-south-korean-chip-substrate-plants-in-january/" target="_blank">CoinGape</a> · <a href="https://456xresearch.substack.com/p/nvidia-eyes-6745b-samsung-substrate" target="_blank">456X Research</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">AI 出口管制</span>
+        <h4>Trump 拒签但法案今日自动生效：AI 芯片出口管制法以 veto-proof 多数成为法律</h4>
+        <p>12/28 Trump 公开表示不会签署也不会否决国会通过的 AI 芯片出口管制法案——但该法案以 veto-proof（足以推翻否决的绝对多数）通过，因此将于 <strong>1 月 1 日</strong>自动成为法律。新法包含对先进处理器和芯片制造设备出口中国的更严格管制。AP、PBS、Tom's Hardware 等多家报道确认。这意味着 2027 年开始，NVIDIA/AMD/Intel 对华出口将面临更严格许可证审查。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是 lainy 需要关注的核心结构性变化。对华 AI 芯片管制从「行政命令」升级为「法律」——意味着即使 Trump 改变态度，也无法单方面撤销。对市场影响：① NVIDIA 中国收入占比将面临更大压缩；② 中国国产替代（华为昇腾、寒武纪、燧原）获得更强的政策驱动；③ 韩国存储厂（SK Hynix/Samsung）面临「是否可以给中国 AI 芯片厂供应 HBM」的灰色地带——答案大概率是不能。</div>
+        <div class="ticker">📌 关联标的：NVDA（中国收入承压）/ 688256 寒武纪（国产替代受益）/ 002747 埃斯顿（机器人国产替代）— 国产 AI 芯片受益，美芯片股中国收入承压</div>
+        <div class="source">来源：<a href="https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d" target="_blank">AP News</a> · <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority" target="_blank">Tom's Hardware</a> · <a href="https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him" target="_blank">PBS News</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">CES 2027</span>
+        <h4>CES 2027 下周开幕（1/6-9）：全球前 10 芯片厂 8 家到场，AI 战场从数据中心转向「Physical AI」</h4>
+        <p>1 月 6-9 日拉斯维加斯 CES 2027，NVIDIA CEO Jensen Huang、AMD CEO Lisa Su、Intel CEO Lip-Bu Tan、Qualcomm CEO Cristiano Amon 将做背靠背演讲。AMD 计划公布 <strong>50+</strong> 项 AI 技术进展，NVIDIA 将展示机器人+端侧 AI+自动驾驶。核心叙事：AI 从数据中心向「Physical AI」（机器人/自动驾驶/边缘 AI）扩散。Intel 1/5 先办 Global Flagship Event。</p>
+        <div class="why">🦞 <b>读给你听：</b>CES 是每年科技产业的风向标。2027 年的关键词是「AI 出数据中心」——从云端训练 → 端侧推理 + 机器人 + 自动驾驶。对 lainy 的投资映射：① 人形机器人量产化信号——2027 可能是「从 demo 到商业化」的分水岭；② 端侧 AI 芯片需求爆发——Qualcomm/Snapdragon 受益；③ Intel 在 Lip-Bu Tan 带领下试图重振——如果 CES 有积极信号，INTX 可能有短期反弹。</div>
+        <div class="ticker">📌 关联标的：NVDA / AMD / INTC / QCOM — CES 催化剂密集，关注人形机器人+端侧 AI 主题</div>
+        <div class="source">来源：<a href="https://finance.biggo.com/news/dfd4ce54-b285-40bc-970b-4293968209e9" target="_blank">BigGo Finance</a> · <a href="https://longbridge.com/en/news/310197716" target="_blank">Longbridge</a> · <a href="https://www.androidauthority.com/ces-2027-what-to-expect-3748244/" target="_blank">Android Authority</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/化学品 — SUMCO/信越] → 中游 [代工 — TSMC/三星/Intel] → 下游 [AI 芯片设计 — NVDA/AVGO/华为] → 终端 [云厂 — MSFT/GOOG/Meta] — 当前受益环节：HBM 内存（双寡头格局+Custom HBM 趋势）+ 基板/封装（NVIDIA 纵向锁定）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>俄乌新年停火 · 铜关税 · 地缘</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">俄乌停火</span>
+        <h4>俄乌 48 小时新年停火生效——普京与 Trump 讨论一月和平谈判可能性</h4>
+        <p>12/31 21:01 GMT 起 48 小时新年停火生效，至 1/1 同时刻结束。这是继圣诞停火后第二次假日停火。Putin 与 Trump 讨论了 1 月和平谈判的可能性。CNN 分析指出：2027 可能是俄乌战争结束之年。但 Guardian 报道称乌克兰在新年仍面临大面积停电和袭击威胁。双方还约定 1/6-1/7 东正教圣诞再次停火。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>两次停火 + Putin-Trump 直接对话 = 和平谈判信号在累积。对市场：① 油价地缘溢价可能回落（俄油供应恢复预期）；② 欧洲天然气价格下行压力；③ 乌克兰重建主题可能成为 2027 年投资主线之一。但 Guardian 警告：停火结束后袭击可能恢复，不能过度乐观。</div>
+        <div class="ticker">📌 关联标的：Brent 原油（地缘溢价回落风险）/ 欧洲天然气（停火→下行）/ 乌克兰重建主题（建材/工程）— 油气承压，重建主题升温</div>
+        <div class="source">来源：<a href="https://www.khaleejtimes.com/world/europe/new-year-ceasefire-russia-ukraine-starts-december-31-2026" target="_blank">Khaleej Times</a> · <a href="https://www.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis" target="_blank">CNN</a> · <a href="https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends" target="_blank">Guardian</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">铜关税</span>
+        <h4>Trump 宣布对精炼铜征收 15% 进口关税——今日生效，全球铜价飙超 9-15%</h4>
+        <p>12/31 Trump 签署公告，对进口精炼铜征收 <strong>15%</strong> 关税，<strong>1 月 1 日</strong>起生效。全球铜价应声暴涨：LME 三个月期铜涨至 <strong>$12,124/吨</strong>（+9%+），SHFE 沪铜涨停板 99,700 元/吨（+8.18%），COMEX 铜对 LME 溢价达 <strong>6.9%</strong>。Bloomberg/Reuters/CNBC 均报道这是「2025 年 7 月以来最大单日涨幅」。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>铜是 2027 年第一个被关税「击中」的大宗商品。对 lainy 的映射：① 美国国内铜生产商（Freeport-McMoRan FCX、Southern Copper SCCO）直接受益——进口关税 = 国内价格溢价；② 中国铜冶炼厂（江西铜业/铜陵有色）面临原料成本上升；③ 铜价上涨 → 新能源成本上升 → 光伏/风电/储能项目 IRR 下降；④ 通胀传导：铜是「经济的血液」，15% 关税 = 美国制造业 PMI 输入成本上升。</div>
+        <div class="ticker">📌 关联标的：FCX（Freeport）/ SCCO（Southern Copper）/ 600362 江西铜业 / 000630 铜陵有色 — 美国铜矿受益，中国冶炼承压</div>
+        <div class="source">来源：<a href="https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/" target="_blank">Reuters</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1" target="_blank">Bloomberg</a> · <a href="https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html" target="_blank">CNBC</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">欧洲 LNG 制裁</span>
+        <h4>欧洲新一轮对俄制裁：LNG 禁令 1/1 生效，俄燃料进口截止日定在 9-11 月</h4>
+        <p>欧洲对俄第 XX 轮制裁中，LNG（液化天然气）进口禁令于 <strong>1 月 1 日</strong>生效。其他俄罗斯燃料进口截止日为 2027 年 9 月 30 日或 11 月 1 日。OilPrice 分析指出，这反映欧洲更深层次的安全恐惧——不仅是能源脱钩，更是对俄依赖的整体切割。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>欧洲 LNG 禁令生效 = 2027 年全球 LNG 市场结构性收紧。对 lainy 的映射：① 美国 LNG 出口商（Cheniere Energy LNG、NextDecade）受益——欧洲必须找替代供应；② 卡塔尔（北方气田扩建）也在抢份额；③ 中国天然气进口——新奥股份/广汇能源可能受益于全球 LNG 再气化产能扩张。CNBC/Goldman Sachs 指出 2027 是美国天然气「转型年」。</div>
+        <div class="ticker">📌 关联标的：LNG（Cheniere）/ 601857 中国石油 / 600803 新奥股份 — 全球 LNG 结构性收紧受益</div>
+        <div class="source">来源：<a href="https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html" target="_blank">OilPrice</a> · <a href="https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html" target="_blank">CNBC</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油/天然气开采] → 中游 [LNG 运输/精炼铜贸易] → 下游 [制造业/电力/新能源] — 当前受损环节：中游贸易（关税+制裁重塑全球铜/LNG 贸易流）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>2026 年终收官 · Fed 鹰派纪要</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">Fed 纪要</span>
+        <h4>Fed 12 月纪要：一致加息至 4-4.25%，几乎所有官员支持 2027 年继续加息，部分倾向更大幅度</h4>
+        <p>12/30 美联储发布 12/8-9 FOMC 会议纪要：全体一致投票加息至 <strong>4-4.25%</strong>，几乎全体官员认为 2027 年需要进一步加息，部分官员对更大幅度加息持开放态度。10 年期美债收益率突破 <strong>5.1%</strong>。利率期货市场押注 3 月前第二次加息概率上升。CNBC/Yahoo Finance 指出这是「2026 年最鹰派的 Fed 信号」。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>2026 年最后一份 FOMC 纪要定调 2027 年宏观主线——高利率持续。对 lainy：① 科技股估值承压（折现率上升 = 未来现金流现值下降）；② 黄金短期承压（实际利率上升 = 持有黄金机会成本上升）；③ 美元走强 = 新兴市场资金外流 = 港股/A 股承压；④ 但高利率也可能吸引债券配置——2027 年可能是债市均值回归年。</div>
+        <div class="ticker">📌 关联标的：TLT（20+年美债 ETF，做空）/ SPY（美股，承压）/ 513130 港股通科技ETF — Fed 鹰派利空风险资产</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html" target="_blank">CNBC</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm" target="_blank">Federal Reserve</a> · <a href="https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html" target="_blank">Yahoo Finance</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">2026 年终盘点</span>
+        <h4>2026 全球资产年终盘点：美股 +6%、港股 -11%、A 股 -9%、韩股 +23%、黄金 -17%、比特币 -42%</h4>
+        <p><b>美股：</b>S&P 500 全年 <strong>+6%</strong>（收 7,265-7,331），纳指 +5.4%，但最后 4 天连跌。<b>港股：</b>恒指全年 <strong>-11%</strong>（收 22,773），恒科 -36%。<b>A 股：</b>沪指全年 <strong>-9%</strong>（收 3,610），深成指 -22%，创业板 -30%+。<b>韩股：</b>KOSPI 全年 <strong>+22.9%</strong>（收 5,177），但较 6 月峰值 9,000 回撤 43%。<b>黄金：</b>COMEX 全年 <strong>-17.13%</strong>（收 $3,585），为 2013 年以来最差年度表现。<b>白银：</b>-39.48% 至 $42.44。<b>比特币：</b>全年 <strong>-42%</strong> 至 $50,858，年末因 Waystone 量子升级妥协反弹至 $51,740。<b>原油：</b>Brent 全年涨至 $86-90（最大年度涨幅自 2021），WTI 涨 6%+ 至 $81。</p>
+        <div class="why">🦞 <b>龙虾老师的年终总结：</b>2026 年的关键词是「分化」——美股韧性强但纳指疲软；港股/A 股全年低迷但年末 AI 安全+铜板块领涨；韩股先破 9000 后腰斩再反弹——全年坐过山车。黄金全年 -17% 让很多避险投资者意外，但最后一天反弹 +1.45%。比特币 -42% 是 2022 以来最大跌幅。对 lainy 的 2027 配置建议：① 高利率环境下优先关注现金流稳定的企业；② 韩股在 HBM/半导体周期中仍有 alpha；③ 黄金央行买盘持续（中国央行连买 25 个月），中长期底部在 $3,500 附近。</div>
+        <div class="ticker">📌 关联标的：SPY（美股）/ 510300 沪深 300ETF / 513130 港股科技ETF / GLD 黄金 / BTC 比特币 — 2027 资产配置需关注高利率+地缘双重影响</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank">CNBC</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html" target="_blank">Yahoo Finance</a> · <a href="https://www.oilandgas360.com/oil-leads-commodity-gains-in-2026-as-precious-metals-come-under-pressure/" target="_blank">Oil &amp; Gas 360</a> · <a href="https://invezz.com/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains/" target="_blank">Invezz</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率/油价] → 中游 [风险偏好/资金流向] → 下游 [资产配置 — 股/债/金/油/加密] — 当前关键变量：Fed 2027 加息路径 + Trump 关税政策</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>铜关税引爆 · 贵金属年末反弹 · 油价地缘</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">贵金属</span>
+        <h4>黄金 $3,576（+1.45%）/ 白银 $42.15（+4.41%）——年末最后一天反弹，但全年 -17%</h4>
+        <p>12/31 最后交易日现货黄金报 <strong>$3,576.20</strong>/盎司（+1.45%），白银 <strong>$42.15</strong>/盎司（+4.41%）。COMEX 黄金全年收 <strong>$3,584.70</strong>（-17.13%），为 2013 年以来最差年度表现。白银全年 -39.48%。Kitco 报道称年末反弹由铜关税引发的地缘紧张 + Fed 纪要后获利了结回补驱动。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>黄金 -17% 的年度跌幅让很多避险投资者受伤，但中国央行连买 25 个月意味着结构性买盘仍在。年末最后一天 +1.45% 反弹 = 短期底部可能已现。对 2027：Fed 鹰派路径是黄金最大逆风，但如果地缘风险升级（俄乌/中东/铜关税），避险需求可能对冲利率逆风。</div>
+        <div class="ticker">📌 关联标的：GLD（黄金 ETF）/ SLV（白银 ETF）/ 600547 山东黄金 / 600988 赤峰黄金 — 黄金短期反弹，中期看 Fed 路径</div>
+        <div class="source">来源：<a href="http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and" target="_blank">Kitco</a> · <a href="https://www.oilandgas360.com/oil-leads-commodity-gains-in-2026-as-precious-metals-come-under-pressure/" target="_blank">Oil &amp; Gas 360</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">工业金属 · 铜</span>
+        <h4>铜价全年收涨 10%+，12/31 单日飙升 9-15%——Trump 15% 精炼铜关税引爆</h4>
+        <p>LME 三个月期铜 12/31 收 <strong>$12,124/吨</strong>（单日 +9%+），盘中一度触及 <strong>$13,088/吨</strong>。SHFE 沪铜涨停板 99,700 元/吨（+8.18%）。COMEX 铜对 LME 溢价达 <strong>6.9%</strong>。全年铜价上涨约 <strong>10.27%</strong>，主要由 Trump 关税 + 中国供给紧张 + 智利 Los Bronces 环保清理驱动。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>铜是 2027 年第一个被关税「引爆」的品种。15% 关税 = 美国国内精炼铜价格上涨 → 美国制造业（电缆、电机、新能源）成本上升 → 通胀传导。对中国：冶炼厂原料成本上升但 SHFE 涨停 = 国内投机性买盘涌入。对 lainy 的映射：Freeport-McMoRan（FCX）/ Southern Copper（SCCO）/ 江西铜业（600362）/ 紫金矿业（601899）直接受益。</div>
+        <div class="ticker">📌 关联标的：FCX / SCCO / 600362 江西铜业 / 601899 紫金矿业 / COPX（铜矿 ETF）— 关税驱动结构性受益</div>
+        <div class="source">来源：<a href="https://tradingeconomics.com/commodity/copper" target="_blank">Trading Economics</a> · <a href="https://mining.com.au/copper-surges-over-9-as-trump-imposes-us-import-tariffs/" target="_blank">Mining.com.au</a> · <a href="https://www.memesita.com/copper-ending-year-bang-prices-surging-15/" target="_blank">Memesita</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">原油</span>
+        <h4>Brent $90.24 / WTI $80.97——原油全年领涨大宗商品，地缘溢价持续</h4>
+        <p>Brent 12/31 收 <strong>$90.24</strong>/桶（+7.02%），WTI 收 <strong>$80.97</strong>/桶（+6.04%）。全年原油成为大宗商品最大赢家——Brent 和 WTI 均创 2021 年以来最大年度涨幅。驱动：中东地缘风险（霍尔木兹/红海航运安全）+ OPEC+ 产量纪律 + 俄乌战争溢价。EIA STEO 预测 2027 全球需求增加 <strong>190 万桶/日</strong>。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>油价高位持续 = 2027 年通胀难退 = Fed 加息底气更足。对 lainy 的映射：三桶油（中石油 601857 / 中石化 600028 / 中海油 600938）受益于高油价；XOM/CVX 也受益。但高油价对航空（JETS）、消费（XLY）是逆风。</div>
+        <div class="ticker">📌 关联标的：Brent / WTI / 601857 中国石油 / 600028 中国石化 / 600938 中海油 / XOM — 高油价受益上游能源股</div>
+        <div class="source">来源：<a href="https://invezz.com/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains/" target="_blank">Invezz</a> · <a href="https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece" target="_blank">The Hindu BusinessLine</a> · <a href="https://www.eia.gov/outlooks/steo/" target="_blank">EIA</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [矿山开采 — FCX/SCCO/紫金] → 中游 [冶炼/精炼 — 江西铜业/铜陵有色] → 下游 [制造/电力/新能源] — 当前受益环节：上游铜矿（关税推高国内溢价）+ 上游油气（地缘溢价持续）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>欧洲 LNG 禁令 · 美国天然气转型年</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">天然气/LNG</span>
+        <h4>2027 美国天然气「转型年」：Goldman Sachs 预测 + 欧洲 LNG 禁令推升需求</h4>
+        <p>CNBC 报道 Goldman Sachs Daan Struyven 指出 <strong>2027 是美国天然气转型年</strong>——发电需求超过 LNG 增长。同时欧洲对俄 LNG 禁令 1/1 生效 = 欧洲必须找替代供应 = 美国 LNG 出口商订单爆满。Aramco 1 月签署了每年 <strong>200 万吨</strong>美国 LNG 长期协议。Halliburton 赢得 Aramco Jafurah 油田服务合同。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>美国天然气 = 2027 年全球能源格局的核心变量。欧洲 LNG 禁令 + 美国出口产能扩张 = Henry Hub 价格可能上行。对 lainy 的映射：Cheniere Energy（LNG）/ 新奥股份（600803）/ 广汇能源（600256）受益于全球 LNG 贸易流重构。</div>
+        <div class="ticker">📌 关联标的：LNG（Cheniere）/ 600803 新奥股份 / 600256 广汇能源 / XLE（能源 ETF）— LNG 结构性收紧受益</div>
+        <div class="source">来源：<a href="https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html" target="_blank">CNBC</a> · <a href="https://www.oilandgasmiddleeast.com/news/oil-gas-middle-east-2026-year-in-review" target="_blank">Oil &amp; Gas Middle East</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">原油/OPEC</span>
+        <h4>OPEC+ 2027 展望：产量纪律维持，EIA 预测全球需求 +190 万桶/日</h4>
+        <p>EIA 12 月 Short-Term Energy Outlook 预测 2027 全球石油需求增长 <strong>190 万桶/日</strong>。OPEC+ 在经历 2026 年产量降至历史新低（21.5 百万桶/日，占全球 21%）后，2027 面临需求反弹但炼化瓶颈。UAE 突然退出 OPEC 事件仍在消化中。中东地缘风险（霍尔木兹/红海）持续为油价提供溢价。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>OPEC+ 在 2026 年用减产守住了油价底线，2027 年如果需求真的 +190 万桶/日，OPEC+ 可能逐步恢复产量。但 UAE 退出 = OPEC 内部分裂信号。对 lainy：油价中枢在 $80-90 可能在 2027 年持续——三桶油利润稳，但不会有 2022 $120 的超级周期。</div>
+        <div class="ticker">📌 关联标的：601857 中国石油 / 600938 中海油 / XOM / CVX / OPEC 油价 — 上游能源股利润稳定</div>
+        <div class="source">来源：<a href="https://www.eia.gov/outlooks/steo/" target="_blank">EIA</a> · <a href="https://archive.is/T9PaX" target="_blank">CNBC (archive)</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [油气开采 — 三桶油/XOM/CVX] → 中游 [LNG 运输/炼化] → 下游 [电力/工业/新能源] — 当前受益环节：上游 LNG 出口（欧洲禁俄→美国 LNG 替代）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>2026 年终收官 · 四大市场</small></h2>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/31 收盘）— S&amp;P 500 <strong>-0.90%</strong> 至 7,265.61 / 纳指 <strong>-0.96%</strong> 至 24,493.17 / 全年 S&amp;P +6%</h4>
+      <p>美股以 4 天连跌结束 2026 年。S&amp;P 500 全年涨幅仅 <strong>+6%</strong>，为 3 年来最差。纳指全年 +5.4%。最后一天所有 11 个板块收跌。CNBC 称这是「bumpy 2026」的终点。Trading Economics 显示 US Top 500 Index 收 7,294 点。年末抛售主因：Fed 鹰派纪要 + 铜关税不确定性 + 年末再平衡。</p>
+      <p><b>2027 关注：</b>1/6 CES 催化 + 1 月非农 + Fed 1 月会议（预计维持利率不变但鹰派措辞）。年末 4 连跌可能是 1 月反弹的前奏。</p>
+      <div class="source">来源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank">CNBC</a> · <a href="https://www.nasdaq.com/articles/stock-market-news-dec-31-2026" target="_blank">Nasdaq</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html" target="_blank">Yahoo Finance</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股（12/31 收盘 — 2026 年终收官）— 恒指 <strong>+0.22%</strong> 至 22,773.48 / 全年 <strong>-11.1%</strong> / 恒科全年 <strong>-36%</strong></h4>
+      <p>恒指最后交易日微涨收 22,773 点，全年 -11.1%（2025 年底 25,630 → 22,773）。恒生科技指数全年暴跌 <strong>-36%</strong>。年末亮点：AI 医疗股（Insilico Medicine +11%）+ 铜股（江西铜业 +7%）领涨。Lenovo 是恒科蓝筹中唯一全年翻倍的标的。</p>
+      <p><b>2027 关注：</b>HBM/AI 芯片主题可能持续支撑半导体板块；恒科 -36% 后低估值吸引值可能显现。关注南向资金流向。</p>
+      <div class="source">来源：<a href="https://longbridge.com/en/news/310141180" target="_blank">Longbridge</a> · <a href="https://longbridge.com/en/news/310164584" target="_blank">Longbridge (2026 Closing)</a> · <a href="https://mlq.ai/news/hang-seng-ends-2026-down-11-after-two-up-years-asx-200-gains-32/" target="_blank">MLQ.ai</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股（12/31 收盘 — 2026 年终收官）— 沪指 <strong>+0.76%</strong> 至 3,610.97 / 全年 <strong>-9%</strong> / 创业板全年 <strong>-30%+</strong></h4>
+      <p>A 股年末最后交易日三大指数集体收涨，沪指收复 3,600 点。但全年表现：沪指 -9%、深成指 -22%、创业板 -30%+。SASAC 稳定信号 + AI 安全 + 铜关税板块领涨年末行情。北京 50 指数涨 2.43%。2026 年 A 股结构性机会在 AI 安全、铜、非银金融。</p>
+      <p><b>2027 关注：</b>两会 3 月初召开 → 政策预期可能驱动 1-2 月反弹。消费税调整（小汽车/摩托车/珠宝）1 月起生效。以旧换新补贴延长至 2027 年（不含手机/燃油车）。</p>
+      <div class="source">来源：<a href="https://longbridge.com/en/news/310156389" target="_blank">Longbridge</a> · <a href="https://longbridge.com/en/news/310163576" target="_blank">Longbridge</a> · <a href="https://orientink.substack.com/p/amid-recent-sasac-stabilization-signals" target="_blank">OrientInk</a></div>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/30 收盘 — 2026 年终收官）— KOSPI <strong>-1.16%</strong> 至 5,177.80 / 全年 <strong>+22.9%</strong> / 从 6 月峰值 9,000 回撤 43%</h4>
+      <p>KOSPI 全年 +22.9%（22.87%），上半年暴涨 101% 破 9,000，下半年在芯片股波动中回撤 38.92%。12/30 最后交易日 Samsung（005930）-2.76%、SK Hynix（000660）-2.85%。KOSDAQ 全年 +2.27% 至 779.11。86 天 3%+ 波动日——2026 年韩股波动率为历史之最。</p>
+      <p><b>2027 关注：</b>HBM4E 量产 + Samsung-Broadcom 合作 + NVIDIA SEMCO 投资 = 韩国半导体基本面持续。但 KOSPI 从 9000 回撤 43% = 估值已消化大部分。2027 韩股可能先抑后扬。</p>
+      <div class="source">来源：<a href="https://en.sedaily.com/society/2026/12/31/kospi-ends-2026-at-517780-up-229-percent-for-the-year" target="_blank">Seoul Economic Daily</a> · <a href="https://www.ajupress.com/view/20261230153343505" target="_blank">Aju Press</a> · <a href="https://en.sedaily.com/market/2026/12/30/kospi-hits-9000-then-slides-to-4600s-chip-heavy-retail" target="_blank">Seoul Economic Daily</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>以旧换新延长 · 白酒触底 · 奢侈品收缩</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">以旧换新</span>
+        <h4>中国延长消费以旧换新补贴至 2027 全年——但剔除手机和燃油车</h4>
+        <p>12/29 Reuters 报道，中国宣布消费以旧换新补贴方案延长至 <strong>2027 年</strong>全年，以支持家庭消费。但手机和燃油车被排除在外——意味着补贴集中在家电、电动车、家居等品类。这对 2027 年消费板块是结构性利好，但手机产业链（苹果供应链/小米）不直接受益。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>以旧换新延长 = 2027 年家电/电动车/家居消费有政策托底。对 lainy：① 家电龙头（美的 000333 / 海尔 600690 / 格力 000651）受益；② 电动车（比亚迪 002594 / 理想 LI）补贴延续；③ 手机被排除 = 苹果供应链短期没有政策红利。</div>
+        <div class="ticker">📌 关联标的：000333 美的 / 600690 海尔 / 002594 比亚迪 / LI 理想汽车 — 以旧换新延长受益</div>
+        <div class="source">来源：<a href="https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/" target="_blank">Reuters</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag biz">白酒</span>
+        <h4>中泰证券 2027 白酒策略：去库存后触底——推荐贵州茅台等龙头</h4>
+        <p>中泰证券 2027 白酒策略报告指出行业正在「去库存后触底」。截至 12/5 飞天批发价 <strong>1,675 元/瓶</strong>（原箱 1,695 元）。报告推荐贵州茅台（600519）等龙头。白酒板块 2026 年全年承压，但去库存完成后 2027 可能迎来估值修复。同时，白酒巨头加速布局直营电商——汾酒 12/6 宣布自营线上商城。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>白酒是 lainy 关注的消费核心。2026 年白酒板块全年承压 = 基数低 = 2027 弹性大。飞天批发价 1,675 元 = 企稳信号。如果 2027 春节消费数据超预期，白酒可能有脉冲行情。</div>
+        <div class="ticker">📌 关联标的：600519 贵州茅台 / 000858 五粮液 / 600809 山西汾酒 — 白酒触底反弹主题</div>
+        <div class="source">来源：<a href="https://news.futunn.com/en/post/1008346239/zhongtai-securities-2027-baijiu-strategy-bottoming-out-after-clearance-recommend" target="_blank">Futu News</a> · <a href="https://www.vinetur.com/en/20261228114224/chinas-baijiu-giants-expand-direct-sales-through-apps-and-online-stores.html" target="_blank">Vinetur</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag biz">奢侈品</span>
+        <h4>Luxury 在中国：2026 年门店净减 14 家——Bernstein 数据显示行业收缩持续</h4>
+        <p>CNA 评论文章引用 Bernstein 数据：2026 年中中国大陆奢侈品门店较 2024 年净减 <strong>14 家</strong>（-2%）。奢侈品消费者从 2022 年的 4 亿缩减至 2026 年的 <strong>3.15 亿</strong>。Kering CEO 公开道歉并承诺赢回客户。评论指出「Luxury needs to shrink or die in new China」——要么收缩求生，要么死亡。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>奢侈品在中国连续两年收缩 = 结构性问题不是周期性。对 lainy：LVMH/Kering/爱马仕的中国增长故事在 2027 可能继续承压。但国内高端消费品牌（茅台/安踏/李宁）可能在奢侈品退出后承接部分高端消费需求。</div>
+        <div class="ticker">📌 关联标的：LVMH.PA / KER.PA / RMS.PA — 奢侈品中国承压，关注国内替代品牌</div>
+        <div class="source">来源：<a href="https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846" target="_blank">CNA</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原材料 — 锂/铜/铝] → 中游 [制造 — 电池/家电/食品加工] → 下游 [渠道 — 电商/超市/餐饮] — 当前受益环节：以旧换新补贴品类（家电/电动车），受损环节：奢侈品（中国门店收缩）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>新年第一天</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">英国新年荣誉</span>
+        <h4>2027 新年荣誉名单：Wallace &amp; Gromit 创作者 Nick Park 获骑士勋章 · F1 Lando Norris 上榜</h4>
+        <p>BBC 报道 2027 新年荣誉名单：Wallace &amp; Gromit 创作者 Nick Park 获骑士勋章，Strictly Come Dancing 评委 Shirley Ballas 获 MBE，F1 车手 Lando Norris 也在名单中。这是英国年度传统——在新年表彰艺术、体育、科学领域的杰出贡献者。</p>
+        <div class="why">🦞 <b>花边点评：</b>Nick Park 爵士——终于！Wallace &amp; Gromit 是英国文化输出中最有辨识度的 IP 之一，从 1989 年到现在 38 年。Lando Norris 上榜说明 F1 在英国的文化地位持续上升。lainy 如果喜欢 Wallace &amp; Gromit 的动画，这算是个暖心新闻。</div>
+        <div class="source">来源：<a href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go" target="_blank">BBC News</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag fun">维也纳新年音乐会</span>
+        <h4>维也纳爱乐 2027 新年音乐会 1/1 传统演出——Strauss 家族永恒经典</h4>
+        <p>1 月 1 日维也纳爱乐乐团在金色大厅举行传统新年音乐会，演奏 Strauss 家族经典曲目。BBC 同日公布新年电视节目表，包含 The Traitors、Doctor Foster、Gladiators 等节目。Paramount+ 也宣布 1 月上新内容，包含大量体育赛事直播。</p>
+        <div class="why">🦞 <b>轻松一下：</b>新年第一天最好的仪式感就是维也纳音乐会——每年 11 亿观众、90+ 国家转播。lainy 如果今天想找点背景音乐，Strauss 的《蓝色多瑙河》是不二之选。</div>
+        <div class="source">来源：<a href="https://www.wincalendar.com/Calendar/Date/January-1-2027" target="_blank">WinCalendar</a> · <a href="https://cwibc.co.id/en/bbc-new-year-tv-lineup" target="_blank">BBC Lineup</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8B0D5"><span class="emoji">🎨</span> 科技花边 <small>一条就好</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">比特币</span>
+        <h4>比特币年末反弹至 $51,740——Waystone 量子升级妥协催化 26 日新高，但全年 -42%</h4>
+        <p>12/31 比特币因 Waystone 后量子升级方案达成妥协而单日跳涨 <strong>6.7%</strong> 破 $51,000，触及 26 日新高 <strong>$51,740</strong>。但全年仍跌 <strong>-42%</strong> 至 $50,858，为 2022 以来最大年度跌幅。Invezz 总结：2026 年加密货币的叙事从「数字黄金」变成了「监管+技术争议」。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>Waystone 升级是比特币网络向后量子计算时代迁移的关键一步——如果量子计算机破解了当前加密算法，比特币的安全性将归零。开发者达成妥协 = 比特币网络有了「后量子保险」。但 -42% 年度跌幅说明市场仍在消化监管压力。对 lainy：加密货币在 2027 年可能仍是高波动资产，配置比例不宜过高。</div>
+        <div class="source">来源：<a href="https://www.cryptotimes.io/2026/12/31/bitcoin-price-crosses-51k-waystone-quantum-upgrade-plan-fuels-year-end-btc-rally/" target="_blank">CryptoTimes</a> · <a href="https://bsc.news/news/bitcoin-btc-price-back-over-50000-year-end" target="_blank">BSCN</a> · <a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-hit-26-day-110245645.html" target="_blank">Yahoo Finance</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
