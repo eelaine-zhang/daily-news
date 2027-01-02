@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日不错过新闻 · 2027-01-02</title>
+<style>
+  :root {
+    --bg: #F8F6EE; --card: #FFFFFF; --card-hover: #FBF9F2; --border: #E3D7C7;
+    --text: #4A4640; --text-dim: #A79F92; --accent: #D5A0A2; --accent-soft: #D5A0A218;
+    --hbm: #D4A64A; --geo: #A9BACB; --macro: #B7C0A3; --biz: #C9A0B6; --fun: #D4B79C;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Noto Sans CJK SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { padding: 28px 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dim); letter-spacing: 0.08em; text-transform: uppercase; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 36px; margin: 12px 0 6px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { color: var(--text-dim); font-size: 15px; }
+  .tldr { background: linear-gradient(135deg, var(--accent-soft), transparent); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin: 24px 0 36px; }
+  .tldr h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+  .tldr ul { margin: 0; padding-left: 20px; }
+  .tldr li { margin: 4px 0; }
+  section { margin-bottom: 56px; }
+  .section-title { display: flex; align-items: baseline; gap: 10px; font-size: 20px; margin: 0 0 18px; padding-left: 12px; border-left: 4px solid var(--accent); padding-bottom: 4px; }
+  .section-title .emoji { font-size: 22px; }
+  .section-title small { font-size: 12px; color: var(--text-dim); font-weight: normal; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; transition: background 0.15s; }
+  .card:hover { background: var(--card-hover); }
+  .card h4 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; font-weight: 600; }
+  .card p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; line-height: 1.7; }
+  .card .why { margin-top: 14px; padding: 12px 14px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; font-size: 13px; }
+  .card .ticker { margin-top: 6px; font-size: 13px; color: var(--accent); }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; letter-spacing: 0.05em; vertical-align: middle; }
+  .tag.hbm { background: #D4A64A18; color: var(--hbm); }
+  .tag.geo { background: #A9BACB18; color: var(--geo); }
+  .tag.macro { background: #B7C0A318; color: var(--macro); }
+  .tag.biz { background: #C9A0B618; color: var(--biz); }
+  .tag.fun { background: #D4B79C18; color: var(--fun); }
+  .source { font-size: 12px; color: var(--text-dim); }
+  .source a { color: var(--text-dim); text-decoration: none; border-bottom: 1px dotted var(--border); }
+  .source a:hover { color: var(--text); }
+  .market-block { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .market-block h4 { margin: 0 0 6px; font-size: 15px; }
+  .market-block p { margin: 0; font-size: 13px; color: var(--text); }
+  .chain-link { margin-top: 12px; padding: 8px 12px; background: #1a1f2a; border-radius: 6px; font-size: 12px; color: var(--text-dim); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-dim); font-size: 13px; text-decoration: none; margin-bottom: 16px; padding: 6px 12px; border-radius: 6px; }
+  .back-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .back-link .arrow { font-size: 16px; }
+  .card b, .card strong { color: var(--accent); font-weight: 600; }
+  .market-block b, .market-block strong { color: var(--hbm); }
+  .tldr { box-shadow: 0 2px 8px rgba(74, 70, 64, 0.04); border-left: 4px solid var(--macro); }
+  .tldr h3 { color: var(--macro); }
+  .tldr li b { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 13px; text-align: center; }
+  .footer-note { margin-top: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span><span>🦞 龙虾老师 · 每日不错过新闻</span></div>
+    <h1>2027 年 1 月 2 日</h1>
+    <div class="subtitle">周六 · Asia/Hong_Kong · 新年第一期 · 给 lainy 的每日简报</div>
+  </header>
+
+  <div class="tldr">
+    <h3>⚡ 今日三句话</h3>
+    <ul>
+      <li><b>存储双雄炸裂：</b>Samsung + SK Hynix 2026 Q4 合计运营利润约 230 万亿韩元（全年 665 万亿），SK Hynix 运营利润率 80.8%——连 TSMC 都羡慕。2027 年股东回报预计达 285 万亿韩元。</li>
+      <li><b>华尔街 2027 预测：</b>Goldman 将衰退概率从 15% 上调至 20%；JPMorgan 认为油价可能跌破 $60（2026 年峰值 $120）；Fed 1 月议息仍是焦点，通胀与加息博弈继续。</li>
+      <li><b>俄乌停火松动：</b>新年 48 小时停火期间双方交换 1,400 名战俘，但停火已出现裂痕；美国考虑恢复对伊朗军事行动，2027 地缘五大火药桶待爆。</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D5A0A2"><span class="emoji">💾</span> AI &amp; 芯片产业链 <small>存储双雄爆赚 · 2027 芯片前瞻</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">Samsung × SK Hynix Q4 财报</span>
+        <h4>Samsung 与 SK Hynix 2026 Q4 合计运营利润约 230 万亿韩元创纪录——全年 665 万亿，7.3 倍暴增</h4>
+        <p>据 FnGuide 共识数据（1/2），Samsung Electronics 2026 Q4 预估营收 <strong>217 万亿</strong>韩元（同比 +131.3%），运营利润 <strong>126.3 万亿</strong>韩元（同比 +529.1%）——史上首次单季营收破 200 万亿。SK Hynix Q4 预估营收 <strong>127.8 万亿</strong>韩元（+289.3%），运营利润 <strong>103.3 万亿</strong>韩元（+438.8%），运营利润率高达 <strong>80.8%</strong>。两家合计 2026 全年运营利润 <strong>664.7 万亿</strong>韩元，较 2025 年增长 <strong>7.3 倍</strong>。驱动因素：HBM 价格飙升带动 conventional DRAM 和 NAND 跟涨，AI 数据中心需求持续。</p>
+        <p>三星内存业务 Q4 单体利润 95.1 万亿（DRAM）+ 30.5 万亿（NAND），合计 125.6 万亿——比三星全公司利润还多 1.6 万亿。但手机业务亏损翻倍至 1.3 万亿，代工业务亏损 1.5 万亿。SK Hynix 方面，HBM4 量产 + 企业级 SSD 需求推升 Q4 DRAM 均价 +9.3%、NAND 均价 +11%。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>这是 AI 硬件产业链 2026 年最核心的财报数据。SK Hynix 运营利润率 80.8%——每卖 100 韩元留下 81 韩元利润，连 TSMC 董事长 C.C. Wei 都说「羡慕」（TSMC 毛利率 67-68%）。对 lainy 的金融视角：① 内存厂正在以「AI 税」的方式抽走整条产业链最大一块利润；② 但风险信号也在——Kiwoom Securities 预测 NAND Q1 转跌、DRAM Q2 转跌，内存价格拐点可能比预期更早到来；③ 两家 2027 年股东回报预计达 <strong>285 万亿</strong>韩元（三星 160.7 万亿 + SK Hynix 124.1 万亿），同比 +35%。</div>
+        <div class="ticker">📌 关联标的：005930.KS 三星电子 / 000660.KS SK Hynix / 000938 紫光股份（国产替代情绪）/ SMH（半导体 ETF）— 存储双寡头当前暴利，但价格拐点预警 Q1-Q2</div>
+        <div class="source">🔗 Source: <a href="https://en.sedaily.com/business/2027/01/02/samsung-sk-hynix-set-another-record-in-q4" target="_blank">Seoul Economic Daily</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">TSMC 2027 资本开支</span>
+        <h4>TSMC 计划 2027 年资本开支创纪录 $800 亿——亚利桑那 + 德州工厂并进</h4>
+        <p>据 Fortune 报道，TSMC 2027 年资本开支计划达 <strong>$800 亿</strong>美元创纪录，涵盖亚利桑那州和德州工厂扩建。同时 NVIDIA 计划投资 <strong>$68 亿</strong>美元扩大三星电机（SEMCO）AI 芯片基板产能。Broadcom 承诺最高 <strong>$1370 亿</strong>美元客户融资（近 90% 绑定单一客户），NVIDIA 为 OpenAI 数据中心租赁担保 <strong>$1050 亿</strong>美元——AI 军备竞赛进入「co-signer」时代。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>TSMC $800 亿 capex = 2026 全球半导体行业总营收接近 $1 万亿（WSTS 原预计 2030 年才到），AI 把时间表提前了 4 年。但更值得关注的信号：NVIDIA 和 Broadcom 正在变成 AI 基建的「担保人」——NVIDIA 为 OpenAI 担保 $1050 亿，Broadcom 为单一客户担保 $1230 亿。这意味着 AI 资本开支的「信贷风险」正在向芯片巨头集中。如果 AI 需求放缓，这些担保会变成巨额坏账。</div>
+        <div class="ticker">📌 关联标的：TSM（TSMC）/ NVDA / AVGO / ASML（SK Hynix 订购 $69 亿 DUV 设备）— TSMC 扩产利好上游设备商，但 AI 担保链风险需关注</div>
+        <div class="source">🔗 Source: <a href="https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/" target="_blank">Fortune</a> · <a href="https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2027-01-01" target="_blank">Distill Intelligence</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">2027 芯片前瞻</span>
+        <h4>2027 芯片展望：ASIC 出货量将超越 GPU · 内存涨势面临三大变数</h4>
+        <p>AIBase 分析师吴晋蓉认为：① 全球半导体营收 2026 年已达近 $1 万亿（原预期 2030 年）；② TSMC 2nm 五厂同开（新竹 2 + 高雄 3），月产能年底达 20 万片，但 NVIDIA Vera Rubin 仍用 3nm 省成本——2nm 单项目开发费可达 $10 亿；③ Amazon Trainium 4 将对外销售，ASIC 出货量 2027 年有望超越 GPU；④ 内存价格从 2025 至今涨超 10 倍，毛利率 84-86% 连 TSMC 都追不上，但三大变数可能终结涨势：CXMT 扩产（每年+10 万片）、AMD 收购内存创业公司（HBM 数据转存 NAND）、Qualcomm C2 芯片用 DDR 接近 HBM 性能（省 1/3 DRAM）。</p>
+        <div class="why">🦞 <b>读给你听：</b>这是 lainy 最该关注的 2027 芯片行业框架。核心矛盾：「AI 需求推高内存价格 → 手机/PC 被挤压（小米出货量 -20-30%）→ 消费电子需求下降 → 内存需求结构性走弱」。三大变数如果同时兑现，2027 下半年内存价格可能迎来拐点。另外 ASIC > GPU 这个趋势意味着：Amazon/Google/微软的「自研芯片」正在侵蚀 NVIDIA 的垄断地位——但好消息是 ASIC 也是 TSMC 代工，台积电的饼反而更大了。</div>
+        <div class="ticker">📌 关联标的：TSM（TSMC，2nm 独占）/ AMZN（Trainium 外卖）/ GOOGL（TPU v8-10）/ QCOM（C2 芯片省 DRAM）— ASIC 趋势利好 TSMC，利空 NVDA 垄断定价权</div>
+        <div class="source">🔗 Source: <a href="https://news.aibase.com/flash/584231819251316955" target="_blank">AIBase</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [硅片/设备 — SUMCO/ASML] → 中游 [代工 — TSMC 2nm / 三星 / Intel] → 下游 [AI 芯片 — NVDA/AVGO/ASIC] → 终端 [云厂 — MSFT/GOOG/AMZN] — 当前受益环节：中游 TSMC（2nm 独占）+ 上游内存（暴利但拐点预警 Q1-Q2）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#A9BACB"><span class="emoji">🌍</span> 国际局势 <small>俄乌停火松动 · 美伊再起</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">俄乌</span>
+        <h4>俄乌新年 48 小时停火期间交换 1,400 名战俘——但停火已现裂痕，和平谈判仍遥远</h4>
+        <p>俄乌双方在新年 48 小时停火（12/31-1/2）期间完成了 <strong>1,400 名</strong>战俘交换——这是冲突以来规模最大的战俘交换之一。但 Open Magazine 报道，停火已出现裂痕，双方互相指责对方违反停火协议。普京与 Trump 讨论了一月和平谈判的可能性，但 CFR（对外关系委员会）12 月评估将俄乌战争列为 2027 年首要安全关切。Reuters 年度分析称世界处于「未结束的战争与脆弱停火」状态。</p>
+        <div class="why">🦞 <b>市场含义：</b>1,400 人交换是积极信号，但停火「fraying」说明双方仍在试探。对 lainy：如果 1 月和平谈判启动，地缘溢价将快速回落——Brent 可能从 $90 跌向 $70-80 区间，黄金避险需求减弱，但欧洲天然气价格可能回升（俄气恢复供应预期）。关注点：Trump 上台后对俄态度是否软化 → 软化则乌克兰压力大，但油价回落利好全球通胀降温。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / 601857 中国石油 / XLE 能源 ETF / GLD 黄金 — 和谈推进则油价回落、黄金承压</div>
+        <div class="source">🔗 Source: <a href="https://openthemagazine.com/world/trump-china-russia-and-the-world-five-geopolitical-flashpoints-to-watch-in-2027" target="_blank">Open Magazine</a> · <a href="https://www.europesays.com/3470261/" target="_blank">Europe Says</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag geo">美伊</span>
+        <h4>华盛顿考虑恢复对伊朗军事行动——2027 五大地缘火药桶</h4>
+        <p>据 Global Affairs Briefing（1/1），美国正在考虑恢复对伊朗的军事打击。2026 年美伊战争期间伊朗曾封锁霍尔木兹海峡，Brent 飙至 <strong>$120</strong>/桶（4 月峰值），美国汽油价格超 $4/加仑持续超三个月。Open Magazine 列出 2027 五大火药桶：① 俄乌战争 ② 美伊冲突 ③ 中美科技/贸易战 ④ 台海局势 ⑤ 中东（加沙/胡塞）。Chatham House 指出民主党控制国会后将加强对 Trump 外交政策的审查。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>2026 年的教训——霍尔木兹封锁直接把油价打到 $120，全球通胀重回危险区。2027 年如果美伊再起，油价 $100+ 可能不是短暂峰值而是新常态。但 JPMorgan 的反面预测：如果军事紧张缓和 + 美洲增产 150 万桶/日 + 亚洲替代需求粘性减弱，油价可能跌破 $60。两种情景差距极大，地缘政治是 2027 最大的不确定性来源。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / XOM 埃克森美孚 / 600028 中国石化 / JETS 航空 ETF — 冲突升级利好油价，缓和利好航空/消费</div>
+        <div class="source">🔗 Source: <a href="https://nicholaskondisenko.substack.com/p/global-affairs-briefing-1-january" target="_blank">Global Affairs Briefing</a> · <a href="https://www.europesays.com/3482269/" target="_blank">Europe Says</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [原油开采 — 沙特阿美/伊朗NIOC] → 中游 [航运 — 霍尔木兹/红海] → 下游 [炼化 — 中石化/ExxonMobil] — 当前关键变量：美伊是否再冲突将决定油价方向</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B7C0A3"><span class="emoji">📈</span> 宏观 &amp; 市场 <small>2027 华尔街预测 · Fed 1 月议息</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag macro">Goldman Sachs</span>
+        <h4>Goldman Sachs 将 2027 年衰退概率从 15% 上调至 20%——AI 投资回落是最大风险</h4>
+        <p>Goldman Sachs 首席美国经济学家 David Mericle 12/31 致客户报告中将 12 个月衰退概率从无条件平均的 15% 上调至「仍然较低的 <strong>20%</strong>」。理由：金融条件收紧 + AI 投资潜在回落风险。但 Goldman 认为 AI 对美国 GDP 增长贡献「低于市场预期」，因此直接经济渠道冲击有限；且如果 AI 支出回落意味着通胀压力缓解，Fed 可以降息对冲。JPMorgan 资管 Bob Michele 则给出了「现实意外场景」：通胀的三大驱动（关税、油价、AI 商品）可能转为通缩力量——如果油价跌 + 关税影响消退 + AI 投资中期选举后放缓，通胀压力将减轻。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>两家顶级投行的 2027 剧本截然不同。Goldman 担心 AI 投资回落引发衰退（20% 概率不算高但值得关注），JPMorgan 则认为通胀可能意外消退。对 lainy 的配置框架：如果 Goldman 对了 → 防御资产（黄金/国债/红利股）受益；如果 JPMorgan 对了 → 风险资产（科技/消费/新兴市场）受益。当前市场共识偏向 JPMorgan 情景，但 20% 的衰退概率不算低——保持一定防御仓位是合理的。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ / GLD 黄金 / 513130 港股通科技ETF / 601318 中国平安（低估值防御）— 通胀降温利好科技，衰退利好黄金</div>
+        <div class="source">🔗 Source: <a href="https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/" target="_blank">Fortune</a> · <a href="https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy" target="_blank">The Guardian</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag macro">Fed 1 月议息</span>
+        <h4>Fed 1 月议息会议在即——加息周期是否继续？Warsh 主席走「鹰派路线」</h4>
+        <p>Fed 12 月纪要显示一致加息至 <strong>4-4.25%</strong>，几乎所有官员支持 2027 年继续加息。新任主席 Kevin Warsh（Trump 提名）出人意料地「鹰派」，FOMC 加息激怒白宫。最新初请失业金数据微幅加强了 2027 年 1 月加息的理由。Seeking Alpha 1 月展望指出：短期关键变量是通胀数据和 Fed 1 月决定。Guardian 报道多家机构下调了 S&amp;P 500 2027 目标——摩根大通 8200 点（已下调 500 点），但隐含仍有上涨空间。</p>
+        <div class="why">🦞 <b>龙虾老师的解读：</b>Warsh 上台前市场预期他是 Trump 的「低利率盟友」，结果反手加息——这是 2026 年最大的宏观意外之一。2027 年 1 月如果再加息，对港股和 A 股影响有限（中国货币政策独立），但美债收益率上行会继续压制科技股估值。对 lainy：关注 1 月 FOMC 的措辞——如果从「持续加息」转向「观望」，那就是风险资产的反转信号。</div>
+        <div class="ticker">📌 关联标的：SPY / QQQ / 513130 港股通科技ETF / 511260 国债ETF — 加息利好银行股（601398 工商银行），利空高估值科技</div>
+        <div class="source">🔗 Source: <a href="https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html" target="_blank">LiveMint</a> · <a href="https://seekingalpha.com/article/4981101-january-2027-monthly" target="_blank">Seeking Alpha</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [利率/油价] → 中游 [风险偏好/资金流向] → 下游 [资产配置 — 股/债/金/油] — 当前关键变量：Fed 1 月议息结果将决定 Q1 方向</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#B8A07E"><span class="emoji">🪙</span> 大宗商品 <small>2026 年终盘点 · 2027 展望</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag hbm">2026 商品复盘</span>
+        <h4>2026 大宗商品年终：原油领涨 +48% · 黄金全年 -17% · 铜创历史新高</h4>
+        <p>据 Business Standard / Reuters（1/1），2026 年大宗商品表现分化剧烈：<br>
+• <b>原油：</b>Brent 全年涨 <strong>+48%</strong>、WTI <strong>+41%</strong>，2021 年以来最大年涨幅。伊朗战争期间 Brent 4 月峰值 <strong>$160</strong>/桶（史上最高），随后回落至年底 <strong>$90</strong>。<br>
+• <b>贵金属：</b>黄金从 1 月纪录高点 $5,594 跌至年底 <strong>$3,576</strong>，全年跌约 <strong>-17%</strong>。白银 <strong>$42.15</strong>。Fed 鹰派加息 + 美元走强打压。<br>
+• <b>铜：</b>LME 铜全年涨 <strong>+10%+</strong>，12/31 Trump 15% 精炼铜关税消息单日飙升 <strong>9-15%</strong>，年底 <strong>$12,238</strong>/吨。AI 需求 + 供给中断双驱动。<br>
+• <b>农产品：</b>El Niño 天气推高棉花、棕榈油、大豆、糖价格。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>2026 年大宗的核心叙事是「地缘溢价 + AI 需求 vs 加息压力」。原油涨 48% 直接推升全球通胀，黄金跌 17% 说明加息环境下避险资产也不安全。铜是唯一「AI + 地缘」双驱动的品种。对 2027 年：Saxo Bank 的 Ole Hansen 说「美元走强、中东无和平、El Niño、政府继续举债」——又一个波动年。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / COMEX 黄金 $3,576 / LME 铜 $12,238 / GLD / SLV / COPX — 2027 关注铜（AI 需求）和原油（地缘溢价是否消退）</div>
+        <div class="source">🔗 Source: <a href="https://www.business-standard.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-126123100202_1.html" target="_blank">Business Standard / Reuters</a> · <a href="https://uk.finance.yahoo.com/news/january-effect-could-gold-copper-080832723.html" target="_blank">Yahoo Finance</a></div>
+      </div>
+
+      <div class="card">
+        <span class="tag hbm">2027 商品展望</span>
+        <h4>2027 大宗商品展望：黄金和铜可能领涨——EIA 预测 Brent 均价 $85 回落</h4>
+        <p>EIA 12 月 STEO 报告预测：① 2027 年 Brent 均价 <strong>$85</strong>/桶（因中东产量恢复 + 全球库存累积），较 2026 年底 $90 下行；② 美国汽油零售均价 <strong>$3.52</strong>/加仑；③ 全球油需 2027 增 <strong>190 万</strong>桶/日（2026 年减 230 万桶/日）；④ 美国 LNG 出口 2027 年达 <strong>19.2 Bcf/d</strong>（+27% vs 2025）。Euronews 1/1 分析认为「January Effect」可能利好黄金和铜——但 Saxo Bank 警告 El Niño 持续将影响农产品。</p>
+        <div class="why">🦞 <b>龙虾老师说：</b>EIA 预测 Brent $85 是基于「中东供应恢复 + 库存累积」的基准情景。但如果美伊再起（见国际局势板块），这个预测就作废。铜的 2027 叙事更确定：AI 数据中心 + 电动车 + Trump 关税 = 铜价易涨难跌。黄金方面，如果 Fed 真的停止加息，$3,500 附近可能是底部——但短期仍受美元压制。</div>
+        <div class="ticker">📌 关联标的：Brent 原油 / LME 铜 / COMEX 黄金 / 600547 山东黄金 / 600362 江西铜业 / FCX Freeport-McMoRan — 铜看好，黄金等 Fed 信号，原油看地缘</div>
+        <div class="source">🔗 Source: <a href="https://www.eia.gov/outlooks/steo/" target="_blank">EIA STEO</a> · <a href="https://www.euronews.com/2027/01/01/january-effect-could-gold-and-copper-lead-markets-higher-in-2027" target="_blank">Euronews</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：贵金属 [金/银 — 山东黄金/紫金/SPDR GLD] / 工业金属 [铜/铝 — Freeport/江西铜业/中铝] / 能源 [油/气 — 中石油/ExxonMobil/壳牌] — 2027 重点看好铜（AI+关税），黄金等 Fed 信号</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C4A77D"><span class="emoji">⚡</span> 能源 <small>EU 俄 LNG 禁令生效 · 2027 展望</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag geo">EU LNG 禁令</span>
+        <h4>欧盟对俄 LNG 禁令 1/1 正式生效——历史性切断与莫斯科能源纽带，但能源账单仍将高企</h4>
+        <p>据 Euronews（1/1），欧盟对俄罗斯液化天然气（LNG）进口的全面禁令于 <strong>1 月 1 日</strong>正式生效。这是继管道天然气之后，欧盟切断与俄罗斯最后一条能源纽带。但分析指出：① 欧洲能源账单仍将高企——替代供应需要时间建设；② S&amp;P Global 预测 1/1 LNG 切断对价格影响有限（因欧洲已大幅减少俄 LNG 进口）；③ 俄罗斯管道天然气进口截止日定在 2027 年 9-11 月。EIA 预测美国 LNG 出口 2027 年达 <strong>19.2 Bcf/d</strong>（+27% vs 2025），三个墨西哥湾沿岸出口设施启动。</p>
+        <div class="why">🦞 <b>市场含义：</b>EU 彻底告别俄罗斯 LNG 是结构性的能源格局重塑。对美国 LNG 出口商（Cheniere Energy）和天然气相关标的（新奥股份 / 广汇能源）是长期利好。但短期天然气价格波动有限——因为欧洲已提前减量。真正需要关注的是 2027 年 9-11 月俄管道气截止日——那才是「最后的切断」。</div>
+        <div class="ticker">📌 关联标的：LNG / NYMEX 天然气 $2.70/MMBtu / 600803 新奥股份 / 600256 广汇能源 / Cheniere Energy (LNG) — 美国 LNG 出口商受益</div>
+        <div class="source">🔗 Source: <a href="https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high" target="_blank">Euronews</a> · <a href="https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/121726-commodities-2027-staggered-russian-gas-lng-bans-pose-varied-risks-for-eu" target="_blank">S&P Global</a></div>
+      </div>
+      <div class="card">
+        <span class="tag geo">原油 2027 展望</span>
+        <h4>原油 2027 展望：JPMorgan 预测可能跌破 $60——EIA 预测均价 $85</h4>
+        <p>2026 年 Brent 全年涨 <strong>+48%</strong>至年底 $90.24，WTI <strong>+41%</strong>至 $80.97。JPMorgan Bob Michele 的「现实意外」预测：如果美洲增产 150 万桶/日 + 亚洲需求替代粘性减弱 + UAE 管道扩容，美国原油可能跌破 <strong>$60</strong>——距 3 月 $120 峰值遥远。但 EIA 基准预测 2027 Brent 均价 <strong>$85</strong>。Business Standard 引用分析师观点：地缘紧张 + 库存枯竭（IEA 称补库需到 2028）限制下行。</p>
+        <div class="why">🦞 <b>读给你听：</b>两种情景差距 $25/桶——这就是 2027 年原油市场的不确定性。对 lainy 的产业链映射：如果 JPMorgan 对了（油价 $60），三桶油利润承压、航空股反弹、通胀降温；如果 EIA 对了（$85），能源股继续赚、通胀粘性持续。关键变量：美伊冲突是否再起 + 美洲增产速度。</div>
+        <div class="ticker">📌 关联标的：Brent $90.24 / WTI $80.97 / 601857 中国石油 / 600028 中国石化 / XOM 埃克森美孚 — 油价方向取决于美伊局势 + 美洲增产</div>
+        <div class="source">🔗 Source: <a href="https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/" target="_blank">Fortune / JPMorgan</a> · <a href="https://www.eia.gov/outlooks/steo/" target="_blank">EIA</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：原油 [OPEC+ → 炼化 → 加油站] / 天然气 [LNG 出口 → 管道气 → 电力] / 新能源 [光伏 → 储能 → 氢能] — 2027 关注美国 LNG 出口扩容 + OPEC+ 产量纪律</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4A64A"><span class="emoji">🏦</span> 股市行情 <small>A 股 / 港股 / 美股 / 韩股</small></h2>
+
+    <div class="market-block">
+      <h4>🇨🇳 A 股（12/31 收盘 — 2026 年终收官）— 沪指 <strong>+0.76%</strong> 至 3,610.97 / 全年 <strong>-9.02%</strong> / 创业板全年 <strong>-30.47%</strong></h4>
+      <p>2026 年 A 股走出「过山车」：上半年科创 50 涨 64%、创业板涨 35%，下半年科技股瓦解 → 全年仅煤炭（<strong>+18.46%</strong>）和银行（<strong>+7.61%</strong>）收红，电子 -12%、通信 -26%。全年仅 888 只个股上涨（16.3%），4,553 只下跌（83.7%）。稳市机制三次写入中央政治局会议/国常会。外资机构 2027 目标：摩根大通沪深 300 4,800 点，高盛 4,500 点，隐含 10-18% 上涨空间。2027 关注：人形机器人、养殖、黄金板块。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇭🇰 港股（12/31 收盘 — 2026 年终收官）— 恒指 <strong>+0.22%</strong> 至 22,773.48 / 全年 <strong>-11.15%</strong> / 恒科全年 <strong>-36%</strong></h4>
+      <p>恒指 1 月底触及年内高点后转入持续下行，恒生科技指数虽经史上最大力度改革仍跌超 36%。但港股 IPO 市场火热：截至 11 月底募资额超 <strong>4,100 亿</strong>港元，创近五年新高。瑞银证券 2027 恒指目标 26,000 点，摩根士丹利、招银国际也在 26,000 附近——隐含约 14% 上涨空间。2027 关注：Fed 加息节奏 + 中国稳市政策效果。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇺🇸 美股（12/31 收盘）— 道指 <strong>-0.88%</strong> 至 49,520.78 / S&amp;P 500 <strong>-0.90%</strong> 至 7,265.61 / 纳指 <strong>-0.96%</strong> 至 24,493.17 — 四连跌收官</h4>
+      <p>2026 年收官三大指数四连跌。全年 S&amp;P 500 涨约 <strong>+6%</strong>，但下半年受 Fed 鹰派加息 + 油价飙升 + AI 叙事降温三重打击。超大规模企业预计 2027 部署超 $1.3 万亿 capex，Fed 被迫维持高利率。多家机构下调 2027 目标——摩根大通 S&amp;P 500 8,200 点（下调 500 点），但仍隐含上涨空间。1 月关注：Fed 1 月议息 + 就业数据 + 通胀数据。</p>
+    </div>
+
+    <div class="market-block">
+      <h4>🇰🇷 韩股（12/30 收盘 — 2026 年终收官）— KOSPI <strong>-1.16%</strong> 至 5,177.80 / 全年 <strong>+22.9%</strong> / 从 6 月峰值 9,000 回撤 43%</h4>
+      <p>KOSPI 全年涨 22.9% 但从 6 月峰值 9,000 点回撤 43%——上半年 HBM 行情推动暴涨，下半年 Fed 加息 + AI 叙事降温回调。2027 催化剂：Samsung + SK Hynix 股东回报 285 万亿韩元 + HBM4E 量产 + CES 2027。SK Hynix 下次财报预估 1/28。注意：Kiwoom Securities 预警 NAND Q1 转跌、DRAM Q2 转跌——如果兑现，韩股存储双雄可能承压。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#C9A0B6"><span class="emoji">🛍️</span> 消费 <small>白酒 · 2027 展望</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag biz">白酒 2027</span>
+        <h4>白酒 2027 展望：「微型反转」还是继续去库存？旺季考核转向「开瓶率」</h4>
+        <p>据 moomoo / 21 世纪经济报道 / 上海证券报，多家券商 2027 白酒策略：① 2027 年白酒终端动销有望修复至同比持平上下；② 上证报引用专家檀俊涛称 2027 白酒行业或现「微型反转」——产能持续出清、低基数支撑下报表端有望转正或小幅增长，但动销端难言乐观；③ 旺季考核从「打款进货」转向「开瓶率」——洋河 12/23 官宣 2027/1/1 至 2/28 推出「开瓶扫码赢春节好礼」活动；④ 商务礼赠场景收缩具有不可逆性，800-1500 元高端产品价格带批价较出厂价倒挂 15-20%。</p>
+        <div class="why">🦞 <b>为什么值得看：</b>白酒是 lainy 关注的消费核心板块。2027 的「微型反转」叙事很关键——报表转正但动销仍弱 = 「纸面回暖」。洋河改考核方式是一个信号：酒企终于承认「压货给经销商」的旧模式走不通了，开始关注真实消费。高端（茅台/五粮液）韧性仍最强，但 800-1500 元价格带的倒挂说明次高端还在阵痛期。春节动销数据是 Q1 关键验证点。</div>
+        <div class="ticker">📌 关联标的：600519 贵州茅台 / 000858 五粮液 / 002304 洋河股份（开瓶率考核先行者）/ 159928 消费ETF — 春节动销是 Q1 验证点</div>
+        <div class="source">🔗 Source: <a href="https://www.moomoo.com/hans/news/post/1008718993/hot-sector-baijiu-peak-season-performance-metrics-shift-to-bottle" target="_blank">moomoo</a> · <a href="https://www.21jingji.com/article/20261230/herald/0b919e357bdb7c5f9cee38214d9a3ac6.html" target="_blank">21 世纪经济报道</a></div>
+      </div>
+    </div>
+    <div class="chain-link">🔗 产业链：上游 [粮食/包装] → 中游 [酒企 — 茅台/五粮液/洋河] → 下游 [经销商 → 终端餐饮/零售] — 当前受损环节：中游酒企（价格倒挂 + 去库存），受益环节：终端消费者（促销力度大）</div>
+  </section>
+
+  <section>
+    <h2 class="section-title" style="border-left-color:#D4B79C"><span class="emoji">✨</span> 娱乐花边 <small>新年第一弹</small></h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag fun">跨年晚会</span>
+        <h4>2027 跨年晚会复盘：五月天阿信陷「假唱」热搜 · 斋藤飞鸟新年宣布结婚</h4>
+        <p>2027 跨年晚会热闹非凡：① 五月天在湖南卫视跨年晚会表演后，主唱阿信留言感谢湖南卫视，但 1/1 「阿信 假唱」上热搜——网友质疑演出是否真唱；② 前乃木坂 46 成员斋藤飞鸟 1/1 通过官网宣布与一位普通男性结婚，日本娱乐圈新年第一天就爆出婚讯；③ 邓超连续多年成为跨年晚会「劳模」；④ 张萌与马天宇微博互关，为节目里的友情补上节目外的后续。</p>
+        <div class="why">🦞 <b>轻松一下：</b>五月天假唱争议已经不是第一次了——每次大型晚会后都会被讨论。斋藤飞鸟结婚大概是 2027 年第一条让日本宅男心碎的新闻。lainy 新年快乐！🦞</div>
+        <div class="source">🔗 Source: <a href="https://k.sina.com.cn/article_7857201856_1d45362c001908yb4l.html" target="_blank">新浪娱乐</a> · <a href="https://k.sina.com.cn/article_7857201856_1d45362c001908yavy.html" target="_blank">新浪明星热点</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; margin: 40px 0 20px;"><a class="back-link" href="../index.html"><span class="arrow">←</span><span>返回首页</span></a></div>
+
+  <footer>
+    🦞 龙虾老师出品 · 每天早上自动送达<br>
+    <div class="footer-note">信息来源经过人工筛选，但请以原始新闻为准。投资相关信息不构成建议。</div>
+  </footer>
+</div>
+</body>
+</html>
